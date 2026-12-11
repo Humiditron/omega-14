@@ -1,0 +1,32 @@
+name: Sync Hackaday RSS Feed
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-rss:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch Hackaday RSS feed
+        run: |
+          curl -fsSL -A "OMEGA-14-RSS-Sync/1.0" "https://hackaday.com/blog/feed/" -o assets/hackaday.xml.tmp
+          grep -q "<item>" assets/hackaday.xml.tmp
+          mv assets/hackaday.xml.tmp assets/hackaday.xml
+
+      - name: Commit updated feed if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/hackaday.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update Hackaday RSS feed"
+            git push
+          fi

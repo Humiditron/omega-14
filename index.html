@@ -718,7 +718,7 @@
           });
       }
 
-      hnSyncBtn.addEventListener('click', async () => {
+      async function syncHnFeed() {
         hnStatusBadge.textContent = 'SYNCING...';
         try {
           const res = await fetch('https://news.ycombinator.com/rss');
@@ -747,7 +747,9 @@
           hnStatusBadge.textContent = `LOCAL_RSS: ${hnItems.length}`;
           renderHnFeed();
         }
-      });
+      }
+
+      hnSyncBtn.addEventListener('click', syncHnFeed);
 
       function renderHadFeed() {
         const query = (hadFilter.value || '').trim().toLowerCase();
@@ -829,27 +831,33 @@
 
       hadFilter.addEventListener('input', renderHadFeed);
 
-      hadSyncBtn.addEventListener('click', async () => {
+      async function syncHadFeed() {
         hadStatusBadge.textContent = 'SYNCING...';
-        try {
-          const res = await fetch('https://hackaday.com/blog/feed/');
-          if (!res.ok) throw new Error('HTTP ' + res.status);
-          const xml = await res.text();
-          const parsed = parseRssXml(xml);
-          if (parsed.length > 0) {
-            hadItems = parsed;
-            hadStatusBadge.textContent = `LIVE_RSS: ${hadItems.length}`;
-            renderHadFeed();
-            return;
-          }
-          throw new Error('Empty RSS');
-        } catch (_) {
-          const seedXml = document.getElementById('hackaday-rss-xml').textContent;
-          hadItems = parseRssXml(seedXml);
-          hadStatusBadge.textContent = `LOCAL_RSS: ${hadItems.length}`;
-          renderHadFeed();
+        const sources = [
+          { url: './assets/hackaday.xml', label: 'REPO_RSS', opts: { cache: 'no-store' } },
+          { url: 'https://hackaday.com/blog/feed/', label: 'LIVE_RSS', opts: {} }
+        ];
+        for (const src of sources) {
+          try {
+            const res = await fetch(src.url, src.opts);
+            if (!res.ok) continue;
+            const xml = await res.text();
+            const parsed = parseRssXml(xml);
+            if (parsed.length > 0) {
+              hadItems = parsed;
+              hadStatusBadge.textContent = `${src.label}: ${hadItems.length}`;
+              renderHadFeed();
+              return;
+            }
+          } catch (_) {}
         }
-      });
+        const seedXml = document.getElementById('hackaday-rss-xml').textContent;
+        hadItems = parseRssXml(seedXml);
+        hadStatusBadge.textContent = `LOCAL_RSS: ${hadItems.length}`;
+        renderHadFeed();
+      }
+
+      hadSyncBtn.addEventListener('click', syncHadFeed);
 
       form.addEventListener('submit', (e) => {
         e.preventDefault();
@@ -871,13 +879,16 @@
         window.location.href = url.toString();
       });
 
-      // Initialize both feeds from embedded real RSS XML
+      // Instant initial render from embedded RSS XML, followed by live sync on load
       hnItems = parseRssXml(document.getElementById('hn-rss-xml').textContent);
       hnStatusBadge.textContent = `${hnItems.length} SIGNALS`;
       hadItems = parseRssXml(document.getElementById('hackaday-rss-xml').textContent);
       hadStatusBadge.textContent = `${hadItems.length} SIGNALS`;
       renderHadFeed();
       applyPhosphorTheme();
+
+      syncHnFeed();
+      syncHadFeed();
 
       // 3D Wireframe Wormhole & Starfield Background
       const canvas = document.getElementById('wormhole-bg');
