@@ -1,0 +1,15 @@
+{
+  "name": "omega-cyber-vampire-matrix",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OMEGA // 14 \u2014 Raw Web Index & HN Terminal",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./assets/styles.css --minify",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./assets/styles.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/container-queries": "^0.1.1",
+    "@tailwindcss/forms": "^0.5.9",
+    "tailwindcss": "^3.4.0"
+  }
+}
