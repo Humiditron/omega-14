@@ -1336,6 +1336,31 @@ S.clear();O.clear();K.clear();A.clear();T.clear();y.clear();t&&t.clear();Z.forEa
         renderHnFeed();
       });
 
+      function decodeHtmlEntities(str) {
+        if (!str) return '';
+        const txt = document.createElement('textarea');
+        txt.innerHTML = str;
+        return txt.value;
+      }
+
+      async function fetchHnViaAlgolia(limit = 30) {
+        const res = await fetch(`https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=${limit}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error('Algolia HN HTTP ' + res.status);
+        const data = await res.json();
+        return (data.hits || [])
+          .filter((it) => it && it.title)
+          .map((it) => {
+            const comments = `https://news.ycombinator.com/item?id=${it.objectID}`;
+            const link = it.url || comments;
+            let host = 'news.ycombinator.com';
+            try {
+              host = new URL(link).hostname.replace(/^www\./, '');
+            } catch (_) {}
+            const pubDateRaw = it.created_at ? new Date(it.created_at).toUTCString() : '';
+            return { title: it.title, link, comments, pubDateRaw, host };
+          });
+      }
+
       async function fetchHnViaApi(limit = 30) {
         const res = await fetch('https://hacker-news.firebaseio.com/v0/topstories.json');
         if (!res.ok) throw new Error('HN API HTTP ' + res.status);
@@ -1361,27 +1386,29 @@ S.clear();O.clear();K.clear();A.clear();T.clear();y.clear();t&&t.clear();Z.forEa
 
       async function syncHnFeed() {
         hnStatusBadge.textContent = 'SYNCING...';
-        const parsed = await fetchRssWithFallback('https://news.ycombinator.com/rss');
-        if (parsed) {
-          hnItems = parsed;
-          hnStatusBadge.textContent = `LIVE_RSS: ${hnItems.length} @ ${formatSyncTime()}`;
-        } else {
-          try {
-            const apiItems = await fetchHnViaApi(30);
-            if (apiItems.length > 0) {
-              hnItems = apiItems;
-              hnStatusBadge.textContent = `LIVE_API: ${hnItems.length} @ ${formatSyncTime()}`;
-              renderHnFeed();
-              return;
-            }
-          } catch (_) {}
-          const seedXml = document.getElementById('hn-rss-xml').textContent;
-          hnItems = parseRssXml(seedXml);
-          hnStatusBadge.textContent = `LOCAL_RSS: ${hnItems.length}`;
-        }
+        try {
+          const algoliaItems = await fetchHnViaAlgolia(30);
+          if (algoliaItems.length > 0) {
+            hnItems = algoliaItems;
+            hnStatusBadge.textContent = `LIVE_API: ${hnItems.length} @ ${formatSyncTime()}`;
+            renderHnFeed();
+            return;
+          }
+        } catch (_) {}
+        try {
+          const apiItems = await fetchHnViaApi(30);
+          if (apiItems.length > 0) {
+            hnItems = apiItems;
+            hnStatusBadge.textContent = `LIVE_API: ${hnItems.length} @ ${formatSyncTime()}`;
+            renderHnFeed();
+            return;
+          }
+        } catch (_) {}
+        const seedXml = document.getElementById('hn-rss-xml').textContent;
+        hnItems = parseRssXml(seedXml);
+        hnStatusBadge.textContent = `LOCAL_RSS: ${hnItems.length}`;
         renderHnFeed();
       }
-
       hnSyncBtn.addEventListener('click', () => {
         rssCountdown = RSS_INTERVAL_SEC;
         syncHnFeed();
@@ -1467,32 +1494,44 @@ S.clear();O.clear();K.clear();A.clear();T.clear();y.clear();t&&t.clear();Z.forEa
 
       hadFilter.addEventListener('input', renderHadFeed);
 
+      async function fetchHackadayJson(url) {
+        const res = await fetch(url, { cache: 'no-store' });
+        if (!res.ok) throw new Error('Hackaday JSON HTTP ' + res.status);
+        const posts = await res.json();
+        if (!Array.isArray(posts)) return [];
+        return posts
+          .filter((p) => p && p.title && p.title.rendered && p.link)
+          .map((p) => ({
+            title: decodeHtmlEntities(p.title.rendered),
+            link: p.link,
+            comments: `${p.link.replace(/#.*$/, '')}#comments`,
+            pubDateRaw: p.date ? new Date(p.date).toUTCString() : '',
+            host: 'hackaday.com'
+          }));
+      }
+
       async function syncHadFeed() {
         hadStatusBadge.textContent = 'SYNCING...';
-        try {
-          const repoRes = await fetch('./assets/hackaday.xml', { cache: 'no-store' });
-          if (repoRes.ok) {
-            const repoParsed = parseRssXml(await repoRes.text());
-            if (repoParsed.length > 0) {
-              hadItems = repoParsed;
-              hadStatusBadge.textContent = `REPO_RSS: ${hadItems.length} @ ${formatSyncTime()}`;
+        const endpoints = [
+          'https://hackaday.com/wp-json/wp/v2/posts?per_page=10&_fields=id,date,link,title',
+          'https://public-api.wordpress.com/wp/v2/sites/hackaday.com/posts?per_page=10&_fields=id,date,link,title'
+        ];
+        for (const ep of endpoints) {
+          try {
+            const items = await fetchHackadayJson(ep);
+            if (items.length > 0) {
+              hadItems = items;
+              hadStatusBadge.textContent = `LIVE_API: ${hadItems.length} @ ${formatSyncTime()}`;
               renderHadFeed();
               return;
             }
-          }
-        } catch (_) {}
-        const parsed = await fetchRssWithFallback('https://hackaday.com/blog/feed/');
-        if (parsed) {
-          hadItems = parsed;
-          hadStatusBadge.textContent = `LIVE_RSS: ${hadItems.length} @ ${formatSyncTime()}`;
-        } else {
-          const seedXml = document.getElementById('hackaday-rss-xml').textContent;
-          hadItems = parseRssXml(seedXml);
-          hadStatusBadge.textContent = `LOCAL_RSS: ${hadItems.length}`;
+          } catch (_) {}
         }
+        const seedXml = document.getElementById('hackaday-rss-xml').textContent;
+        hadItems = parseRssXml(seedXml);
+        hadStatusBadge.textContent = `LOCAL_RSS: ${hadItems.length}`;
         renderHadFeed();
       }
-
       hadSyncBtn.addEventListener('click', () => {
         rssCountdown = RSS_INTERVAL_SEC;
         syncHadFeed();
