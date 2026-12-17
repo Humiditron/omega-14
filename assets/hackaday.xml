@@ -13,7 +13,7 @@
 	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
 	<link>https://hackaday.com</link>
 	<description>Fresh hacks every day</description>
-	<lastBuildDate>Wed, 16 Dec 2026 20:21:53 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 17 Dec 2026 05:44:53 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,67 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>WiFi Detector Uses Vintage Analog Dial</title>
+		<link>https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/</link>
+					<comments>https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/#comments</comments>
+		
+		<dc:creator><![CDATA[Zoe Skyforest]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 06:00:22 +0000</pubDate>
+				<category><![CDATA[Wireless Hacks]]></category>
+		<category><![CDATA[2.4ghz]]></category>
+		<category><![CDATA[ad8317]]></category>
+		<category><![CDATA[wi-fi]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1435489</guid>
+
+					<description><![CDATA[<div><img width="800" height="451" src="https://hackaday.com/wp-content/uploads/2026/12/Meter_image_1-1-e1797485986942.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" data-attachment-id="1435555" data-permalink="https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/meter_image_1-1/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Meter_image_1-1-e1797485986942.png" data-orig-size="2480,1398" data-comments-opened="1" data-image-title="Meter_image_1 (1)" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Meter_image_1-1-e1797485986942.png?w=800" /></div>Have you ever wanted to detect the presence of WiFi networks in the area in an old-school, anachronistic way? Then you might like this project from [Evan Howard], [Jordan Chopski], <a href="https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="451" src="https://hackaday.com/wp-content/uploads/2026/12/Meter_image_1-1-e1797485986942.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" data-attachment-id="1435555" data-permalink="https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/meter_image_1-1/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Meter_image_1-1-e1797485986942.png" data-orig-size="2480,1398" data-comments-opened="1" data-image-title="Meter_image_1 (1)" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Meter_image_1-1-e1797485986942.png?w=800" /></div><p>Have you ever wanted to detect the presence of WiFi networks in the area in an old-school, anachronistic way? <a href="https://github.com/OSHE-Github/Radar-Detector" target="_blank">Then you might like this project from [Evan Howard], [Jordan Chopski], and [Hank Van Ast].</a></p>
+<p>The goal of the project was to develop an open-source radar detector, capable of picking up Ka, K, and X-band signals and inform the user. Initial development took the project down a road that was a little too expensive, so the project was redefined to be a simpler WiFi detector. It works by capturing signals via a 2.4 GHz antenna feeding into an AD8317 demodulating logarithmic amplifier, which returns an 0.4 V to 1.6 V signal depending on the strength of signal found in the selected frequency. That voltage is fed into an Arduino Nano, which then drives an old DC volt-ammeter from the Central Scientific Company that was made some time before World War II. The needle moves depending on the detected level of signal in the chosen frequency band.</p>
+<p>The size and heft of the classic meter means this isn&#8217;t a particularly portable device, but it&#8217;s a fun conversation piece and one that taught the team some useful embedded development skills. If you want to get serious about detecting local WiFi signals, consider building yourself <a href="https://hackaday.com/2025/12/04/build-a-pocket-sized-wi-fi-analyzer/">a more capable pocket-sized analyzer</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1435489</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/Meter_image_1-1-e1797485986942.png" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Meter_image_1-1-e1797485986942.png" medium="image">
+			<media:title type="html">Meter_image_1 (1)</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>The Best Paper For Toner Transfer</title>
+		<link>https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/</link>
+					<comments>https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/#respond</comments>
+		
+		<dc:creator><![CDATA[Jenny List]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 03:00:57 +0000</pubDate>
+				<category><![CDATA[chemistry hacks]]></category>
+		<category><![CDATA[PCB Hacks]]></category>
+		<category><![CDATA[etching]]></category>
+		<category><![CDATA[pcb]]></category>
+		<category><![CDATA[toner transfer]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1435434</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg?resize=400,225 400w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1435446" data-permalink="https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/toner-transfer-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="toner-transfer-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg?w=800" /></div>We&#8217;ve all no doubt heard of toner transfer as a means to make PCBs, in which an overprinted laser print is heated over a piece of PCB material, causing the <a href="https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1435446" data-permalink="https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/toner-transfer-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="toner-transfer-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg?w=800" /></div><p>We&#8217;ve all no doubt heard of toner transfer as a means to make PCBs, in which an overprinted laser print is heated over a piece of PCB material, causing the excess toner to melt onto the copper and form etch resist. But behind that simple description lie a wealth of tips and tricks, and <a href="https://www.youtube.com/watch?v=WacKevbCovQ" target="_blank">[Bettina Neumryr] is here with hers</a>. What paper is the best, how should you prepare the image, and what&#8217;s the best transfer technique?</p>
+<p>Starting with a magazine PCB scan that&#8217;s her trademark in building old published projects, we see her GIMP technique for cleaning up the scan. After experimenting with many different he uses an expensive high quality laser printer paper intended for colour prints, and sets her printer for the highest possible resolution. Instead of the expected iron, she uses a laminator, passing the board through the machine several times. Removing the paper with warm water, there&#8217;s a PCB ready to etch. The results are, we have to say, beautiful.</p>
+<p>The video is below the break, and is stuffed with tips from someone who evidently puts a lot of care and attention into their work. If you&#8217;re looking at toner transfer, you should watch it.</p>
+<p><span id="more-1435434"></span></p>
+<p><iframe loading="lazy" title="Best Printer &amp; Paper for Toner Transfer PCBs - Printed Circuit Boards" width="800" height="450" src="https://www.youtube.com/embed/WacKevbCovQ?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1435434</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg" medium="image">
+			<media:title type="html">toner-transfer-featured</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>Ultrasound-Based Continuous Heart-Rate Monitoring on a Wrist-Worn Device</title>
 		<link>https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/</link>
 					<comments>https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/#comments</comments>
@@ -33,15 +94,15 @@
 		<category><![CDATA[ultrasound]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1434776</guid>
 
-					<description><![CDATA[<div><img width="800" height="441" src="https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" data-attachment-id="1435333" data-permalink="https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/leitn3ab-3581380-large/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif" data-orig-size="820,452" data-comments-opened="1" data-image-title="leitn3ab-3581380-large" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif?w=800" /></div>Generally heart-rate monitoring on wrist-mounted devices including smart watches is done optically, but in a 2025 paper by [Marco Giordiano] et al. they describe using ultrasound for this purpose instead. <a href="https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="441" src="https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" data-attachment-id="1435333" data-permalink="https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/leitn3ab-3581380-large/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif" data-orig-size="820,452" data-comments-opened="1" data-image-title="leitn3ab-3581380-large" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif?w=800" /></div><p>Generally heart-rate monitoring on wrist-mounted devices including smart watches is done optically, but in a 2025 paper by [Marco Giordiano] et al. they describe <a href="https://ieeexplore.ieee.org/document/11050898" target="_blank">using ultrasound for this purpose instead</a>. This was part of [Marco]&#8217;s PhD at ETH Zurich, who also <a href="https://github.com/mgiordy/Ultrasound-Heart-Rate" target="_blank">linked</a> to a GitHub repository that links to the <a href="https://github.com/mgiordy/Ultrasound-Heart-Rate-MCU" target="_blank">MCU and DSP code</a> among other assets just in case you should want to give it a shake yourself.</p>
+					<description><![CDATA[<div><img width="800" height="441" src="https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" data-attachment-id="1435333" data-permalink="https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/leitn3ab-3581380-large/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif" data-orig-size="820,452" data-comments-opened="1" data-image-title="leitn3ab-3581380-large" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif?w=800" /></div>Generally heart-rate monitoring on wrist-mounted devices including smart watches is done optically, but in a 2025 paper by [Marco Giordiano] et al. they describe using ultrasound for this purpose instead. <a href="https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="441" src="https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" data-attachment-id="1435333" data-permalink="https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/leitn3ab-3581380-large/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif" data-orig-size="820,452" data-comments-opened="1" data-image-title="leitn3ab-3581380-large" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif?w=800" /></div><p>Generally heart-rate monitoring on wrist-mounted devices including smart watches is done optically, but in a 2025 paper by [Marco Giordiano] et al. they describe <a href="https://ieeexplore.ieee.org/document/11050898" target="_blank">using ultrasound for this purpose instead</a>. This was part of [Marco]&#8217;s PhD at ETH Zurich, who also <a href="https://github.com/mgiordy/Ultrasound-Heart-Rate" target="_blank">linked</a> to a GitHub repository that links to the <a href="https://github.com/mgiordy/Ultrasound-Heart-Rate-MCU" target="_blank">MCU and DSP code</a> among other assets just in case you should want to give it a shake yourself.</p>
 <p>Whereas the optical sensors use photoplethysmography (PPG) involving reflected light, the ultrasound method penetrates some level into the tissues and can thus monitor heart rate even where blood vessels aren&#8217;t near the surface as is the case with e.g. our wrists.</p>
 <p>Processing after capture by the ADC is done fully on the Cortex M4-class MCU, with the code in the repository targeting the STM32L496 MCU. For the ultrasound generating the <a href="https://www.st.com/en/switches-and-multiplexers/sthvup32.html" target="_blank">STHVUP32</a> is used during the experimental phase of the paper, which is a chip designed for pulse generating in ultra-portable medical applications.</p>
 <p>Although the final system wasn&#8217;t made to be quite as portable yet as in the above schematic overview, it might make for an interesting alternative to PPG sensors, especially since ultrasound doesn&#8217;t care about skin color, just skin contact.</p>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
+			<slash:comments>2</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1434776</post-id>
@@ -65,7 +126,7 @@
 		<category><![CDATA[linux]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1435421&#038;preview=true&#038;preview_id=1435421</guid>
 
-					<description><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg 3000w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=400,242 400w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=800,484 800w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=1536,929 1536w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=2048,1239 2048w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="483960" data-permalink="https://hackaday.com/pipewire-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg" data-orig-size="3000,1815" data-comments-opened="1" data-image-title="Pipewire" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" /></div>This week Jonathan chats with Lukas Sénicourt about Renart and Sandbox Studio. Renart is a UI to design and manage data flows from all sorts of sources, and includes data <a href="https://hackaday.com/2026/12/16/floss-weekly-episode-885-doesnt-have-to-be-terrible/" class="read-more">&#8230;read more</a>]]></description>
+					<description><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg 3000w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=400,242 400w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=800,484 800w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=1536,929 1536w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=2048,1239 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="483960" data-permalink="https://hackaday.com/pipewire-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg" data-orig-size="3000,1815" data-comments-opened="1" data-image-title="Pipewire" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" /></div>This week Jonathan chats with Lukas Sénicourt about Renart and Sandbox Studio. Renart is a UI to design and manage data flows from all sorts of sources, and includes data <a href="https://hackaday.com/2026/12/16/floss-weekly-episode-885-doesnt-have-to-be-terrible/" class="read-more">&#8230;read more</a>]]></description>
 										<content:encoded><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg 3000w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=400,242 400w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=800,484 800w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=1536,929 1536w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=2048,1239 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="483960" data-permalink="https://hackaday.com/pipewire-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg" data-orig-size="3000,1815" data-comments-opened="1" data-image-title="Pipewire" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" /></div><p>This week <a href="https://x.com/jp_bennett" target="_blank">Jonathan</a> chats with <a href="https://www.linkedin.com/in/lukas-senicourt/" target="_blank">Lukas Sénicourt</a> about Renart and Sandbox Studio. Renart is a UI to design and manage data flows from all sorts of sources, and includes data linting to protect the processing step, while Sandbox studio is all about letting an AI agent do its work while carefully protecting your operations environment.<br />
 <span id="more-1435421"></span></p>
 <ul>
@@ -130,7 +191,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/16/cyberdeck-hides-inside-polly-pocket/feed/</wfw:commentRss>
-			<slash:comments>7</slash:comments>
+			<slash:comments>12</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1434854</post-id>
@@ -161,7 +222,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/16/making-a-3d-printed-rocket-engine-that-does-not-melt/feed/</wfw:commentRss>
-			<slash:comments>7</slash:comments>
+			<slash:comments>9</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1435294</post-id>
@@ -211,7 +272,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/16/usb-c-joins-the-military/feed/</wfw:commentRss>
-			<slash:comments>29</slash:comments>
+			<slash:comments>36</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1434721</post-id>
@@ -229,68 +290,6 @@
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-124739.png?w=400" medium="image" />
 
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-124901.png?w=400" medium="image" />
-	</item>
-		<item>
-		<title>A Modern Alternative to RTL-SDR</title>
-		<link>https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/</link>
-					<comments>https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/#comments</comments>
-		
-		<dc:creator><![CDATA[Jenny List]]></dc:creator>
-		<pubDate>Wed, 16 Dec 2026 12:00:27 +0000</pubDate>
-				<category><![CDATA[Radio Hacks]]></category>
-		<category><![CDATA[CH32V407]]></category>
-		<category><![CDATA[sdr]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1435070</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/sdr-ch32-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/sdr-ch32-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/12/sdr-ch32-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/sdr-ch32-featured.jpg?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1435139" data-permalink="https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/sdr-ch32-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/sdr-ch32-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="sdr-ch32-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/sdr-ch32-featured.jpg?w=800" /></div>Some time over a decade and a half ago it was discovered that a digital TV chipset using an RTL2832U demodulator could be persuaded to act as software-defined radio (SDR) <a href="https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/sdr-ch32-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/sdr-ch32-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/12/sdr-ch32-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/sdr-ch32-featured.jpg?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1435139" data-permalink="https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/sdr-ch32-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/sdr-ch32-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="sdr-ch32-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/sdr-ch32-featured.jpg?w=800" /></div><p>Some time over a decade and a half ago it was discovered that a digital TV chipset using an RTL2832U demodulator could be persuaded to act as software-defined radio (SDR) receiver. The result was an immediate explosion of experimentation, as a ten dollar USB stick was now able to tune into all sorts of transmissions. But a limited frequency range and an 8-bit ADC mean that there&#8217;s plenty of scope for something better. Here&#8217;s [Synapse] <a href="https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative" target="_blank">with the SDR32, billed as a modern-day replacement for the RTL-SDR</a>.</p>
-<p>The front end of this SDR is as you might expect, an I/Q TV tuner feeding a 10-bit ADC, but it&#8217;s in the demodulation that it differs from the norm. The CH32V407 is a fast dual-core RISC-V microcontroller with an interesting peripheral in this context, a digital video input. In the best tradition of misusing microcontroller peripherals, this project uses that input as a very fast parallel input. In this way the project avoids the FPGA that many other projects resort to. This combination is enough to give the radio a 20 MHz bandwidth, an improvement over the meager allowance of the RTL.</p>
-<p>With <a href="https://hackaday.com/2026/10/03/the-esp32-an-sdr-in-itself/">SDR capability unlocked in a series of radio-enabled chips</a> over recent months, it&#8217;s an exciting time in that field. We&#8217;ll watch this project, it could provide another avenue for experimentation.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/feed/</wfw:commentRss>
-			<slash:comments>22</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1435070</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/sdr-ch32-featured.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/sdr-ch32-featured.jpg" medium="image">
-			<media:title type="html">sdr-ch32-featured</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Pull The Chain, Stop the Train? Not So Fast</title>
-		<link>https://hackaday.com/2026/12/16/pull-the-chain-stop-the-train-not-so-fast/</link>
-					<comments>https://hackaday.com/2026/12/16/pull-the-chain-stop-the-train-not-so-fast/#comments</comments>
-		
-		<dc:creator><![CDATA[Tyler August]]></dc:creator>
-		<pubDate>Wed, 16 Dec 2026 09:00:28 +0000</pubDate>
-				<category><![CDATA[Transportation Hacks]]></category>
-		<category><![CDATA[air brakes]]></category>
-		<category><![CDATA[automatic brakes]]></category>
-		<category><![CDATA[history]]></category>
-		<category><![CDATA[trains]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1435127</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/PullTheChainStopTheTrain.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/PullTheChainStopTheTrain.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/PullTheChainStopTheTrain.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/PullTheChainStopTheTrain.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/PullTheChainStopTheTrain.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/PullTheChainStopTheTrain.jpg?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1435133" data-permalink="https://hackaday.com/2026/12/16/pull-the-chain-stop-the-train-not-so-fast/pullthechainstopthetrain/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/PullTheChainStopTheTrain.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="PullTheChainStopTheTrain" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/PullTheChainStopTheTrain.jpg?w=800" /></div>If you were on British Rail during the right era, you may remember the slogan &#8220;Pull the Chain, Stop the Train&#8221; as it pertained to the passenger alarm system. The <a href="https://hackaday.com/2026/12/16/pull-the-chain-stop-the-train-not-so-fast/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/PullTheChainStopTheTrain.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/PullTheChainStopTheTrain.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/PullTheChainStopTheTrain.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/PullTheChainStopTheTrain.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/PullTheChainStopTheTrain.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/PullTheChainStopTheTrain.jpg?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1435133" data-permalink="https://hackaday.com/2026/12/16/pull-the-chain-stop-the-train-not-so-fast/pullthechainstopthetrain/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/PullTheChainStopTheTrain.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="PullTheChainStopTheTrain" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/PullTheChainStopTheTrain.jpg?w=800" /></div><p>If you were on British Rail during the right era, you may remember the slogan &#8220;Pull the Chain, Stop the Train&#8221; as it pertained to the passenger alarm system. The phrase remains popular in India, but it turns out that, it&#8217;s not so simple as just handing control over to random passengers, as [Marc Flint] takes care <a href="https://www.youtube.com/watch?v=HIOjPyhw-cQ" target="_blank">to explain in a recent video.</a></p>
-<p>The first iteration of the system, inspired by a grisly Victorian murder, was a simple cord running along the outside of the carriages to a bell at the rear of the train. There the brakeman would, in theory, hear it in time to interrupt any copycat killings. As you might imagine, this rather expedient hack wasn&#8217;t very reliable and was phased out in short order in favor of the now-traditional, brake-actuating system.</p>
-<p>Note that this did not mean that pulling the chain would stop the train immediately: a tug did actuate the vacuum brakes, but only slowly. Both the engine and the brakeman would know something was afoot, but they could override and continue on if  they deemed it necessary. This system also raised a disk on the outside of the carriage to identify where on the train the issue was. This system was not without its faults, and [Marc] describes a few accidents caused when trains were stopped by this system.</p>
-<p>Of course he also gets into how it works nowadays &#8212; all electronic, with the train operator given 10 seconds to react to an alarm before the train stops automatically. So while &#8220;pull the chain, stop the train&#8221; is more-or-less true, it might not be so fast: if you&#8217;re on a bridge or in a tunnel, expect the driver to get you somewhere safe, first. If there&#8217;s no actual emergency you can expect a hefty fine, too.</p>
-<p>If you&#8217;re as train crazy as we are, you can check out when [Marc] <a href="https://hackaday.com/2026/08/19/historical-hack-henri-griffards-steam-injectors/">educated us about steam injectors</a>, or for the truly dedicated this<a href="https://hackaday.com/2026/08/05/train-simulator-controller-july-2026-progress-roundup/"> replica control cab</a> for a train simulator.</p>
-<p><span id="more-1435127"></span></p>
-<p><iframe loading="lazy" title="What Actually Happens When You Pull the Emergency Cord? " width="800" height="450" src="https://www.youtube.com/embed/HIOjPyhw-cQ?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/16/pull-the-chain-stop-the-train-not-so-fast/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1435127</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/PullTheChainStopTheTrain.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/PullTheChainStopTheTrain.jpg" medium="image">
-			<media:title type="html">PullTheChainStopTheTrain</media:title>
-		</media:content>
 	</item>
 	</channel>
 </rss>
