@@ -21,6 +21,36 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>Ultrasound-Based Continuous Heart-Rate Monitoring on a Wrist-Worn Device</title>
+		<link>https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/</link>
+					<comments>https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/#comments</comments>
+		
+		<dc:creator><![CDATA[Maya Posch]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+				<category><![CDATA[Medical Hacks]]></category>
+		<category><![CDATA[heart rate]]></category>
+		<category><![CDATA[heart rate sensor]]></category>
+		<category><![CDATA[ultrasound]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1434776</guid>
+
+					<description><![CDATA[<div><img width="800" height="441" src="https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" data-attachment-id="1435333" data-permalink="https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/leitn3ab-3581380-large/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif" data-orig-size="820,452" data-comments-opened="1" data-image-title="leitn3ab-3581380-large" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif?w=800" /></div>Generally heart-rate monitoring on wrist-mounted devices including smart watches is done optically, but in a 2025 paper by [Marco Giordiano] et al. they describe using ultrasound for this purpose instead. <a href="https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="441" src="https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" data-attachment-id="1435333" data-permalink="https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/leitn3ab-3581380-large/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif" data-orig-size="820,452" data-comments-opened="1" data-image-title="leitn3ab-3581380-large" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif?w=800" /></div><p>Generally heart-rate monitoring on wrist-mounted devices including smart watches is done optically, but in a 2025 paper by [Marco Giordiano] et al. they describe <a href="https://ieeexplore.ieee.org/document/11050898" target="_blank">using ultrasound for this purpose instead</a>. This was part of [Marco]&#8217;s PhD at ETH Zurich, who also <a href="https://github.com/mgiordy/Ultrasound-Heart-Rate" target="_blank">linked</a> to a GitHub repository that links to the <a href="https://github.com/mgiordy/Ultrasound-Heart-Rate-MCU" target="_blank">MCU and DSP code</a> among other assets just in case you should want to give it a shake yourself.</p>
+<p>Whereas the optical sensors use photoplethysmography (PPG) involving reflected light, the ultrasound method penetrates some level into the tissues and can thus monitor heart rate even where blood vessels aren&#8217;t near the surface as is the case with e.g. our wrists.</p>
+<p>Processing after capture by the ADC is done fully on the Cortex M4-class MCU, with the code in the repository targeting the STM32L496 MCU. For the ultrasound generating the <a href="https://www.st.com/en/switches-and-multiplexers/sthvup32.html" target="_blank">STHVUP32</a> is used during the experimental phase of the paper, which is a chip designed for pulse generating in ultra-portable medical applications.</p>
+<p>Although the final system wasn&#8217;t made to be quite as portable yet as in the above schematic overview, it might make for an interesting alternative to PPG sensors, especially since ultrasound doesn&#8217;t care about skin color, just skin contact.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1434776</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif" medium="image">
+			<media:title type="html">leitn3ab-3581380-large</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>FLOSS Weekly Episode 885: Doesn&#8217;t Have to be Terrible</title>
 		<link>https://hackaday.com/2026/12/16/floss-weekly-episode-885-doesnt-have-to-be-terrible/</link>
 					<comments>https://hackaday.com/2026/12/16/floss-weekly-episode-885-doesnt-have-to-be-terrible/#respond</comments>
@@ -35,7 +65,7 @@
 		<category><![CDATA[linux]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1435421&#038;preview=true&#038;preview_id=1435421</guid>
 
-					<description><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg 3000w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=400,242 400w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=800,484 800w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=1536,929 1536w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=2048,1239 2048w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="483960" data-permalink="https://hackaday.com/pipewire-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg" data-orig-size="3000,1815" data-comments-opened="1" data-image-title="Pipewire" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" /></div>This week Jonathan chats with Lukas Sénicourt about Renart and Sandbox Studio. Renart is a UI to design and manage data flows from all sorts of sources, and includes data <a href="https://hackaday.com/2026/12/16/floss-weekly-episode-885-doesnt-have-to-be-terrible/" class="read-more">&#8230;read more</a>]]></description>
+					<description><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg 3000w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=400,242 400w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=800,484 800w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=1536,929 1536w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=2048,1239 2048w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="483960" data-permalink="https://hackaday.com/pipewire-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg" data-orig-size="3000,1815" data-comments-opened="1" data-image-title="Pipewire" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" /></div>This week Jonathan chats with Lukas Sénicourt about Renart and Sandbox Studio. Renart is a UI to design and manage data flows from all sorts of sources, and includes data <a href="https://hackaday.com/2026/12/16/floss-weekly-episode-885-doesnt-have-to-be-terrible/" class="read-more">&#8230;read more</a>]]></description>
 										<content:encoded><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg 3000w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=400,242 400w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=800,484 800w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=1536,929 1536w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=2048,1239 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="483960" data-permalink="https://hackaday.com/pipewire-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg" data-orig-size="3000,1815" data-comments-opened="1" data-image-title="Pipewire" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" /></div><p>This week <a href="https://x.com/jp_bennett" target="_blank">Jonathan</a> chats with <a href="https://www.linkedin.com/in/lukas-senicourt/" target="_blank">Lukas Sénicourt</a> about Renart and Sandbox Studio. Renart is a UI to design and manage data flows from all sorts of sources, and includes data linting to protect the processing step, while Sandbox studio is all about letting an AI agent do its work while carefully protecting your operations environment.<br />
 <span id="more-1435421"></span></p>
 <ul>
@@ -43,9 +73,9 @@
 <li><a href="https://docs.microsandbox.dev" rel="nofollow" target="_blank">https://docs.microsandbox.dev</a></li>
 <li><a href="https://github.com/renart-data/renart" rel="nofollow" target="_blank">https://github.com/renart-data/renart</a></li>
 </ul>
-<p><iframe title="FLOSS 885 - Doesn&amp;apos;t Have to Be Terrible" width="800" height="450" src="https://www.youtube.com/embed/Xui6_asZuc0?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<p><iframe loading="lazy" title="FLOSS 885 - Doesn&amp;apos;t Have to Be Terrible" width="800" height="450" src="https://www.youtube.com/embed/Xui6_asZuc0?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
 <p>Did you know you can watch the live recording of the show right on <a href="https://www.youtube.com/@FLOSSWeekly" target="_blank">our YouTube Channel</a>? Have someone you&#8217;d like us to interview? Let us know, or have the guest contact us! <a href="https://docs.google.com/spreadsheets/d/1znEmwiDRjujujRaL_AmJbZgahG2z9EQuLs8C3U64wcI/edit?gid=0#gid=0" target="_blank">Take a look at the schedule here</a>.</p>
-<p><iframe style="border: medium none currentcolor;" title="Embed Player" src="https://play.libsyn.com/embed/episode/id/44142787/height/192/theme/modern/size/large/thumbnail/yes/custom-color/fcab1c/time-start/00:00:00/hide-playlist/yes/download/yes/font-color/271b04" width="100%" height="192" scrolling="no" allowfullscreen="allowfullscreen"></iframe></p>
+<p><iframe loading="lazy" style="border: medium none currentcolor;" title="Embed Player" src="https://play.libsyn.com/embed/episode/id/44142787/height/192/theme/modern/size/large/thumbnail/yes/custom-color/fcab1c/time-start/00:00:00/hide-playlist/yes/download/yes/font-color/271b04" width="100%" height="192" scrolling="no" allowfullscreen="allowfullscreen"></iframe></p>
 <p><a href="https://traffic.libsyn.com/forcedn/b27a1a7a-dbb9-4922-ac3e-601e2d6ca1e1/FLOSS-885.mp3" target="_blank">Direct Download</a> in DRM-free MP3.</p>
 <p>If you&#8217;d rather read along, <a href="https://flossweekly.libsyn.com/episode-885-transcript" target="_blank">here&#8217;s the transcript for this week&#8217;s episode</a>.</p>
 <div id="sidebar-mobile-1" class="widget_text widget widget_custom_html amr_widget"><div class="textwidget custom-html-widget"><h3>Places to follow the FLOSS Weekly Podcast:</h3>
@@ -100,7 +130,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/16/cyberdeck-hides-inside-polly-pocket/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
+			<slash:comments>7</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1434854</post-id>
@@ -131,7 +161,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/16/making-a-3d-printed-rocket-engine-that-does-not-melt/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
+			<slash:comments>7</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1435294</post-id>
@@ -181,7 +211,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/16/usb-c-joins-the-military/feed/</wfw:commentRss>
-			<slash:comments>20</slash:comments>
+			<slash:comments>29</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1434721</post-id>
@@ -219,7 +249,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/feed/</wfw:commentRss>
-			<slash:comments>19</slash:comments>
+			<slash:comments>22</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1435070</post-id>
@@ -253,7 +283,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/16/pull-the-chain-stop-the-train-not-so-fast/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
+			<slash:comments>5</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1435127</post-id>
@@ -261,42 +291,6 @@
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/PullTheChainStopTheTrain.jpg" medium="image">
 			<media:title type="html">PullTheChainStopTheTrain</media:title>
 		</media:content>
-	</item>
-		<item>
-		<title>Take a Sip Coaster Gently Reminds You to Hydrate</title>
-		<link>https://hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate/</link>
-					<comments>https://hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate/#comments</comments>
-		
-		<dc:creator><![CDATA[Donald Papp]]></dc:creator>
-		<pubDate>Wed, 16 Dec 2026 06:00:42 +0000</pubDate>
-				<category><![CDATA[home hacks]]></category>
-		<category><![CDATA[Lifehacks]]></category>
-		<category><![CDATA[ADHD]]></category>
-		<category><![CDATA[coaster]]></category>
-		<category><![CDATA[ESP32]]></category>
-		<category><![CDATA[weekend project]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1435089</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-40-screenshot-banner.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-40-screenshot-banner.png 965w, https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-40-screenshot-banner.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-40-screenshot-banner.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-40-screenshot-banner.png?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1435115" data-permalink="https://hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate/t-a-s-c-take-a-sip-coaster-0-40-screenshot-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-40-screenshot-banner.png" data-orig-size="965,543" data-comments-opened="1" data-image-title="T.A.S.C. Take A Sip Coaster 0-40 screenshot-banner" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-40-screenshot-banner.png?w=800" /></div>One of the fun things about great hardware and components being available is the ability to solve specific problems for oneself, while building something enjoyable in the process. In that <a href="https://hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-40-screenshot-banner.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-40-screenshot-banner.png 965w, https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-40-screenshot-banner.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-40-screenshot-banner.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-40-screenshot-banner.png?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1435115" data-permalink="https://hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate/t-a-s-c-take-a-sip-coaster-0-40-screenshot-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-40-screenshot-banner.png" data-orig-size="965,543" data-comments-opened="1" data-image-title="T.A.S.C. Take A Sip Coaster 0-40 screenshot-banner" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-40-screenshot-banner.png?w=800" /></div><p>One of the fun things about great hardware and components being available is the ability to solve specific problems for oneself, while building something enjoyable in the process. In that spirit, [Alain] created the <a href="https://alainsprojects.com/2026/04/05/t-a-s-c-take-a-sip-coaster/" target="_blank">Take A Sip Coaster (T.A.S.C.)</a> which helps remind him to stay hydrated.</p>
-<p><a href="https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-34-screenshot-thumb.png" target="_blank"><img loading="lazy" decoding="async" data-attachment-id="1435116" data-permalink="https://hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate/t-a-s-c-take-a-sip-coaster-0-34-screenshot-thumb/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-34-screenshot-thumb.png" data-orig-size="720,720" data-comments-opened="1" data-image-title="T.A.S.C. Take A Sip Coaster 0-34 screenshot-thumb" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-34-screenshot-thumb.png?w=625" class="alignright size-medium wp-image-1435116" src="https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-34-screenshot-thumb.png?w=400" alt="" width="400" height="400" srcset="https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-34-screenshot-thumb.png 720w, https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-34-screenshot-thumb.png?resize=250,250 250w, https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-34-screenshot-thumb.png?resize=400,400 400w, https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-34-screenshot-thumb.png?resize=625,625 625w" sizes="auto, (max-width: 400px) 100vw, 400px" /></a>Forgetting to drink regularly is common for those with ADHD, and T.A.S.C. provides a gentle visual reminder to, well, take a sip every now and again. An IR emitter and photodiode detect whether a beverage is on the coaster, and if so, there&#8217;s a gentle ramp-up of notification culminating in a color and vibration pattern every fifteen minutes. Build photos and schematic are on the project page, and <a href="https://github.com/awall9999/T.A.S.C." target="_blank">software sits in GitHub</a>.</p>
-<p>[Alain] found it a fun build that provides a nice accent to his office, but it has another advantage in that it&#8217;s self-contained and circumspect in its behavior. Unlike a phone-based timer, it doesn&#8217;t bring any additional distraction baggage to the table. Watch it in action in the brief video, embedded below.</p>
-<p>While you may or may not find a hydration reminder useful, this project might get you thinking about automation and helpful assistance for daily tasks as a time-saver. Believe it or not, it turns out that <a href="https://hackaday.com/2021/05/15/should-i-automate-this/">just about any task is worth the effort of automating</a> if it&#8217;s repetitive enough.</p>
-<p><span id="more-1435089"></span></p>
-<p><iframe loading="lazy" title="T.A.S.C. Take A Sip Coaster" width="800" height="450" src="https://www.youtube.com/embed/irlbQyxfxQA?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1435089</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-40-screenshot-banner.png" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-40-screenshot-banner.png" medium="image">
-			<media:title type="html">T.A.S.C. Take A Sip Coaster 0-40 screenshot-banner</media:title>
-		</media:content>
-
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-34-screenshot-thumb.png?w=400" medium="image" />
 	</item>
 	</channel>
 </rss>
