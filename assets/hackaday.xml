@@ -13,7 +13,7 @@
 	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
 	<link>https://hackaday.com</link>
 	<description>Fresh hacks every day</description>
-	<lastBuildDate>Fri, 18 Dec 2026 10:10:59 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 18 Dec 2026 20:20:30 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,9 +21,165 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>Flippin&#8217; Awesome 50&#215;9 Display Only Needs 9 Solenoids and a Motor</title>
+		<link>https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/</link>
+					<comments>https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/#respond</comments>
+		
+		<dc:creator><![CDATA[Tyler August]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 19:30:00 +0000</pubDate>
+				<category><![CDATA[classic hacks]]></category>
+		<category><![CDATA[electromechanical display]]></category>
+		<category><![CDATA[ESP32]]></category>
+		<category><![CDATA[solenoids]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1439295</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=1536,864 1536w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1439297" data-permalink="https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/fliptrack-feat/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="FlipTrack-feat" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?w=800" /></div>Flip dot displays are great, but wiring up all those flip dots is a major PITA. What if you didn&#8217;t have to? [griffotron] flips the whole idea of the electromechanical <a href="https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=1536,864 1536w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1439297" data-permalink="https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/fliptrack-feat/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="FlipTrack-feat" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?w=800" /></div><p>Flip dot displays are great, but wiring up all those flip dots is a major PITA. What if you didn&#8217;t have to? [griffotron] flips the whole idea of the electromechanical display on its head by introducing a brilliant scanning mechanism that lets his <a href="https://github.com/griffotron/FlipTrack" target="_blank">open source FlipTrack project</a> get by with just nine solenoids and one motor. Even better, it should scale very easily upwards from the 50 x 9 pixel implementation you can see <a href="https://www.youtube.com/watch?v=t78lDbjub_c" target="_blank">in the video</a> embedded below.</p>
+<p>The basic idea is very simple: a NEMA 17 stepper motor drags a sled along the back of the display that holds one column worth of solenoids. In this case, that is nine of them, but there&#8217;s no reason you couldn&#8217;t build it taller. As the sled chugs along, the solenoids flip the printed plastic pixels as required thanks to the special cam shape [griffotron] designed and low-friction piano wire axles. This all requires careful timing, but the ESP32 driving the project runs more than fast enough to do it.</p>
+<p>It is much slower to update than a flip-dot display, and will get slower the longer the display is built, since it actuates one column at a time. But it makes for a wonderfully clacky marquee that [griffotron]&#8217;s wife thinks sounds like an active war zone. Tastes differ, but we like it.</p>
+<p>The idea isn&#8217;t totally new: [griffotron] admits to taking inspiration from a defunct startup called BERG which had the same basic mechanism of operation. True <a href="https://hackaday.com/2023/03/03/a-close-look-at-how-flip-dot-displays-really-work/">flip-dot displays work differently</a>, and allow full refresh for things like <a href="https://hackaday.com/2026/09/27/enormous-fluid-simulation-on-flip-dots-is-also-enormous-amount-of-work/">displaying fluid simulations</a>, but for a clock or a marquee, this looks flippin&#8217; awesome.</p>
+<p>Thanks to [Christian] and [DavidO] and [Hari Wiguna] for the nearly simultaneous tip!</p>
+<p><span id="more-1439295"></span></p>
+<p><iframe title="Flipping 450 pixels with 9 solenoids and precision timing - open source mechanical display (ESP32)" width="800" height="450" src="https://www.youtube.com/embed/t78lDbjub_c?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1439295</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg" medium="image">
+			<media:title type="html">FlipTrack-feat</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>Hackaday Podcast Episode 399: SDRs Aplenty, ESPNow Everywhere, and Random Rants</title>
+		<link>https://hackaday.com/2026/12/18/hackaday-podcast-episode-399-sdrs-aplenty-espnow-everywhere-and-random-rants/</link>
+					<comments>https://hackaday.com/2026/12/18/hackaday-podcast-episode-399-sdrs-aplenty-espnow-everywhere-and-random-rants/#comments</comments>
+		
+		<dc:creator><![CDATA[Jenny List]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 18:00:10 +0000</pubDate>
+				<category><![CDATA[Hackaday Columns]]></category>
+		<category><![CDATA[Podcasts]]></category>
+		<category><![CDATA[Hackaday Podcast]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1435699&#038;preview=true&#038;preview_id=1435699</guid>
+
+					<description><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg 3000w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=400,242 400w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=800,484 800w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=1536,929 1536w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=2048,1239 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="202654" data-permalink="https://hackaday.com/2016/05/02/blue-ribbon-microphone/microphone/" data-orig-file="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg" data-orig-size="3000,1815" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="Microphone" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?w=800" /></div>Another all-European episode today, as Elliot is joined by Jenny List for a look at the week in Hackaday. We start off with the story of the week, in which <a href="https://hackaday.com/2026/12/18/hackaday-podcast-episode-399-sdrs-aplenty-espnow-everywhere-and-random-rants/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg 3000w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=400,242 400w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=800,484 800w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=1536,929 1536w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=2048,1239 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="202654" data-permalink="https://hackaday.com/2016/05/02/blue-ribbon-microphone/microphone/" data-orig-file="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg" data-orig-size="3000,1815" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="Microphone" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?w=800" /></div><p>Another all-European episode today, as Elliot is joined by Jenny List for a look at the week in Hackaday. We start off with the story of the week, in which the signature of random number generators was detected  across the data behind multiple scientific papers. Given that this kind of numerical trickery isn&#8217;t so far from Elliot&#8217;s field, you can bet he has Views.</p>
+<p>Then we take a look at an interesting development in open-source firmware, a Chinese scope meter whose manufacturer embraced a better firmware than their own. Meanwhile in the stand-out hacks of the week we have a wireless flavour, with ESPNow on a Raspberry Pi microcontroller, an up-to-date replacement for the RTL-SDR, and an ESP32 becoming an LTE modem. It&#8217;s an exciting time to be in the SDR space. Then in quick hacks we&#8217;re in BASIC country, and for the first time on Hackaday we have an MCA card for your PS/2.</p>
+<p>One of the joys of being part of the Hackaday team comes in our colleagues, and the depth of specialist knowledge they possess. This week it&#8217;s [Mike Kershaw] we&#8217;re featuring, with a pithy low-down on the router malfunction behind the US air traffic control outage. Anyone who has ever worked with network infrastructure should break out in a cold sweat.</p>
+<p>And finally, we mark the passing of Christopher Curry, a true giant of the microcomputer industry. If you&#8217;re British and of a certain age then you learned computing on a BBC Microcomputer, and if you&#8217;re not then you&#8217;ll recognise his company Acorn as the &#8220;A&#8221;, in &#8220;ARM&#8221;.</p>
+<p>Check out the links if you want to follow along, and as always, tell us what you think about this episode in the comments!</p>
+<div style="max-width: 580px; margin: auto;"><iframe loading="lazy" style="border: none;" title="Libsyn Player" src="//html5-player.libsyn.com/embed/episode/id/44166567/height/90/theme/custom/thumbnail/yes/direction/backward/render-playlist/no/custom-color/000000/" width="100%" height="90" scrolling="no" allowfullscreen="allowfullscreen"></iframe></div>
+<p><a href="https://traffic.libsyn.com/secure/hackaday/Hackaday_Podcast-Ep399.mp3" target="_blank">Download this episode your own darn self</a>!</p>
+<div id="sidebar-mobile-1" class="widget_text widget_custom_html amr_widget"><span style="display: none">Where to Follow Hackaday Podcast</span><div class="textwidget custom-html-widget"><h3>Places to follow Hackaday podcasts:</h3>
+
+<ul>
+	<li><a href="https://itunes.apple.com/us/podcast/hackaday-podcast/id1447409683" target="_blank">iTunes</a></li>
+	<li><a href="https://open.spotify.com/show/3NRV0mhZa8xeRT0EyLPaIp" target="_blank">Spotify</a></li>
+	<li><a href="https://www.stitcher.com/podcast/hackaday-podcast" target="_blank">Stitcher</a></li>
+	<li><a href="http://hackaday.libsyn.com/rss" target="_blank">RSS</a></li>
+		<li><a href="https://www.youtube.com/playlist?list=PL_tws4AXg7avHK_ATXLG2sy-AtkgXmfB7" target="_blank">YouTube</a></li>
+	<li><a href="https://hackaday.libsyn.com/">Check
+		out our Libsyn landing page</a></li>
+</ul></div></div>
+<p><span id="more-1435699"></span></p>
+<h2 style="margin-bottom: 0.7rem;">Episode 398 Show Notes:</h2>
+<h4>News:</h4>
+<ul>
+<li><a href="https://hackaday.com/2026/12/15/rngesus-takes-the-wheel-in-a-surprising-number-of-papers/">RNGesus Takes The Wheel In A Surprising Number Of Papers</a></li>
+<li><a href="https://hackaday.com/2026/12/15/better-firmware-for-your-chinese-scopemeter/">Better Firmware For Your Chinese Scopemeter</a></li>
+</ul>
+<h4>Interesting Hacks of the Week:</h4>
+<ul>
+<li><a href="https://hackaday.com/2026/12/12/raspberry-pi-zero-w-now-speaks-espnow/">Raspberry Pi Zero W Now Speaks ESPNow</a>
+<ul>
+<li><a href="https://github.com/gmag11/QuickESPNow" target="_blank">GitHub &#8211; gmag11/QuickESPNow: Wrapper for easy use of ESP-NOW on ESP32 and ESP8266 · GitHub</a></li>
+<li><a href="https://github.com/biemster/espmqttnow" target="_blank">GitHub &#8211; biemster/espmqttnow: Bridge between ESPNOW and MQTT · GitHub</a></li>
+<li><a href="https://hackaday.io/project/161896-linux-espnow" target="_blank">Linux-ESPNOW</a></li>
+<li><a href="https://github.com/RuhanSA079/ESP-NOW_OTA" target="_blank">GitHub &#8211; RuhanSA079/ESP-NOW_OTA: An ESP-NOW OTA updater that can remotely update devices in the field over ESP-NOW, that does not have any &#8220;WiFi&#8221; router available nearby. · GitHub</a></li>
+</ul>
+</li>
+<li><a href="https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/">A Modern Alternative To RTL-SDR</a>
+<ul>
+<li><a href="https://www.wch-ic.com/products/CH32V407.html" target="_blank">WCH Dual High-speed and Vector Extension MCU CH32V407</a></li>
+<li><a href="https://hackaday.com/2016/03/23/michael-ossmann-makes-you-an-rf-design-hero/">Michael Ossmann Makes You An RF Design Hero</a></li>
+</ul>
+</li>
+<li><a href="https://hackaday.com/2026/12/14/telly-boy-makes-color-tv-on-any-microcontroller/">Telly Boy Makes Color TV On Any Microcontroller</a></li>
+<li><a href="https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/">Random Bits From Nuclear Decay Made Publicly Available</a>
+<ul>
+<li><a href="https://www.fourmilab.ch/hotbits/" target="_blank">HotBits: Genuine Random Numbers</a></li>
+<li><a href="https://hackaday.com/2014/12/19/nist-randomness-beacon/">Towards The Perfect Coin Flip: The NIST Randomness Beacon</a></li>
+<li><a href="https://quantumnumbers.anu.edu.au/" target="_blank">Quantum Random Numbers</a></li>
+<li><a href="https://hackaday.com/2017/02/14/retrotechtacular-ernie/">Retrotechtacular: ERNIE</a></li>
+</ul>
+</li>
+<li><a href="https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/">The Best Paper For Toner Transfer</a>
+<ul>
+<li><a href="https://hackaday.com/2026/09/29/improved-double-sided-toner-transfer-method/">Improved Double-Sided Toner Transfer Method</a></li>
+<li><a href="https://hackaday.com/2016/09/12/take-your-pcbs-from-good-to-great-toner-transfer/">Take Your PCBs From Good To Great: Toner Transfer</a></li>
+</ul>
+</li>
+<li><a href="https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers/">A Bluetooth Bridge For Google Stadia Controllers</a>
+<ul>
+<li><a href="https://hackaday.com/2023/01/15/stadia-says-goodbye-with-bluetooth-and-crap-game/">Stadia Says Goodbye With Bluetooth And Crap Game</a></li>
+<li><a href="https://hackaday.com/2021/01/10/careful-drilling-keeps-stadia-from-listening-in/">Careful Drilling Keeps Stadia From Listening In</a></li>
+</ul>
+</li>
+<li><a href="https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/">ESP32 SDR Breaks Into LTE — Just Beware The FCC</a>
+<ul>
+<li><a href="https://hackaday.com/2026/10/03/the-esp32-an-sdr-in-itself/">The ESP32, An SDR In Itself</a></li>
+</ul>
+</li>
+</ul>
+<h4>Quick Hacks:</h4>
+<ul>
+<li>Elliot&#8217;s Picks:
+<ul>
+<li><a href="https://hackaday.com/2026/12/15/tiny-basic-for-arduino-goes-to-hello-world-in-a-flash/">Tiny BASIC For Arduino Goes To ‘Hello World’ In A Flash</a></li>
+<li><a href="https://hackaday.com/2016/10/27/basic-interpreter-hidden-in-esp32-silicon/">BASIC Interpreter Hidden In ESP32 Silicon</a></li>
+<li><a href="https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/">WiFi Detector Uses Vintage Analog Dial</a></li>
+<li><a href="https://hackaday.com/2026/12/11/new-project-brings-nifty-features-to-steamvr-lighthouse-trackers/">New Project Brings Nifty Features To SteamVR Lighthouse Trackers</a></li>
+<li><a href="https://hackaday.com/2016/12/21/alan-yates-why-valves-lighthouse-cant-work/">Alan Yates: Why Valve’s Lighthouse Can’t Work</a></li>
+</ul>
+</li>
+<li>Jenny&#8217;s Picks:
+<ul>
+<li><a href="https://hackaday.com/2026/12/12/building-an-rc-112-scale-sr-n4-hovercraft-to-carry-rc-cars/">Building An RC 1:12 Scale SR.N4 Hovercraft To Carry RC Cars</a></li>
+<li><a href="https://hackaday.com/2026/12/11/who-says-a-raspberry-pi-cant-run-dos/">Who Says A Raspberry Pi Can’t Run DOS!</a></li>
+<li><a href="https://hackaday.com/2026/12/14/your-atari-st-can-now-speak-meshcore/">Your Atari ST Can Now Speak MeshCore</a></li>
+<li><a href="https://hackaday.com/2026/12/11/the-mca-card-you-always-wanted/">The MCA Card You Always Wanted</a></li>
+</ul>
+</li>
+</ul>
+<h4>Can&#8217;t-Miss Articles:</h4>
+<ul>
+<li><a href="https://hackaday.com/2026/12/10/grounded-by-a-router-one-friday-afternoon-change-stopped-american-aviation/">Grounded By A Router: One Friday Afternoon Change Stopped American Aviation</a></li>
+<li><a href="https://hackaday.com/2026/12/15/farewell-christopher-curry-who-planted-the-acorn/">Farewell Christopher Curry, Who Planted The Acorn</a>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Micro_Men" target="_blank">Wikipedia: <em>Micro Men</em></a></li>
+<li><a href="https://www.youtube.com/@TheCentreforComputingHistory" target="_blank">The Centre for Computing History &#8211; YouTube</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/18/hackaday-podcast-episode-399-sdrs-aplenty-espnow-everywhere-and-random-rants/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1435699</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg" medium="image">
+			<media:title type="html">Microphone</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>This Week In Security: MediaTek Wi-Fi, Dirty Wrap, NemesIIS Fallout, AI Hulud</title>
 		<link>https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/</link>
-					<comments>https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/#respond</comments>
+					<comments>https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/#comments</comments>
 		
 		<dc:creator><![CDATA[Mike Kershaw]]></dc:creator>
 		<pubDate>Fri, 18 Dec 2026 15:00:11 +0000</pubDate>
@@ -58,8 +214,8 @@
 		<category><![CDATA[WPA3]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1435725</guid>
 
-					<description><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg 800w, https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg?resize=400,242 400w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="188080" data-permalink="https://hackaday.com/2016/01/26/the-dark-arts-meet-the-lulzsec-hackers/darkarts/" data-orig-file="https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg" data-orig-size="800,484" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="DarkArts" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg?w=800" /></div>If you have a router running stock firmware with a MediaTek Wi-Fi chipset, there&#8217;s a decent chance anyone in radio range can join your network without the password. [Mohammed al-Ramadany] <a href="https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg 800w, https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg?resize=400,242 400w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="188080" data-permalink="https://hackaday.com/2016/01/26/the-dark-arts-meet-the-lulzsec-hackers/darkarts/" data-orig-file="https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg" data-orig-size="800,484" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="DarkArts" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg?w=800" /></div><p>If you have a router running stock firmware with a MediaTek Wi-Fi chipset, there&#8217;s a decent chance anyone in radio range can join your network without the password. [Mohammed al-Ramadany] <a href="https://www.openwall.com/lists/oss-security/2026/12/12/5" target="_blank">posted a full disclosure</a> to the oss-security list on December 12 covering <code>mt_wifi</code>, MediaTek&#8217;s proprietary access point driver, which ships in the stock firmware of routers from GL.iNet, ASUS, Xiaomi, TP-Link, Cudy, and others. The bugs were demonstrated over the air against his own GL.iNet GL-MT6000, from a device that didn&#8217;t know the Wi-Fi password.</p>
+					<description><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg 800w, https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg?resize=400,242 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="188080" data-permalink="https://hackaday.com/2016/01/26/the-dark-arts-meet-the-lulzsec-hackers/darkarts/" data-orig-file="https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg" data-orig-size="800,484" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="DarkArts" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg?w=800" /></div>If you have a router running stock firmware with a MediaTek Wi-Fi chipset, there&#8217;s a decent chance anyone in radio range can join your network without the password. [Mohammed al-Ramadany] <a href="https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg 800w, https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg?resize=400,242 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="188080" data-permalink="https://hackaday.com/2016/01/26/the-dark-arts-meet-the-lulzsec-hackers/darkarts/" data-orig-file="https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg" data-orig-size="800,484" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="DarkArts" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg?w=800" /></div><p>If you have a router running stock firmware with a MediaTek Wi-Fi chipset, there&#8217;s a decent chance anyone in radio range can join your network without the password. [Mohammed al-Ramadany] <a href="https://www.openwall.com/lists/oss-security/2026/12/12/5" target="_blank">posted a full disclosure</a> to the oss-security list on December 12 covering <code>mt_wifi</code>, MediaTek&#8217;s proprietary access point driver, which ships in the stock firmware of routers from GL.iNet, ASUS, Xiaomi, TP-Link, Cudy, and others. The bugs were demonstrated over the air against his own GL.iNet GL-MT6000, from a device that didn&#8217;t know the Wi-Fi password.</p>
 <p>Most Linux-based routers split the job of running a Wi-Fi network in two: the driver moves frames, and <code>hostapd</code>, an open-source program that researchers have been picking apart for twenty years, handles logins, the WPA2 and WPA3 handshakes, and key generation. The problem is that <code>mt_wifi</code> doesn&#8217;t use <code>hostapd</code>. Instead, it does all of that itself, inside the kernel, including generating its own random numbers. &#8220;Nobody outside Mediatek gets to read the code,&#8221; [al-Ramadany] writes in his <a href="https://subjective.work/blog/saenguine/en.html" target="_blank">full writeup</a>, though he admits that copies of the source have leaked into third-party OpenWrt forks on GitHub.</p>
 <p><span id="more-1435725"></span></p>
 <p>The worst bug disclosed is a full authentication bypass that works on both WPA2 and WPA3, including WPA3-only networks with management frame protection required. An association request containing a WPS element (the push-button pairing feature) is accepted without the driver checking the rest of the request, or even whether or not WPS is actually enabled, on any network with a visible SSID. Combined with a quirk in how a refused association is cleaned up, the attacker ends up in a 4-way handshake where the master key is 32 bytes of zeros and both MAC addresses are zeros too. The only unknown left is the router&#8217;s nonce &#8212; a random number used once &#8212; which it never sends, but which is computed from an all-zero key, an all-zero address, and the kernel&#8217;s tick counter.</p>
@@ -149,7 +305,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>3</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1435725</post-id>
@@ -171,7 +327,7 @@
 		<category><![CDATA[reinforcement learning]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1435486</guid>
 
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png 1920w, https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png?resize=1536,864 1536w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1435539" data-permalink="https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/my-robot-can-see-only-one-dot-can-it-still-drive_-_-reinforcement-learning-10-7-screenshot/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="My Robot Can See Only ONE Dot. Can It Still Drive_ _ Reinforcement Learning 10-7 screenshot" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png?w=800" /></div>Line followers have been a popular project since the analog electronics days, through now in the digital era microcontrollers have largely taken the job over. Recently, [PeithonKing] set about building <a href="https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/" class="read-more">&#8230;read more</a>]]></description>
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png 1920w, https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1435539" data-permalink="https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/my-robot-can-see-only-one-dot-can-it-still-drive_-_-reinforcement-learning-10-7-screenshot/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="My Robot Can See Only ONE Dot. Can It Still Drive_ _ Reinforcement Learning 10-7 screenshot" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png?w=800" /></div>Line followers have been a popular project since the analog electronics days, through now in the digital era microcontrollers have largely taken the job over. Recently, [PeithonKing] set about building <a href="https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/" class="read-more">&#8230;read more</a>]]></description>
 										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png 1920w, https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1435539" data-permalink="https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/my-robot-can-see-only-one-dot-can-it-still-drive_-_-reinforcement-learning-10-7-screenshot/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="My Robot Can See Only ONE Dot. Can It Still Drive_ _ Reinforcement Learning 10-7 screenshot" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png?w=800" /></div><p>Line followers have been a popular project since the analog electronics days, through now in the digital era microcontrollers have largely taken the job over. Recently, <a href="https://github.com/PeithonKing/Learning_Reinforcement_Learning/tree/main/line_follower_v2" target="_blank">[PeithonKing] set about building one using reinforcement learning techniques</a>, with some interesting results.</p>
 <p>[PeithonKing] didn&#8217;t build a physical line following robot; instead, he worked on an algorithm for a line-following &#8216;bot existing in a simulated environment. It was created with a Soft-Actor Critic (SAC) reinforcement learning algorithm, where the algorithm was given sensor data on the environment around it, and rewards for exhibiting the correct behavior.</p>
 <p>After some work and training, [PeithonKing] saw a viable line following algorithm develop for the simulated &#8216;bot, though it had trouble on square tracks with 90-degree corners. However, he soon found that adding some memory helped. By giving the algorithm access to both past states and current sensor states, it was better able to track the line in these difficult conditions.</p>
@@ -181,7 +337,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
+			<slash:comments>4</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1435486</post-id>
@@ -203,15 +359,15 @@
 		<category><![CDATA[Raspberry Pi 5]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1435668</guid>
 
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1435676" data-permalink="https://hackaday.com/2026/12/18/fresh-baked-apple-pi-brings-back-hackintosh/hackintoshpi/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="HackintoshPi" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg?w=800" /></div>Not so long ago, back when Macs ran on Intel x86 CPUs, there was a thriving community of &#8220;Hackintosh&#8221; enthusiasts trying to run Curputino&#8217;s operating system on PC hardware. That&#8217;s <a href="https://hackaday.com/2026/12/18/fresh-baked-apple-pi-brings-back-hackintosh/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1435676" data-permalink="https://hackaday.com/2026/12/18/fresh-baked-apple-pi-brings-back-hackintosh/hackintoshpi/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="HackintoshPi" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg?w=800" /></div><p>Not so long ago, back when Macs ran on Intel x86 CPUs, there was a thriving community of &#8220;Hackintosh&#8221; enthusiasts trying to run Curputino&#8217;s operating system on PC hardware. That&#8217;s all been fading out since Apple Silicon took over, but perhaps not forever: Apple Silicon is ARM based, and so is the Raspberry Pis. Could you run macOS on a powerful enough Pi? As [Jeff Geerling] shows in a recent video, technically, yes. What he&#8217;s playing with is [Cam396]&#8217;s <a href="https://github.com/Cam396/ProjectMalum" target="_blank">ProjectMalum, which is an open-source project</a> to run Stock macOS 27.2.1 on a Raspberry Pi 5 with 8 GB of RAM.</p>
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1435676" data-permalink="https://hackaday.com/2026/12/18/fresh-baked-apple-pi-brings-back-hackintosh/hackintoshpi/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="HackintoshPi" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg?w=800" /></div>Not so long ago, back when Macs ran on Intel x86 CPUs, there was a thriving community of &#8220;Hackintosh&#8221; enthusiasts trying to run Cupertino&#8217;s operating system on PC hardware. That&#8217;s <a href="https://hackaday.com/2026/12/18/fresh-baked-apple-pi-brings-back-hackintosh/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1435676" data-permalink="https://hackaday.com/2026/12/18/fresh-baked-apple-pi-brings-back-hackintosh/hackintoshpi/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="HackintoshPi" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg?w=800" /></div><p>Not so long ago, back when Macs ran on Intel x86 CPUs, there was a thriving community of &#8220;Hackintosh&#8221; enthusiasts trying to run Cupertino&#8217;s operating system on PC hardware. That&#8217;s all been fading out since Apple Silicon took over, but perhaps not forever: Apple Silicon is ARM based, and so is the Raspberry Pis. Could you run macOS on a powerful enough Pi? As [Jeff Geerling] shows in a recent video, technically, yes. What he&#8217;s playing with is [Cam396]&#8217;s <a href="https://github.com/Cam396/ProjectMalum" target="_blank">ProjectMalum, which is an open-source project</a> to run Stock macOS 27.2.1 on a Raspberry Pi 5 with 8 GB of RAM.</p>
 <p>It is early days yet for the project, so it might be more accurate to say macOS walks, or perhaps limps, on the Pi. But it <em>does</em> boot to desktop, and it can run some applications&#8230;slowly. [Jeff] starts the video with the calculator app, and is able to slide it around the screen at a blistering 2 FPS. The old dancing bear comparison is apt here: it&#8217;s not how well it dances, but that it dances at all that is impressive. That bear is dancing on the bare metal of the Raspberry Pi&#8217;s VideoCore 7 GPU, after booting from an NVMe drive. WiFi Works, as does USB, but, as [Cam396] tells you on ProjectMalum&#8217;s GitHub readme, it&#8217;s certainly not a daily driver. Still, if you&#8217;d asked us last week if you could load OSX on a Pi just because it&#8217;s ARM architecture, we&#8217;d have said &#8220;Only with a virtual machine.&#8221; Yet here we are, looking at a binary translation layer and a set of drivers.</p>
 <p>Perhaps we were too pessimistic in 2025 when we pronounced the <a href="https://hackaday.com/2025/07/08/the-end-of-the-hackintosh-is-upon-us/">end of the Hackintosh</a>. Of course this past year we did see something <a href="https://hackaday.com/2026/09/12/this-mac-is-open-source-hardware/">you might call a 68k Hackintosh</a>, but given you can emulate the <a href="https://hackaday.com/2024/06/20/probably-the-cheapest-mac-emulation-hardware/">68k on an RP2040</a>, that&#8217;s perhaps not as dramatic as modern macOS on a much more powerful Raspberry Pi. <span id="more-1435668"></span></p>
 <p><iframe loading="lazy" title="macOS 27.2 boots on a Raspberry Pi 5 (bare metal)" width="800" height="450" src="https://www.youtube.com/embed/L3oUDz2OC5E?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/18/fresh-baked-apple-pi-brings-back-hackintosh/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
+			<slash:comments>10</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1435668</post-id>
@@ -242,7 +398,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/17/tearing-down-defunct-mining-hardware/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
+			<slash:comments>5</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1435487</post-id>
@@ -282,69 +438,6 @@
 		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/armacb_image20_147cbb-e1797482744474.jpg" />
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/armacb_image20_147cbb-e1797482744474.jpg" medium="image">
 			<media:title type="html">armacb_image20_147cbb</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>A Versatile Keyboard Firmware Written In Rust</title>
-		<link>https://hackaday.com/2026/12/17/a-versatile-keyboard-firmware-written-in-rust/</link>
-					<comments>https://hackaday.com/2026/12/17/a-versatile-keyboard-firmware-written-in-rust/#comments</comments>
-		
-		<dc:creator><![CDATA[Zoe Skyforest]]></dc:creator>
-		<pubDate>Fri, 18 Dec 2026 00:00:32 +0000</pubDate>
-				<category><![CDATA[Peripherals Hacks]]></category>
-		<category><![CDATA[firmware]]></category>
-		<category><![CDATA[keyboard]]></category>
-		<category><![CDATA[keyboard firmware]]></category>
-		<category><![CDATA[mechanical keyboard]]></category>
-		<category><![CDATA[rmk]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1435483</guid>
-
-					<description><![CDATA[<div><img width="800" height="449" src="https://hackaday.com/wp-content/uploads/2026/12/pando-e1797481707924.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" data-attachment-id="1435518" data-permalink="https://hackaday.com/2026/12/17/a-versatile-keyboard-firmware-written-in-rust/pando/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/pando-e1797481707924.jpg" data-orig-size="2700,1517" data-comments-opened="1" data-image-title="pando" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/pando-e1797481707924.jpg?w=800" /></div>A keyboard isn&#8217;t too hard to build from the ground up. With that said, there is a certain degree of reinventing the wheel when it comes to things like the firmware. <a href="https://hackaday.com/2026/12/17/a-versatile-keyboard-firmware-written-in-rust/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="449" src="https://hackaday.com/wp-content/uploads/2026/12/pando-e1797481707924.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" data-attachment-id="1435518" data-permalink="https://hackaday.com/2026/12/17/a-versatile-keyboard-firmware-written-in-rust/pando/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/pando-e1797481707924.jpg" data-orig-size="2700,1517" data-comments-opened="1" data-image-title="pando" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/pando-e1797481707924.jpg?w=800" /></div><p>A keyboard isn&#8217;t <em>too</em> hard to build from the ground up. With that said, there is a certain degree of reinventing the wheel when it comes to things like the firmware. It can be a bit of a grind to reimplement stuff that has already been figured out by others. If you want a firmware that&#8217;s simply ready to go, <a href="https://github.com/rmk-rs/rmk" target="_blank">you might like to check out RMK.</a></p>
-<p>RMK is written in Rust. If you&#8217;re one of the <em>cool kids</em>, you&#8217;ll dig that, and if you&#8217;re not, you&#8217;ll probably resign yourself to just burning it to a chip and not tinkering with it because you don&#8217;t like the syntax. Either way, you&#8217;ll find it useful because it runs on a wide variety of microcontrollers, including the ESP32, STM32, and RP2040.</p>
-<p>It offers neat features like dynamic customization of the keymap, split keyboard functionality, layer switching, media controls, and even mouse controls. It can also be used to build a Bluetooth wireless keyboard if that&#8217;s your desire. It&#8217;s also just generally optimized to be a <em>good</em> keyboard firmware with low latency—2 ms wired, 10 ms wireless—and with low power draw. The project page notes that a 2000 mAh battery should allow your wireless build to run for months.</p>
-<p>There are lots of cool keyboards out there <a href="https://github.com/jyap808/pando-rmk" target="_blank">already built with RMK</a>. Yours could be the next! Or, you could check out some other fun keyboards <a href="https://hackaday.com/2024/07/18/mechanical-keyboard-laptop-clacktop/">we&#8217;ve featured over the years</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/17/a-versatile-keyboard-firmware-written-in-rust/feed/</wfw:commentRss>
-			<slash:comments>6</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1435483</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/pando-e1797481707924.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/pando-e1797481707924.jpg" medium="image">
-			<media:title type="html">pando</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>ESP32 SDR Breaks Into LTE &#8212; Just Beware the FCC</title>
-		<link>https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/</link>
-					<comments>https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/#comments</comments>
-		
-		<dc:creator><![CDATA[Tyler August]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 21:00:32 +0000</pubDate>
-				<category><![CDATA[Radio Hacks]]></category>
-		<category><![CDATA[ESP32]]></category>
-		<category><![CDATA[lte modem]]></category>
-		<category><![CDATA[sdr]]></category>
-		<category><![CDATA[software-defined radio]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1435634</guid>
-
-					<description><![CDATA[<div><img width="800" height="415" src="https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg 900w, https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg?resize=250,130 250w, https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg?resize=400,208 400w, https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg?resize=800,415 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1435644" data-permalink="https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/esp32-s3-lte-antenna/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg" data-orig-size="900,467" data-comments-opened="1" data-image-title="ESP32-S3-LTE-antenna" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg?w=800" /></div>Now that the ESP32 has given up its radio secrets and become a viable software defined radio (SDR) module, we&#8217;ve been watching with great interest the projects it enables. This <a href="https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="415" src="https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg 900w, https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg?resize=250,130 250w, https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg?resize=400,208 400w, https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg?resize=800,415 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1435644" data-permalink="https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/esp32-s3-lte-antenna/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg" data-orig-size="900,467" data-comments-opened="1" data-image-title="ESP32-S3-LTE-antenna" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg?w=800" /></div><p>Now that the ESP32 has given up its radio secrets and become a viable software defined radio (SDR) module, we&#8217;ve been watching with great interest the projects it enables. This next one is as impressive as it is likely to get you in to trouble:<a href="https://github.com/jonathanmuller/NoModem" target="_blank"> a functional LTE cellular modem </a>based on the ESP32-S3 which creator [jonathan muller] is careful to only test in a shielded lab to avoid regulatory hurdles.</p>
-<p>In principle, it makes perfect sense; LTE is just another radio mode, and many of its bands are within the frequencies the ESP32&#8217;s radio is capable of modulating. In the<a href="https://www.reddit.com/r/esp32/comments/1yn1op0/next_episode_of_the_esp32_as_an_sdr_its_an_lte/" target="_blank"> accompanying reddit post</a>, [jonathan]&#8217;s tests, he claims the biggest pain is the precise millisecond timing required: when the standard says you need to reply in 4 ms, that means 4 ms, not 3.9 ms or 4.1 ms. Between the timing and the frequency lock, the onboard crystal isn&#8217;t steady enough so [jonathan] is syncing with the cell signal itself. Again, that signal is from test equipment, not a public cell tower, as the LTE bands are very carefully regulated. You might get away with <a href="https://hackaday.com/2018/04/03/filter-your-pi-and-be-a-responsible-pirate/">pirate radio</a> on some bands, but this one is surely not one.</p>
-<p>He&#8217;s also got a SoftSIM that does enable networking, via <a href="https://github.com/onomondo/onomondo-uicc" target="_blank">onomondo-uicc, </a>with DNS, UDP and TCP working in the lab&#8211; though not perfectly, as the uplink takes around two seconds per packet. If you want that LTE networking goodness without angering regulatory agencies, <a href="https://hackaday.com/2024/08/19/portable-router-build-finding-an-lte-modem/">there are options</a>. If you&#8217;re specifically interested in pairing a cellular modem with an ESP32, you might <a href="https://hackaday.com/2025/08/16/walter-is-a-tiny-cellular-modem-for-your-projects/">take a look at walter</a>. In case you missed it, yeah, <a href="https://hackaday.com/2026/10/03/the-esp32-an-sdr-in-itself/">the ESP32 is an SDR now.</a></p>
-<p>While this project is of only academic interest to the law-abiding, it <em>is</em> very interesting&#8211; we got tips from [Oliver], [scott], [Solar Enthusiast] and [jonathan] and possibly more before this publishes. Thanks to all of you who wrote in!</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/feed/</wfw:commentRss>
-			<slash:comments>16</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1435634</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg" medium="image">
-			<media:title type="html">ESP32-S3-LTE-antenna</media:title>
 		</media:content>
 	</item>
 	</channel>
