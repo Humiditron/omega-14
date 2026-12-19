@@ -13,7 +13,7 @@
 	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
 	<link>https://hackaday.com</link>
 	<description>Fresh hacks every day</description>
-	<lastBuildDate>Fri, 18 Dec 2026 20:20:30 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 18 Dec 2026 22:23:51 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,9 +21,44 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>Which Is Faster, Z80 Or 6502? Answering The Ultimate 1980s Playground Question</title>
+		<link>https://hackaday.com/2026/12/18/which-is-faster-z80-or-6502-answering-the-ultimate-1980s-playground-question/</link>
+					<comments>https://hackaday.com/2026/12/18/which-is-faster-z80-or-6502-answering-the-ultimate-1980s-playground-question/#comments</comments>
+		
+		<dc:creator><![CDATA[Jenny List]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 21:00:43 +0000</pubDate>
+				<category><![CDATA[Retrocomputing]]></category>
+		<category><![CDATA[6502]]></category>
+		<category><![CDATA[BBC Micro]]></category>
+		<category><![CDATA[commodore 64]]></category>
+		<category><![CDATA[z80]]></category>
+		<category><![CDATA[ZX Spectrum]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1439302</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/z80vs6502-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/z80vs6502-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/12/z80vs6502-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/z80vs6502-featured.jpg?resize=400,225 400w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1439334" data-permalink="https://hackaday.com/2026/12/18/which-is-faster-z80-or-6502-answering-the-ultimate-1980s-playground-question/z80vs6502-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/z80vs6502-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="z80vs6502-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/z80vs6502-featured.jpg?w=800" /></div>In the height of the 1980s home computer revolution, probably 95% or so of schoolkids would spend their time playing Elite, or Jet Set Willy. The other 5% would take their computers <a href="https://hackaday.com/2026/12/18/which-is-faster-z80-or-6502-answering-the-ultimate-1980s-playground-question/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/z80vs6502-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/z80vs6502-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/12/z80vs6502-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/z80vs6502-featured.jpg?resize=400,225 400w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1439334" data-permalink="https://hackaday.com/2026/12/18/which-is-faster-z80-or-6502-answering-the-ultimate-1980s-playground-question/z80vs6502-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/z80vs6502-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="z80vs6502-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/z80vs6502-featured.jpg?w=800" /></div><p>In the height of the 1980s home computer revolution, probably 95% or so of schoolkids would spend their time playing <em>Elite</em>, or <em>Jet Set Willy</em>. The other 5% would take their computers and run with them, becoming the programmers and engineers of the following decades. But different kids had different machines, and kids are competitive. So the playground argument of the day among them was one of processor architecture, a bitterly fought battle between Z80 and 6502. Which was faster? Decades later, <a href="https://www.youtube.com/watch?v=iKKbcJwrTD4" target="_blank">[Retro Computer TV] is wading in with an answer</a>.</p>
+<p>On the face of it those kids had an easy metric; the Z80 in your Spectrum had a faster clock speed so of course it ran faster than the 6502 (or 6510) in your BBC Micro or Commodore 64! But of course it&#8217;s never that simple, and that&#8217;s the meat of the video below the break. It starts with the efficiency of the instruction set and the Z80&#8217;s need to stop and refresh its DRAM, but continues on to special Z80 instructions such as LDIR, which shifts a block of memory all in one go. The two architectures aren&#8217;t to far apart in speed as you&#8217;d think.</p>
+<p>Perhaps the most interesting part of the video comes in the optimisations used by programmers of the day to equalise the speed. The effect of drawing the TV picture such as the 6502&#8217;s ability to read memory on alternate clock cycles, and clever use of the stack on the Z80. We learn about sprite handling, and are reminded of the Commodore 64&#8217;s trump card, the VIC II&#8217;s sprite handling hardware. Even looking at the different BASIC versions enters the picture, at which the BBC Micro is far and away the quickest.</p>
+<p>The video is a fascinating examination of the subject, and doesn&#8217;t give definitive answer that would delight a kid in 1983. In short, it depends on what you are doing with the thing. They leave the question as to whether anyone back in the day ever won the argument, which where we were at the time never convincingly happened on either side. We&#8217;ll leave it at that.</p>
+<p><span id="more-1439302"></span></p>
+<p><iframe title="6502 vs Z80: Was 1 MHz Really Slower Than 3.5 MHz?" width="800" height="450" src="https://www.youtube.com/embed/iKKbcJwrTD4?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<p>Thanks [Stephen Walters] for the tip.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/18/which-is-faster-z80-or-6502-answering-the-ultimate-1980s-playground-question/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1439302</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/z80vs6502-featured.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/z80vs6502-featured.jpg" medium="image">
+			<media:title type="html">z80vs6502-featured</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>Flippin&#8217; Awesome 50&#215;9 Display Only Needs 9 Solenoids and a Motor</title>
 		<link>https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/</link>
-					<comments>https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/#respond</comments>
+					<comments>https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/#comments</comments>
 		
 		<dc:creator><![CDATA[Tyler August]]></dc:creator>
 		<pubDate>Fri, 18 Dec 2026 19:30:00 +0000</pubDate>
@@ -33,18 +68,18 @@
 		<category><![CDATA[solenoids]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1439295</guid>
 
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=1536,864 1536w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1439297" data-permalink="https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/fliptrack-feat/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="FlipTrack-feat" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?w=800" /></div>Flip dot displays are great, but wiring up all those flip dots is a major PITA. What if you didn&#8217;t have to? [griffotron] flips the whole idea of the electromechanical <a href="https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=1536,864 1536w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1439297" data-permalink="https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/fliptrack-feat/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="FlipTrack-feat" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?w=800" /></div><p>Flip dot displays are great, but wiring up all those flip dots is a major PITA. What if you didn&#8217;t have to? [griffotron] flips the whole idea of the electromechanical display on its head by introducing a brilliant scanning mechanism that lets his <a href="https://github.com/griffotron/FlipTrack" target="_blank">open source FlipTrack project</a> get by with just nine solenoids and one motor. Even better, it should scale very easily upwards from the 50 x 9 pixel implementation you can see <a href="https://www.youtube.com/watch?v=t78lDbjub_c" target="_blank">in the video</a> embedded below.</p>
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1439297" data-permalink="https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/fliptrack-feat/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="FlipTrack-feat" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?w=800" /></div>Flip dot displays are great, but wiring up all those flip dots is a major PITA. What if you didn&#8217;t have to? [griffotron] flips the whole idea of the electromechanical <a href="https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1439297" data-permalink="https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/fliptrack-feat/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="FlipTrack-feat" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?w=800" /></div><p>Flip dot displays are great, but wiring up all those flip dots is a major PITA. What if you didn&#8217;t have to? [griffotron] flips the whole idea of the electromechanical display on its head by introducing a brilliant scanning mechanism that lets his <a href="https://github.com/griffotron/FlipTrack" target="_blank">open source FlipTrack project</a> get by with just nine solenoids and one motor. Even better, it should scale very easily upwards from the 50 x 9 pixel implementation you can see <a href="https://www.youtube.com/watch?v=t78lDbjub_c" target="_blank">in the video</a> embedded below.</p>
 <p>The basic idea is very simple: a NEMA 17 stepper motor drags a sled along the back of the display that holds one column worth of solenoids. In this case, that is nine of them, but there&#8217;s no reason you couldn&#8217;t build it taller. As the sled chugs along, the solenoids flip the printed plastic pixels as required thanks to the special cam shape [griffotron] designed and low-friction piano wire axles. This all requires careful timing, but the ESP32 driving the project runs more than fast enough to do it.</p>
 <p>It is much slower to update than a flip-dot display, and will get slower the longer the display is built, since it actuates one column at a time. But it makes for a wonderfully clacky marquee that [griffotron]&#8217;s wife thinks sounds like an active war zone. Tastes differ, but we like it.</p>
 <p>The idea isn&#8217;t totally new: [griffotron] admits to taking inspiration from a defunct startup called BERG which had the same basic mechanism of operation. True <a href="https://hackaday.com/2023/03/03/a-close-look-at-how-flip-dot-displays-really-work/">flip-dot displays work differently</a>, and allow full refresh for things like <a href="https://hackaday.com/2026/09/27/enormous-fluid-simulation-on-flip-dots-is-also-enormous-amount-of-work/">displaying fluid simulations</a>, but for a clock or a marquee, this looks flippin&#8217; awesome.</p>
 <p>Thanks to [Christian] and [DavidO] and [Hari Wiguna] for the nearly simultaneous tip!</p>
 <p><span id="more-1439295"></span></p>
-<p><iframe title="Flipping 450 pixels with 9 solenoids and precision timing - open source mechanical display (ESP32)" width="800" height="450" src="https://www.youtube.com/embed/t78lDbjub_c?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<p><iframe loading="lazy" title="Flipping 450 pixels with 9 solenoids and precision timing - open source mechanical display (ESP32)" width="800" height="450" src="https://www.youtube.com/embed/t78lDbjub_c?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>7</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1439295</post-id>
@@ -167,7 +202,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/18/hackaday-podcast-episode-399-sdrs-aplenty-espnow-everywhere-and-random-rants/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
+			<slash:comments>2</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1435699</post-id>
@@ -185,6 +220,7 @@
 		<pubDate>Fri, 18 Dec 2026 15:00:11 +0000</pubDate>
 				<category><![CDATA[Hackaday Columns]]></category>
 		<category><![CDATA[Security Hacks]]></category>
+		<category><![CDATA[Slider]]></category>
 		<category><![CDATA[ai]]></category>
 		<category><![CDATA[apple]]></category>
 		<category><![CDATA[Barracuda]]></category>
@@ -305,7 +341,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
+			<slash:comments>5</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1435725</post-id>
@@ -337,7 +373,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
+			<slash:comments>6</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1435486</post-id>
@@ -367,7 +403,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/18/fresh-baked-apple-pi-brings-back-hackintosh/feed/</wfw:commentRss>
-			<slash:comments>10</slash:comments>
+			<slash:comments>11</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1435668</post-id>
@@ -405,39 +441,6 @@
 		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/739771295-b466b01e-3032-4750-8794-61f70d471051_48f6cb-e1797484664722.png" />
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/739771295-b466b01e-3032-4750-8794-61f70d471051_48f6cb-e1797484664722.png" medium="image">
 			<media:title type="html">739771295-b466b01e-3032-4750-8794-61f70d471051_48f6cb</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>An Automated Wildfire Defense System</title>
-		<link>https://hackaday.com/2026/12/17/an-automated-wildfire-defense-system/</link>
-					<comments>https://hackaday.com/2026/12/17/an-automated-wildfire-defense-system/#comments</comments>
-		
-		<dc:creator><![CDATA[Zoe Skyforest]]></dc:creator>
-		<pubDate>Fri, 18 Dec 2026 03:00:40 +0000</pubDate>
-				<category><![CDATA[home hacks]]></category>
-		<category><![CDATA[bushfire]]></category>
-		<category><![CDATA[fire]]></category>
-		<category><![CDATA[sprinkler]]></category>
-		<category><![CDATA[sprinklers]]></category>
-		<category><![CDATA[wildfire]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1435484</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/armacb_image20_147cbb-e1797482744474.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/armacb_image20_147cbb-e1797482744474.jpg 1536w, https://hackaday.com/wp-content/uploads/2026/12/armacb_image20_147cbb-e1797482744474.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/armacb_image20_147cbb-e1797482744474.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/armacb_image20_147cbb-e1797482744474.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1435533" data-permalink="https://hackaday.com/2026/12/17/an-automated-wildfire-defense-system/armacb_image20_147cbb/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/armacb_image20_147cbb-e1797482744474.jpg" data-orig-size="1536,864" data-comments-opened="1" data-image-title="armacb_image20_147cbb" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/armacb_image20_147cbb-e1797482744474.jpg?w=800" /></div>Wildfires are a difficult problem for homeowners in certain areas, particularly in the hotter, drier parts of Australia. Often, it&#8217;s desirable to try and defend a home to some degree, <a href="https://hackaday.com/2026/12/17/an-automated-wildfire-defense-system/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/armacb_image20_147cbb-e1797482744474.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/armacb_image20_147cbb-e1797482744474.jpg 1536w, https://hackaday.com/wp-content/uploads/2026/12/armacb_image20_147cbb-e1797482744474.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/armacb_image20_147cbb-e1797482744474.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/armacb_image20_147cbb-e1797482744474.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1435533" data-permalink="https://hackaday.com/2026/12/17/an-automated-wildfire-defense-system/armacb_image20_147cbb/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/armacb_image20_147cbb-e1797482744474.jpg" data-orig-size="1536,864" data-comments-opened="1" data-image-title="armacb_image20_147cbb" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/armacb_image20_147cbb-e1797482744474.jpg?w=800" /></div><p>Wildfires are a difficult problem for homeowners in certain areas, particularly in the hotter, drier parts of Australia. Often, it&#8217;s desirable to try and defend a home to some degree, but it&#8217;s a risk and requires plenty of equipment and forward planning. [Jim Falk] has been working on a somewhat automated system <a href="https://wiki.firedefencehub.org/index.php?n=Main.ARMAC" target="_blank">for defending his own home against fire in rural Victoria.</a></p>
-<p>The system is called ARMAC—the Adjustable, Remotely Monitored and Controlled fire defense system. It&#8217;s intended for use in a case where the property owners have left the site early to avoid risk to life and limb. The system is designed around a pessimistic threat model—wherein mains water, mains power, and communications are all assumed to fail in the event of a severe bushfire.</p>
-<p>The system relies on a 30,300 L corrugated steel water tank, of which 27,500 L is usable. Its paired with a diesel fire pump with a 17-hour fuel supply, which is set up to send water to sprinklers around the property. These are all run off a buried ring of polypipe which, ideally, withstands the advancing fire front. An Arduino lives in the pump shed, while another Arduino and Raspberry Pi in the house run sensors and communicate over a buried RS-485 link with a backup.</p>
-<p>Sensors allow the monitoring of everything from tank water level and pump fuel level to temperatures at various points around the property, as well as voltage for the backup battery powering the system. There&#8217;s also an ember detector, too, since defending against embers is a key goal of the system. The whole setup even hooks up to Home Assistant.</p>
-<p>If you&#8217;re interested in defending your own property with a level of automation rather than risking your own skin, you might find [Jim&#8217;s] project enlightening. More details are available <a href="https://armac.au/" target="_blank">on the dedicated ARMAC site</a>, and code for the system is available <a href="https://github.com/Jozwolf/ARMAC-fire-defence" target="_blank">on Github, too.</a> We&#8217;ve also looked previously at <a href="https://hackaday.com/2025/02/11/the-science-behind-making-buildings-comfortably-non-combustible/">how to make buildings less combustible</a>, which might further aid your efforts. Good luck out there as we head into the Southern hemisphere&#8217;s fire season.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/17/an-automated-wildfire-defense-system/feed/</wfw:commentRss>
-			<slash:comments>12</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1435484</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/armacb_image20_147cbb-e1797482744474.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/armacb_image20_147cbb-e1797482744474.jpg" medium="image">
-			<media:title type="html">armacb_image20_147cbb</media:title>
 		</media:content>
 	</item>
 	</channel>
