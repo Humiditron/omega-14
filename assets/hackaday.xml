@@ -13,7 +13,7 @@
 	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
 	<link>https://hackaday.com</link>
 	<description>Fresh hacks every day</description>
-	<lastBuildDate>Sat, 19 Dec 2026 06:21:58 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 19 Dec 2026 11:42:05 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,9 +21,78 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>Making an Electron Source for your DIY Electron Microscope</title>
+		<link>https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/</link>
+					<comments>https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/#comments</comments>
+		
+		<dc:creator><![CDATA[Maya Posch]]></dc:creator>
+		<pubDate>Sat, 19 Dec 2026 15:00:41 +0000</pubDate>
+				<category><![CDATA[Science]]></category>
+		<category><![CDATA[DIY SEM]]></category>
+		<category><![CDATA[electron microscope]]></category>
+		<category><![CDATA[sem]]></category>
+		<category><![CDATA[thermionic emission]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1455338</guid>
+
+					<description><![CDATA[<div><img width="800" height="449" src="https://hackaday.com/wp-content/uploads/2026/12/thermionic_emission_test_tungsten_filament_chris_doble_youtube.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/thermionic_emission_test_tungsten_filament_chris_doble_youtube.jpg 1450w, https://hackaday.com/wp-content/uploads/2026/12/thermionic_emission_test_tungsten_filament_chris_doble_youtube.jpg?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2026/12/thermionic_emission_test_tungsten_filament_chris_doble_youtube.jpg?resize=400,224 400w, https://hackaday.com/wp-content/uploads/2026/12/thermionic_emission_test_tungsten_filament_chris_doble_youtube.jpg?resize=800,449 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1458858" data-permalink="https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/thermionic_emission_test_tungsten_filament_chris_doble_youtube/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/thermionic_emission_test_tungsten_filament_chris_doble_youtube.jpg" data-orig-size="1450,813" data-comments-opened="1" data-image-title="thermionic_emission_test_tungsten_filament_chris_doble_youtube" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/thermionic_emission_test_tungsten_filament_chris_doble_youtube.jpg?w=800" /></div>Fundamentally, an electron microscope is a simple device, requiring just a vacuum, a source of electrons, and a sensor for the electrons after they have interacted with the sample. The <a href="https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="449" src="https://hackaday.com/wp-content/uploads/2026/12/thermionic_emission_test_tungsten_filament_chris_doble_youtube.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/thermionic_emission_test_tungsten_filament_chris_doble_youtube.jpg 1450w, https://hackaday.com/wp-content/uploads/2026/12/thermionic_emission_test_tungsten_filament_chris_doble_youtube.jpg?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2026/12/thermionic_emission_test_tungsten_filament_chris_doble_youtube.jpg?resize=400,224 400w, https://hackaday.com/wp-content/uploads/2026/12/thermionic_emission_test_tungsten_filament_chris_doble_youtube.jpg?resize=800,449 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1458858" data-permalink="https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/thermionic_emission_test_tungsten_filament_chris_doble_youtube/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/thermionic_emission_test_tungsten_filament_chris_doble_youtube.jpg" data-orig-size="1450,813" data-comments-opened="1" data-image-title="thermionic_emission_test_tungsten_filament_chris_doble_youtube" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/thermionic_emission_test_tungsten_filament_chris_doble_youtube.jpg?w=800" /></div><p><img decoding="async" data-attachment-id="1458859" data-permalink="https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/electron_microscope_chris_doble_youtube/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/electron_microscope_chris_doble_youtube.jpg" data-orig-size="665,665" data-comments-opened="1" data-image-title="electron_microscope_chris_doble_youtube" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/electron_microscope_chris_doble_youtube.jpg?w=625" class="size-medium wp-image-1458859 alignright" src="https://hackaday.com/wp-content/uploads/2026/12/electron_microscope_chris_doble_youtube.jpg?w=400" alt="" width="400" height="400" srcset="https://hackaday.com/wp-content/uploads/2026/12/electron_microscope_chris_doble_youtube.jpg 665w, https://hackaday.com/wp-content/uploads/2026/12/electron_microscope_chris_doble_youtube.jpg?resize=250,250 250w, https://hackaday.com/wp-content/uploads/2026/12/electron_microscope_chris_doble_youtube.jpg?resize=400,400 400w, https://hackaday.com/wp-content/uploads/2026/12/electron_microscope_chris_doble_youtube.jpg?resize=625,625 625w" sizes="(max-width: 400px) 100vw, 400px" />Fundamentally, an electron microscope is a simple device, requiring just a vacuum, a source of electrons, and a sensor for the electrons after they have interacted with the sample. The devil here is definitely in the details, requiring specialty gear like a turbomolecular pump to achieve the requisite vacuum levels, as well as a controllable electron source.</p>
+<p>For his DIY electron microscope, [Chris Doble] managed to tackle the first part through the power of spending money and building a controller, while <a href="https://www.youtube.com/watch?v=EbzX-lcJhhA" target="_blank">a recent build video</a> makes clear that creating a good electron source is far from easy.</p>
+<p>Said electron source comes in the form of an off-the-shelf tungsten filament, reminiscent of an incandescent light bulb&#8217;s filament. Rather than lighting up the inside of the vacuum chamber, the goal here is to emit electrons through <a href="https://en.wikipedia.org/wiki/Thermionic_emission" target="_blank">thermionic emission</a>. Doing this properly requires knowing the temperature of the filament at specific currents, which has to be characterized first.</p>
+<p>Much of the video covers this characterization process, along with building the entire rig, including the four feed-throughs to accurately measure the filament&#8217;s resistance in a vacuum without heating it with the measurement current.</p>
+<p>This turned out to be rather tricky, not in the least due to the filament heating up unevenly, which makes correlating resistance and temperature a bit of a fool&#8217;s errand. Here, the better solution is to measure the electron emission directly with a probe inserted into the chamber, which is what [Chris] will be doing in the next video.</p>
+<p>The project details and associated source code can be found <a href="https://github.com/chrisdoble/scanning-electron-microscope" target="_blank">on GitHub</a>.</p>
+<p><span id="more-1455338"></span></p>
+<p><iframe title="My homemade electron microscope is cooking itself" width="800" height="450" src="https://www.youtube.com/embed/EbzX-lcJhhA?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1455338</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/thermionic_emission_test_tungsten_filament_chris_doble_youtube.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/thermionic_emission_test_tungsten_filament_chris_doble_youtube.jpg" medium="image">
+			<media:title type="html">thermionic_emission_test_tungsten_filament_chris_doble_youtube</media:title>
+		</media:content>
+
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/electron_microscope_chris_doble_youtube.jpg?w=400" medium="image" />
+	</item>
+		<item>
+		<title>WiiDot: Porting the Godot Engine to the Nintendo Wii</title>
+		<link>https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/</link>
+					<comments>https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/#comments</comments>
+		
+		<dc:creator><![CDATA[Maya Posch]]></dc:creator>
+		<pubDate>Sat, 19 Dec 2026 12:00:06 +0000</pubDate>
+				<category><![CDATA[Games]]></category>
+		<category><![CDATA[Software Development]]></category>
+		<category><![CDATA[godot]]></category>
+		<category><![CDATA[nintendo wii]]></category>
+		<category><![CDATA[wii]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1450633</guid>
+
+					<description><![CDATA[<div><img width="500" height="375" src="https://hackaday.com/wp-content/uploads/2018/12/wiimote-colors-2006.jpg?w=500" class="attachment-large size-large wp-post-image" alt="Nintendo Wii Remote 2006" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2018/12/wiimote-colors-2006.jpg 500w, https://hackaday.com/wp-content/uploads/2018/12/wiimote-colors-2006.jpg?resize=250,188 250w, https://hackaday.com/wp-content/uploads/2018/12/wiimote-colors-2006.jpg?resize=400,300 400w" sizes="auto, (max-width: 500px) 100vw, 500px" data-attachment-id="335199" data-permalink="https://hackaday.com/2018/12/10/the-evolution-of-wireless-game-controllers/wiimote-colors-2006/" data-orig-file="https://hackaday.com/wp-content/uploads/2018/12/wiimote-colors-2006.jpg" data-orig-size="500,375" data-comments-opened="1" data-image-title="Wiimote Colors 2006" data-image-description="" data-image-caption="&lt;p&gt;Nintendo Wii Remote &amp;#8220;Wiimote&amp;#8221; Reveal (2006)&lt;/p&gt;
+" data-large-file="https://hackaday.com/wp-content/uploads/2018/12/wiimote-colors-2006.jpg?w=500" /></div>The Godot game engine is a pretty spiffy open source game engine, but tragically with one major flaw in that it does not support creating Nintendo Wii games. Fortunately [wiidev87] <a href="https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="500" height="375" src="https://hackaday.com/wp-content/uploads/2018/12/wiimote-colors-2006.jpg?w=500" class="attachment-large size-large wp-post-image" alt="Nintendo Wii Remote 2006" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2018/12/wiimote-colors-2006.jpg 500w, https://hackaday.com/wp-content/uploads/2018/12/wiimote-colors-2006.jpg?resize=250,188 250w, https://hackaday.com/wp-content/uploads/2018/12/wiimote-colors-2006.jpg?resize=400,300 400w" sizes="auto, (max-width: 500px) 100vw, 500px" data-attachment-id="335199" data-permalink="https://hackaday.com/2018/12/10/the-evolution-of-wireless-game-controllers/wiimote-colors-2006/" data-orig-file="https://hackaday.com/wp-content/uploads/2018/12/wiimote-colors-2006.jpg" data-orig-size="500,375" data-comments-opened="1" data-image-title="Wiimote Colors 2006" data-image-description="" data-image-caption="&lt;p&gt;Nintendo Wii Remote &amp;#8220;Wiimote&amp;#8221; Reveal (2006)&lt;/p&gt;
+" data-large-file="https://hackaday.com/wp-content/uploads/2018/12/wiimote-colors-2006.jpg?w=500" /></div><p>The Godot game engine is a pretty spiffy open source game engine, but tragically with one major flaw in that it does not support creating Nintendo Wii games. Fortunately [wiidev87] saw fit to correct this egregious omission by creating <a href="https://github.com/esfsdgdsg/WiiDot" target="_blank">the WiiDot project</a>, which ports Godot to the PowerPC 750-based Wii.</p>
+<p>With the most recent 0.4.1 release it&#8217;s still considered to be in Alpha release, meaning a few restrictions on advanced Godot features, including custom PC GLSL screen graphics and complex audio functionality. It also remains to be tested how well things work once one starts really pushing 3D graphics this way, but testing so far shows that they can hit up to 100,000 triangles at around 18 FPS.</p>
+<p>A port to the Wii U is also planned, as the 2012 system is noticeably more powerful. WiiDot supports Godot&#8217;s GDScript system, so many existing Godot projects should compile as-is, and may even run acceptably well within the confines of the Wii&#8217;s 2006-era hardware.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1450633</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2018/12/wiimote-colors-2006.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2018/12/wiimote-colors-2006.jpg" medium="image">
+			<media:title type="html">Wiimote Colors 2006</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>A Festive Ring Accelerator for the Holidays</title>
 		<link>https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/</link>
-					<comments>https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/#respond</comments>
+					<comments>https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/#comments</comments>
 		
 		<dc:creator><![CDATA[Tom Nardi]]></dc:creator>
 		<pubDate>Sat, 19 Dec 2026 09:00:50 +0000</pubDate>
@@ -33,17 +102,17 @@
 		<category><![CDATA[coil]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1439424</guid>
 
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/adventcoil_anim.gif?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" data-attachment-id="1439431" data-permalink="https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/adventcoil_anim/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/adventcoil_anim.gif" data-orig-size="800,450" data-comments-opened="1" data-image-title="adventcoil_anim" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/adventcoil_anim.gif?w=800" /></div>The holidays are nearly upon us, and you know what that means &#8212; spending time with family and friends, overindulging in your favorite foods, and firing up the yuletide electromagnetic <a href="https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/adventcoil_anim.gif?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" data-attachment-id="1439431" data-permalink="https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/adventcoil_anim/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/adventcoil_anim.gif" data-orig-size="800,450" data-comments-opened="1" data-image-title="adventcoil_anim" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/adventcoil_anim.gif?w=800" /></div><p>The holidays are nearly upon us, and you know what that means &#8212; spending time with family and friends, overindulging in your favorite foods, and firing up the yuletide electromagnetic accelerator. If that last one isn&#8217;t part of your normal tradition, <a href="https://github.com/zajca/large-holiday-collider" target="_blank">[Zajca] is here to help with the Large Holiday Collider</a>.</p>
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/adventcoil_anim.gif?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" data-attachment-id="1439431" data-permalink="https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/adventcoil_anim/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/adventcoil_anim.gif" data-orig-size="800,450" data-comments-opened="1" data-image-title="adventcoil_anim" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/adventcoil_anim.gif?w=800" /></div>The holidays are nearly upon us, and you know what that means &#8212; spending time with family and friends, overindulging in your favorite foods, and firing up the yuletide electromagnetic <a href="https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/adventcoil_anim.gif?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" data-attachment-id="1439431" data-permalink="https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/adventcoil_anim/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/adventcoil_anim.gif" data-orig-size="800,450" data-comments-opened="1" data-image-title="adventcoil_anim" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/adventcoil_anim.gif?w=800" /></div><p>The holidays are nearly upon us, and you know what that means &#8212; spending time with family and friends, overindulging in your favorite foods, and firing up the yuletide electromagnetic accelerator. If that last one isn&#8217;t part of your normal tradition, <a href="https://github.com/zajca/large-holiday-collider" target="_blank">[Zajca] is here to help with the Large Holiday Collider</a>.</p>
 <p>That&#8217;s right, by following along with this project, you can have your very own LHC. But instead of smashing protons together at nearly the speed of light, this tabletop version uses a 100 watt industrial power supply and four coils to accelerate a 12.7 mm (1/2 inch) steel ball bearing through a circular track. Under normal circumstances such a thing wouldn&#8217;t exactly be associated with Christmas, but in this case it&#8217;s been designed to resemble an Advent wreath, complete with LED candles and spots to insert live evergreen branches.</p>
-<p><a href="https://hackaday.com/wp-content/uploads/2026/12/adventcoil_detail.jpg" target="_blank"><img decoding="async" data-attachment-id="1439430" data-permalink="https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/adventcoil_detail/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/adventcoil_detail.jpg" data-orig-size="894,634" data-comments-opened="1" data-image-title="adventcoil_detail" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/adventcoil_detail.jpg?w=800" class="alignright size-medium wp-image-1439430" src="https://hackaday.com/wp-content/uploads/2026/12/adventcoil_detail.jpg?w=400" alt="" width="400" height="284" srcset="https://hackaday.com/wp-content/uploads/2026/12/adventcoil_detail.jpg 894w, https://hackaday.com/wp-content/uploads/2026/12/adventcoil_detail.jpg?resize=250,177 250w, https://hackaday.com/wp-content/uploads/2026/12/adventcoil_detail.jpg?resize=400,284 400w, https://hackaday.com/wp-content/uploads/2026/12/adventcoil_detail.jpg?resize=800,567 800w" sizes="(max-width: 400px) 100vw, 400px" /></a>If you&#8217;re not one for decorating, the core design would work just as well without the holiday trappings. If you&#8217;d like to make one of your own, the build starts with a set of printed parts designed to fit on a machine with a 180 x 180 mm bed such as the <a href="https://hackaday.com/2019/10/13/prusa-unveils-new-mini-printer-shakes-up-the-competition/">Prusa Mini</a>. [Zajca] cautions that the tolerances are pretty tight, so be prepared to do a little manual reworking with sand paper and a file if the ball gets stuck anywhere.</p>
+<p><a href="https://hackaday.com/wp-content/uploads/2026/12/adventcoil_detail.jpg" target="_blank"><img loading="lazy" decoding="async" data-attachment-id="1439430" data-permalink="https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/adventcoil_detail/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/adventcoil_detail.jpg" data-orig-size="894,634" data-comments-opened="1" data-image-title="adventcoil_detail" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/adventcoil_detail.jpg?w=800" class="alignright size-medium wp-image-1439430" src="https://hackaday.com/wp-content/uploads/2026/12/adventcoil_detail.jpg?w=400" alt="" width="400" height="284" srcset="https://hackaday.com/wp-content/uploads/2026/12/adventcoil_detail.jpg 894w, https://hackaday.com/wp-content/uploads/2026/12/adventcoil_detail.jpg?resize=250,177 250w, https://hackaday.com/wp-content/uploads/2026/12/adventcoil_detail.jpg?resize=400,284 400w, https://hackaday.com/wp-content/uploads/2026/12/adventcoil_detail.jpg?resize=800,567 800w" sizes="auto, (max-width: 400px) 100vw, 400px" /></a>If you&#8217;re not one for decorating, the core design would work just as well without the holiday trappings. If you&#8217;d like to make one of your own, the build starts with a set of printed parts designed to fit on a machine with a 180 x 180 mm bed such as the <a href="https://hackaday.com/2019/10/13/prusa-unveils-new-mini-printer-shakes-up-the-competition/">Prusa Mini</a>. [Zajca] cautions that the tolerances are pretty tight, so be prepared to do a little manual reworking with sand paper and a file if the ball gets stuck anywhere.</p>
 <p>After that, the biggest concern will be winding the coils. The printable jig and hex-shank mandrel you can stick in a drill should make relatively short work of the roughly 115 meters of magnet wire it takes to fill all four coils.</p>
 <p>From an electronics standpoint, the build is relatively straightforward. The main components are an ESP32, a few beefy capacitors, and a MOSFET for each coil. The optical gates are made up of 3 mm LEDs and matching L-34P3C phototransistors. [Zajca] provides schematics and a <a href="https://github.com/zajca/large-holiday-collider/blob/main/BUILD_AND_WIRING.md" target="_blank">build guide</a> for putting everything together on a piece of perfboard, as well the firmware to run on the microcontroller.</p>
 <p>Things get pretty hectic this close to the end of the year, <a href="https://hackaday.com/2011/05/03/old-computer-parts-demonstrate-how-particle-accelerators-work/">we&#8217;ve covered more simplistic takes on this concept</a> which may fit better into your holiday schedule.</p>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>2</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1439424</post-id>
@@ -77,7 +146,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/18/trilithon-magi-cluster-is-the-adoration-of-the-raspberry/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
+			<slash:comments>12</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1439365</post-id>
@@ -187,169 +256,13 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/18/which-is-faster-z80-or-6502-answering-the-ultimate-1980s-playground-question/feed/</wfw:commentRss>
-			<slash:comments>26</slash:comments>
+			<slash:comments>32</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1439302</post-id>
 		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/z80vs6502-featured.jpg" />
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/z80vs6502-featured.jpg" medium="image">
 			<media:title type="html">z80vs6502-featured</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Flippin&#8217; Awesome 50&#215;9 Display Only Needs 9 Solenoids and a Motor</title>
-		<link>https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/</link>
-					<comments>https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/#comments</comments>
-		
-		<dc:creator><![CDATA[Tyler August]]></dc:creator>
-		<pubDate>Fri, 18 Dec 2026 19:30:00 +0000</pubDate>
-				<category><![CDATA[classic hacks]]></category>
-		<category><![CDATA[electromechanical display]]></category>
-		<category><![CDATA[ESP32]]></category>
-		<category><![CDATA[solenoids]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1439295</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1439297" data-permalink="https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/fliptrack-feat/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="FlipTrack-feat" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?w=800" /></div>Flip dot displays are great, but wiring up all those flip dots is a major PITA. What if you didn&#8217;t have to? [griffotron] flips the whole idea of the electromechanical <a href="https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1439297" data-permalink="https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/fliptrack-feat/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="FlipTrack-feat" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?w=800" /></div><p>Flip dot displays are great, but wiring up all those flip dots is a major PITA. What if you didn&#8217;t have to? [griffotron] flips the whole idea of the electromechanical display on its head by introducing a brilliant scanning mechanism that lets his <a href="https://github.com/griffotron/FlipTrack" target="_blank">open source FlipTrack project</a> get by with just nine solenoids and one motor. Even better, it should scale very easily upwards from the 50 x 9 pixel implementation you can see <a href="https://www.youtube.com/watch?v=t78lDbjub_c" target="_blank">in the video</a> embedded below.</p>
-<p>The basic idea is very simple: a NEMA 17 stepper motor drags a sled along the back of the display that holds one column worth of solenoids. In this case, that is nine of them, but there&#8217;s no reason you couldn&#8217;t build it taller. As the sled chugs along, the solenoids flip the printed plastic pixels as required thanks to the special cam shape [griffotron] designed and low-friction piano wire axles. This all requires careful timing, but the ESP32 driving the project runs more than fast enough to do it.</p>
-<p>It is much slower to update than a flip-dot display, and will get slower the longer the display is built, since it actuates one column at a time. But it makes for a wonderfully clacky marquee that [griffotron]&#8217;s wife thinks sounds like an active war zone. Tastes differ, but we like it.</p>
-<p>The idea isn&#8217;t totally new: [griffotron] admits to taking inspiration from a defunct startup called BERG which had the same basic mechanism of operation. True <a href="https://hackaday.com/2023/03/03/a-close-look-at-how-flip-dot-displays-really-work/">flip-dot displays work differently</a>, and allow full refresh for things like <a href="https://hackaday.com/2026/09/27/enormous-fluid-simulation-on-flip-dots-is-also-enormous-amount-of-work/">displaying fluid simulations</a>, but for a clock or a marquee, this looks flippin&#8217; awesome.</p>
-<p>Thanks to [Christian] and [DavidO] and [Hari Wiguna] for the nearly simultaneous tip!</p>
-<p><span id="more-1439295"></span></p>
-<p><iframe loading="lazy" title="Flipping 450 pixels with 9 solenoids and precision timing - open source mechanical display (ESP32)" width="800" height="450" src="https://www.youtube.com/embed/t78lDbjub_c?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/feed/</wfw:commentRss>
-			<slash:comments>10</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1439295</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg" medium="image">
-			<media:title type="html">FlipTrack-feat</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Hackaday Podcast Episode 399: SDRs Aplenty, ESPNow Everywhere, and Random Rants</title>
-		<link>https://hackaday.com/2026/12/18/hackaday-podcast-episode-399-sdrs-aplenty-espnow-everywhere-and-random-rants/</link>
-					<comments>https://hackaday.com/2026/12/18/hackaday-podcast-episode-399-sdrs-aplenty-espnow-everywhere-and-random-rants/#comments</comments>
-		
-		<dc:creator><![CDATA[Jenny List]]></dc:creator>
-		<pubDate>Fri, 18 Dec 2026 18:00:10 +0000</pubDate>
-				<category><![CDATA[Hackaday Columns]]></category>
-		<category><![CDATA[Podcasts]]></category>
-		<category><![CDATA[Hackaday Podcast]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1435699&#038;preview=true&#038;preview_id=1435699</guid>
-
-					<description><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg 3000w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=400,242 400w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=800,484 800w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=1536,929 1536w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=2048,1239 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="202654" data-permalink="https://hackaday.com/2016/05/02/blue-ribbon-microphone/microphone/" data-orig-file="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg" data-orig-size="3000,1815" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="Microphone" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?w=800" /></div>Another all-European episode today, as Elliot is joined by Jenny List for a look at the week in Hackaday. We start off with the story of the week, in which <a href="https://hackaday.com/2026/12/18/hackaday-podcast-episode-399-sdrs-aplenty-espnow-everywhere-and-random-rants/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg 3000w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=400,242 400w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=800,484 800w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=1536,929 1536w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=2048,1239 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="202654" data-permalink="https://hackaday.com/2016/05/02/blue-ribbon-microphone/microphone/" data-orig-file="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg" data-orig-size="3000,1815" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="Microphone" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?w=800" /></div><p>Another all-European episode today, as Elliot is joined by Jenny List for a look at the week in Hackaday. We start off with the story of the week, in which the signature of random number generators was detected  across the data behind multiple scientific papers. Given that this kind of numerical trickery isn&#8217;t so far from Elliot&#8217;s field, you can bet he has Views.</p>
-<p>Then we take a look at an interesting development in open-source firmware, a Chinese scope meter whose manufacturer embraced a better firmware than their own. Meanwhile in the stand-out hacks of the week we have a wireless flavour, with ESPNow on a Raspberry Pi microcontroller, an up-to-date replacement for the RTL-SDR, and an ESP32 becoming an LTE modem. It&#8217;s an exciting time to be in the SDR space. Then in quick hacks we&#8217;re in BASIC country, and for the first time on Hackaday we have an MCA card for your PS/2.</p>
-<p>One of the joys of being part of the Hackaday team comes in our colleagues, and the depth of specialist knowledge they possess. This week it&#8217;s [Mike Kershaw] we&#8217;re featuring, with a pithy low-down on the router malfunction behind the US air traffic control outage. Anyone who has ever worked with network infrastructure should break out in a cold sweat.</p>
-<p>And finally, we mark the passing of Christopher Curry, a true giant of the microcomputer industry. If you&#8217;re British and of a certain age then you learned computing on a BBC Microcomputer, and if you&#8217;re not then you&#8217;ll recognise his company Acorn as the &#8220;A&#8221;, in &#8220;ARM&#8221;.</p>
-<p>Check out the links if you want to follow along, and as always, tell us what you think about this episode in the comments!</p>
-<div style="max-width: 580px; margin: auto;"><iframe loading="lazy" style="border: none;" title="Libsyn Player" src="//html5-player.libsyn.com/embed/episode/id/44166567/height/90/theme/custom/thumbnail/yes/direction/backward/render-playlist/no/custom-color/000000/" width="100%" height="90" scrolling="no" allowfullscreen="allowfullscreen"></iframe></div>
-<p><a href="https://traffic.libsyn.com/secure/hackaday/Hackaday_Podcast-Ep399.mp3" target="_blank">Download this episode your own darn self</a>!</p>
-<div id="sidebar-mobile-1" class="widget_text widget_custom_html amr_widget"><span style="display: none">Where to Follow Hackaday Podcast</span><div class="textwidget custom-html-widget"><h3>Places to follow Hackaday podcasts:</h3>
-
-<ul>
-	<li><a href="https://itunes.apple.com/us/podcast/hackaday-podcast/id1447409683" target="_blank">iTunes</a></li>
-	<li><a href="https://open.spotify.com/show/3NRV0mhZa8xeRT0EyLPaIp" target="_blank">Spotify</a></li>
-	<li><a href="https://www.stitcher.com/podcast/hackaday-podcast" target="_blank">Stitcher</a></li>
-	<li><a href="http://hackaday.libsyn.com/rss" target="_blank">RSS</a></li>
-		<li><a href="https://www.youtube.com/playlist?list=PL_tws4AXg7avHK_ATXLG2sy-AtkgXmfB7" target="_blank">YouTube</a></li>
-	<li><a href="https://hackaday.libsyn.com/">Check
-		out our Libsyn landing page</a></li>
-</ul></div></div>
-<p><span id="more-1435699"></span></p>
-<h2 style="margin-bottom: 0.7rem;">Episode 398 Show Notes:</h2>
-<h4>News:</h4>
-<ul>
-<li><a href="https://hackaday.com/2026/12/15/rngesus-takes-the-wheel-in-a-surprising-number-of-papers/">RNGesus Takes The Wheel In A Surprising Number Of Papers</a></li>
-<li><a href="https://hackaday.com/2026/12/15/better-firmware-for-your-chinese-scopemeter/">Better Firmware For Your Chinese Scopemeter</a></li>
-</ul>
-<h4>Interesting Hacks of the Week:</h4>
-<ul>
-<li><a href="https://hackaday.com/2026/12/12/raspberry-pi-zero-w-now-speaks-espnow/">Raspberry Pi Zero W Now Speaks ESPNow</a>
-<ul>
-<li><a href="https://github.com/gmag11/QuickESPNow" target="_blank">GitHub &#8211; gmag11/QuickESPNow: Wrapper for easy use of ESP-NOW on ESP32 and ESP8266 · GitHub</a></li>
-<li><a href="https://github.com/biemster/espmqttnow" target="_blank">GitHub &#8211; biemster/espmqttnow: Bridge between ESPNOW and MQTT · GitHub</a></li>
-<li><a href="https://hackaday.io/project/161896-linux-espnow" target="_blank">Linux-ESPNOW</a></li>
-<li><a href="https://github.com/RuhanSA079/ESP-NOW_OTA" target="_blank">GitHub &#8211; RuhanSA079/ESP-NOW_OTA: An ESP-NOW OTA updater that can remotely update devices in the field over ESP-NOW, that does not have any &#8220;WiFi&#8221; router available nearby. · GitHub</a></li>
-</ul>
-</li>
-<li><a href="https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/">A Modern Alternative To RTL-SDR</a>
-<ul>
-<li><a href="https://www.wch-ic.com/products/CH32V407.html" target="_blank">WCH Dual High-speed and Vector Extension MCU CH32V407</a></li>
-<li><a href="https://hackaday.com/2016/03/23/michael-ossmann-makes-you-an-rf-design-hero/">Michael Ossmann Makes You An RF Design Hero</a></li>
-</ul>
-</li>
-<li><a href="https://hackaday.com/2026/12/14/telly-boy-makes-color-tv-on-any-microcontroller/">Telly Boy Makes Color TV On Any Microcontroller</a></li>
-<li><a href="https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/">Random Bits From Nuclear Decay Made Publicly Available</a>
-<ul>
-<li><a href="https://www.fourmilab.ch/hotbits/" target="_blank">HotBits: Genuine Random Numbers</a></li>
-<li><a href="https://hackaday.com/2014/12/19/nist-randomness-beacon/">Towards The Perfect Coin Flip: The NIST Randomness Beacon</a></li>
-<li><a href="https://quantumnumbers.anu.edu.au/" target="_blank">Quantum Random Numbers</a></li>
-<li><a href="https://hackaday.com/2017/02/14/retrotechtacular-ernie/">Retrotechtacular: ERNIE</a></li>
-</ul>
-</li>
-<li><a href="https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/">The Best Paper For Toner Transfer</a>
-<ul>
-<li><a href="https://hackaday.com/2026/09/29/improved-double-sided-toner-transfer-method/">Improved Double-Sided Toner Transfer Method</a></li>
-<li><a href="https://hackaday.com/2016/09/12/take-your-pcbs-from-good-to-great-toner-transfer/">Take Your PCBs From Good To Great: Toner Transfer</a></li>
-</ul>
-</li>
-<li><a href="https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers/">A Bluetooth Bridge For Google Stadia Controllers</a>
-<ul>
-<li><a href="https://hackaday.com/2023/01/15/stadia-says-goodbye-with-bluetooth-and-crap-game/">Stadia Says Goodbye With Bluetooth And Crap Game</a></li>
-<li><a href="https://hackaday.com/2021/01/10/careful-drilling-keeps-stadia-from-listening-in/">Careful Drilling Keeps Stadia From Listening In</a></li>
-</ul>
-</li>
-<li><a href="https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/">ESP32 SDR Breaks Into LTE — Just Beware The FCC</a>
-<ul>
-<li><a href="https://hackaday.com/2026/10/03/the-esp32-an-sdr-in-itself/">The ESP32, An SDR In Itself</a></li>
-</ul>
-</li>
-</ul>
-<h4>Quick Hacks:</h4>
-<ul>
-<li>Elliot&#8217;s Picks:
-<ul>
-<li><a href="https://hackaday.com/2026/12/15/tiny-basic-for-arduino-goes-to-hello-world-in-a-flash/">Tiny BASIC For Arduino Goes To ‘Hello World’ In A Flash</a></li>
-<li><a href="https://hackaday.com/2016/10/27/basic-interpreter-hidden-in-esp32-silicon/">BASIC Interpreter Hidden In ESP32 Silicon</a></li>
-<li><a href="https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/">WiFi Detector Uses Vintage Analog Dial</a></li>
-<li><a href="https://hackaday.com/2026/12/11/new-project-brings-nifty-features-to-steamvr-lighthouse-trackers/">New Project Brings Nifty Features To SteamVR Lighthouse Trackers</a></li>
-<li><a href="https://hackaday.com/2016/12/21/alan-yates-why-valves-lighthouse-cant-work/">Alan Yates: Why Valve’s Lighthouse Can’t Work</a></li>
-</ul>
-</li>
-<li>Jenny&#8217;s Picks:
-<ul>
-<li><a href="https://hackaday.com/2026/12/12/building-an-rc-112-scale-sr-n4-hovercraft-to-carry-rc-cars/">Building An RC 1:12 Scale SR.N4 Hovercraft To Carry RC Cars</a></li>
-<li><a href="https://hackaday.com/2026/12/11/who-says-a-raspberry-pi-cant-run-dos/">Who Says A Raspberry Pi Can’t Run DOS!</a></li>
-<li><a href="https://hackaday.com/2026/12/14/your-atari-st-can-now-speak-meshcore/">Your Atari ST Can Now Speak MeshCore</a></li>
-<li><a href="https://hackaday.com/2026/12/11/the-mca-card-you-always-wanted/">The MCA Card You Always Wanted</a></li>
-</ul>
-</li>
-</ul>
-<h4>Can&#8217;t-Miss Articles:</h4>
-<ul>
-<li><a href="https://hackaday.com/2026/12/10/grounded-by-a-router-one-friday-afternoon-change-stopped-american-aviation/">Grounded By A Router: One Friday Afternoon Change Stopped American Aviation</a></li>
-<li><a href="https://hackaday.com/2026/12/15/farewell-christopher-curry-who-planted-the-acorn/">Farewell Christopher Curry, Who Planted The Acorn</a>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Micro_Men" target="_blank">Wikipedia: <em>Micro Men</em></a></li>
-<li><a href="https://www.youtube.com/@TheCentreforComputingHistory" target="_blank">The Centre for Computing History &#8211; YouTube</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/18/hackaday-podcast-episode-399-sdrs-aplenty-espnow-everywhere-and-random-rants/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1435699</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg" medium="image">
-			<media:title type="html">Microphone</media:title>
 		</media:content>
 	</item>
 	</channel>
