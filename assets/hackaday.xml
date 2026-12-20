@@ -13,7 +13,7 @@
 	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
 	<link>https://hackaday.com</link>
 	<description>Fresh hacks every day</description>
-	<lastBuildDate>Sun, 20 Dec 2026 08:05:07 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 20 Dec 2026 08:09:27 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,9 +21,43 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>Camera Lens Changes Shape to Adjust Focus</title>
+		<link>https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/</link>
+					<comments>https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/#comments</comments>
+		
+		<dc:creator><![CDATA[Aaron Beckendorf]]></dc:creator>
+		<pubDate>Sun, 20 Dec 2026 21:00:56 +0000</pubDate>
+				<category><![CDATA[digital cameras hacks]]></category>
+		<category><![CDATA[adaptive optics]]></category>
+		<category><![CDATA[adjustable focus lens]]></category>
+		<category><![CDATA[custom lenses]]></category>
+		<category><![CDATA[eye]]></category>
+		<category><![CDATA[silicone]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1435717</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png?w=800" class="attachment-large size-large wp-post-image" alt="A clear silicone lens is shown in the middle of a grey 3D-printed iris mechanism. The lens has eight silicone tabs around the edges, which are attacked to the blades of the iris." style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png 2251w, https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png?resize=1536,863 1536w, https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png?resize=2048,1151 2048w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1458951" data-permalink="https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/deforming_lens/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png" data-orig-size="2251,1265" data-comments-opened="1" data-image-title="deforming_lens" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png?w=800" /></div>The human eye is a remarkable piece of optical equipment, accomplishing with two organic lenses what generally takes a camera lens four or more precision-made elements to achieve. A healthy <a href="https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png?w=800" class="attachment-large size-large wp-post-image" alt="A clear silicone lens is shown in the middle of a grey 3D-printed iris mechanism. The lens has eight silicone tabs around the edges, which are attacked to the blades of the iris." style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png 2251w, https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png?resize=1536,863 1536w, https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png?resize=2048,1151 2048w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1458951" data-permalink="https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/deforming_lens/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png" data-orig-size="2251,1265" data-comments-opened="1" data-image-title="deforming_lens" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png?w=800" /></div>
+<p class="wp-block-paragraph">The human eye is a remarkable piece of optical equipment, accomplishing with two organic lenses what generally takes a camera lens four or more precision-made elements to achieve. A healthy eye can focus at distances ranging from a few centimeters to infinity, a feat it manages by changing the shape of one lens. This approach inspired [Snappiness] to create his own <a href="https://www.youtube.com/watch?v=C0heNYbhG3s" target="_blank">shape-morphing camera lens</a>.</p>
+<p>Unlike a camera lens, which adjusts focus by moving a lens closer or further from the sensor, the eye accommodates varying focal distances by changing the shape of a secondary lens, made of crystalline tissue, behind the cornea. This secondary lens tends to bulge outward, giving it a strong magnification and a short focal length, but is pulled flatter by the surrounding ring of ciliary muscle. There are a few artificial lenses out there which use a similar shape-changing principle, but these are electrically varied liquid lenses and don’t really use the same mechanism.</p>
+<p>For his design, [snappiness] made the lens out of transparent silicone, then used a 3D-printed iris mechanism to pull on tabs around the edge to flatten or relax it. The lens molds were CNC-machined in acrylic, then sanded and polished for smoothness, while the silicone was degassed and poured slowly to avoid bubbles. The whole assembly fits onto a camera lens adapter. The resulting images have a bit of a hazy quality – despite using the highest-clarity silicone available – but are quite recognizable, and the focusing mechanism works well.</p>
+<p>This isn’t [snappiness]’s first unconventional lens: he previously built this <a href="https://hackaday.com/2025/07/31/double-the-sensors-double-the-fun-with-2-in-1-panoramic-camera/">dual-camera lens adapter</a>. For a related approach to variable focal lengths, check out this <a href="https://hackaday.com/2013/03/06/print-your-own-adjustable-lenses/">fluid-filled lens</a>.</p>
+<p><iframe title="I Built a Camera Lens That Works Like the Human Eye" width="800" height="450" src="https://www.youtube.com/embed/C0heNYbhG3s?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1435717</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png" medium="image">
+			<media:title type="html">deforming_lens</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>A Web Browser From Scratch, In 6000 Lines Of C</title>
 		<link>https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/</link>
-					<comments>https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/#respond</comments>
+					<comments>https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/#comments</comments>
 		
 		<dc:creator><![CDATA[Jenny List]]></dc:creator>
 		<pubDate>Sun, 20 Dec 2026 18:00:11 +0000</pubDate>
@@ -33,15 +67,15 @@
 		<category><![CDATA[html]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1458994</guid>
 
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg?resize=400,225 400w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1459000" data-permalink="https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/santra-browser-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="santra-browser-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg?w=800" /></div>It&#8217;s a sad indictment of 2026 that when we see a seemingly impressive piece of work, our first instinct is to check to see how much it owes to an <a href="https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg?resize=400,225 400w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1459000" data-permalink="https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/santra-browser-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="santra-browser-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg?w=800" /></div><p>It&#8217;s a sad indictment of 2026 that when we see a seemingly impressive piece of work, our first instinct is to check to see how much it owes to an LLM. It&#8217;s refreshing, then, to see one that doesn&#8217;t have any of those cues and instead appears to be an impressive piece of work by a solitary developer. [Satish Singh] is here with Santra; <a href="https://github.com/7777Satish/Santra" target="_blank">it&#8217;s a web browser built from scratch in 6000 lines of C</a>. It may not be in the same league as the big boys in the browser world, but that doesn&#8217;t matter.</p>
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459000" data-permalink="https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/santra-browser-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="santra-browser-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg?w=800" /></div>It&#8217;s a sad indictment of 2026 that when we see a seemingly impressive piece of work, our first instinct is to check to see how much it owes to an <a href="https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459000" data-permalink="https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/santra-browser-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="santra-browser-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg?w=800" /></div><p>It&#8217;s a sad indictment of 2026 that when we see a seemingly impressive piece of work, our first instinct is to check to see how much it owes to an LLM. It&#8217;s refreshing, then, to see one that doesn&#8217;t have any of those cues and instead appears to be an impressive piece of work by a solitary developer. [Satish Singh] is here with Santra; <a href="https://github.com/7777Satish/Santra" target="_blank">it&#8217;s a web browser built from scratch in 6000 lines of C</a>. It may not be in the same league as the big boys in the browser world, but that doesn&#8217;t matter.</p>
 <p>As it stands, Santra renders HTML and CSS just fine. [Satish] describes it in his tip as being somewhere in the 1990s in terms of compatibility. In the same note, he mentions challenges of handling inline CSS, which we can believe is a problem that looks simpler than it turns out to be. The GitHub repository has instructions for building it under Debian. Sadly, because we use Arch btw, sorting out its dependencies while writing this proved to be difficult.</p>
 <p>In a world where two very similar browser engines dominate, it&#8217;s of extreme importance that there continues to be innovation in the browser space. This one may never progress beyond a hobby project; only time will tell. The great thing about it is that it&#8217;s <em>there</em>.</p>
 <p>If you&#8217;re looking for a fully featured browser that&#8217;s a step away from the norm, <a href="https://hackaday.com/2026/11/24/the-ladybird-browser-reaches-alpha/">there&#8217;s Ladybird</a>.</p>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>4</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1458994</post-id>
@@ -63,7 +97,7 @@
 		<category><![CDATA[pokemon]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1458906</guid>
 
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg 1200w, https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1459042" data-permalink="https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/pokemon_eink_card-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg" data-orig-size="1200,675" data-comments-opened="1" data-image-meta="{&quot;title&quot;:&quot;pokemon_eink_card&quot;}" data-image-title="pokemon_eink_card" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?w=800" /></div>Collecting all 20,000 cards in the Pokémon trading card game is a daunting and expensive pursuit. [Zeroshot] has a solution: an electronic Pokémon card using an e-ink display. The trick <a href="https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/" class="read-more">&#8230;read more</a>]]></description>
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg 1200w, https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459042" data-permalink="https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/pokemon_eink_card-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg" data-orig-size="1200,675" data-comments-opened="1" data-image-meta="{&quot;title&quot;:&quot;pokemon_eink_card&quot;}" data-image-title="pokemon_eink_card" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?w=800" /></div>Collecting all 20,000 cards in the Pokémon trading card game is a daunting and expensive pursuit. [Zeroshot] has a solution: an electronic Pokémon card using an e-ink display. The trick <a href="https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/" class="read-more">&#8230;read more</a>]]></description>
 										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg 1200w, https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459042" data-permalink="https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/pokemon_eink_card-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg" data-orig-size="1200,675" data-comments-opened="1" data-image-meta="{&quot;title&quot;:&quot;pokemon_eink_card&quot;}" data-image-title="pokemon_eink_card" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?w=800" /></div><p>Collecting all 20,000 cards in the <em>Pokémon</em> trading card game is a daunting and expensive pursuit. [Zeroshot] has a solution: <a href="https://www.instructables.com/Electronic-E-ink-Pokemon-Card/" target="_blank" rel="noopener" target="_blank">an electronic <em>Pokémon</em> card using an e-ink display</a>. The trick is that they hide the electronics in an enclosure that mimics graded card cases.</p>
 <p><a href="https://hackaday.com/wp-content/uploads/2026/12/pokeink_detail.jpg" target="_blank"><img loading="lazy" decoding="async" data-attachment-id="1459086" data-permalink="https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/pokeink_detail/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/pokeink_detail.jpg" data-orig-size="1072,585" data-comments-opened="1" data-image-title="pokeink_detail" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/pokeink_detail.jpg?w=800" class="alignright size-medium wp-image-1459086" src="https://hackaday.com/wp-content/uploads/2026/12/pokeink_detail.jpg?w=400" alt="" width="400" height="218" srcset="https://hackaday.com/wp-content/uploads/2026/12/pokeink_detail.jpg 1072w, https://hackaday.com/wp-content/uploads/2026/12/pokeink_detail.jpg?resize=250,136 250w, https://hackaday.com/wp-content/uploads/2026/12/pokeink_detail.jpg?resize=400,218 400w, https://hackaday.com/wp-content/uploads/2026/12/pokeink_detail.jpg?resize=800,437 800w" sizes="auto, (max-width: 400px) 100vw, 400px" /></a>[Zeroshot] designed a custom circuit board that connects an ESP32-C3 microcontroller to the e-ink display driver, micro SD card, and an accelerometer. The circuit uses all the GPIO pins on the little ESP32. To maintain battery life, the microcontroller goes into deep sleep mode, listening for an interrupt from the accelerometer. A quick shake triggers the interrupt and wakes up the MCU.</p>
 <p>Each shake chooses a card at random, weighted by rarity based on its tier. As a bonus, the e-ink refreshing process looks similar to the evolution animation in the older <em>Pokémon</em> video games! To avoid damaging the display, there is a cooldown period before shaking again.</p>
@@ -74,7 +108,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
+			<slash:comments>4</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1458906</post-id>
@@ -88,7 +122,7 @@
 		<item>
 		<title>A DVD Player for the Sega Genesis</title>
 		<link>https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/</link>
-					<comments>https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/#respond</comments>
+					<comments>https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/#comments</comments>
 		
 		<dc:creator><![CDATA[Bryan Cockfield]]></dc:creator>
 		<pubDate>Sun, 20 Dec 2026 12:00:53 +0000</pubDate>
@@ -112,7 +146,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1458985</post-id>
@@ -147,7 +181,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/20/nothing-jingles-like-bells-you-make-yourself/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
+			<slash:comments>2</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1458926</post-id>
@@ -183,7 +217,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/19/reviving-the-n-gage-online-experience/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
+			<slash:comments>4</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1458902</post-id>
@@ -195,7 +229,7 @@
 		<item>
 		<title>Useless Box Finds Its Purpose as Xmas Decor</title>
 		<link>https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor/</link>
-					<comments>https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor/#respond</comments>
+					<comments>https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor/#comments</comments>
 		
 		<dc:creator><![CDATA[Tyler August]]></dc:creator>
 		<pubDate>Sun, 20 Dec 2026 03:00:33 +0000</pubDate>
@@ -207,15 +241,15 @@
 
 					<description><![CDATA[<div><img width="800" height="253" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-10-32-57-Grinchy-Box-Notes-To-Self.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-10-32-57-Grinchy-Box-Notes-To-Self.png 833w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-10-32-57-Grinchy-Box-Notes-To-Self.png?resize=250,79 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-10-32-57-Grinchy-Box-Notes-To-Self.png?resize=400,126 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-10-32-57-Grinchy-Box-Notes-To-Self.png?resize=800,253 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1458923" data-permalink="https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor/screenshot-2026-12-19-at-10-32-57-grinchy-box-notes-to-self/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-10-32-57-Grinchy-Box-Notes-To-Self.png" data-orig-size="833,263" data-comments-opened="1" data-image-title="Screenshot 2026-12-19 at 10-32-57 Grinchy Box &amp;#8211; Notes To Self" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-10-32-57-Grinchy-Box-Notes-To-Self.png?w=800" /></div>The useless box is a fun little staple of the electronics hobby. In case you somehow missed decades of people building these things, there&#8217;s a box with a switch, which <a href="https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor/" class="read-more">&#8230;read more</a>]]></description>
 										<content:encoded><![CDATA[<div><img width="800" height="253" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-10-32-57-Grinchy-Box-Notes-To-Self.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-10-32-57-Grinchy-Box-Notes-To-Self.png 833w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-10-32-57-Grinchy-Box-Notes-To-Self.png?resize=250,79 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-10-32-57-Grinchy-Box-Notes-To-Self.png?resize=400,126 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-10-32-57-Grinchy-Box-Notes-To-Self.png?resize=800,253 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1458923" data-permalink="https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor/screenshot-2026-12-19-at-10-32-57-grinchy-box-notes-to-self/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-10-32-57-Grinchy-Box-Notes-To-Self.png" data-orig-size="833,263" data-comments-opened="1" data-image-title="Screenshot 2026-12-19 at 10-32-57 Grinchy Box &amp;#8211; Notes To Self" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-10-32-57-Grinchy-Box-Notes-To-Self.png?w=800" /></div><p>The useless box is a fun little staple of the electronics hobby. In case you somehow missed decades of people building these things, there&#8217;s a box with a switch, which when activated, cases a tiny arm to pop up and push the switch back to the starting position. That&#8217;s it. Perfectly useless like it says on the tin, right? Well, hold on&#8211; [Ben Emmett]&#8217;s <a href="https://benjemmett.com/archives/1441" target="_blank">&#8220;Grinchy Box&#8221; project</a> shows that with a few modifications, you can put the box to use spreading holiday cheer.</p>
-<figure id="attachment_1458909" aria-describedby="caption-attachment-1458909" style="width: 300px" class="wp-caption alignright"><a href="https://hackaday.com/wp-content/uploads/2026/12/Grinchy-Box.gif"><img loading="lazy" decoding="async" data-attachment-id="1458909" data-permalink="https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor/grinchy-box/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Grinchy-Box.gif" data-orig-size="300,400" data-comments-opened="1" data-image-title="Grinchy-Box" data-image-description="" data-image-caption="&lt;p&gt;Now that it&amp;#8217;s cute, it isn&amp;#8217;t so useless.&lt;/p&gt;
-" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Grinchy-Box.gif?w=300" class="wp-image-1458909 size-full" src="https://hackaday.com/wp-content/uploads/2026/12/Grinchy-Box.gif" alt="" width="300" height="400" /></a><figcaption id="caption-attachment-1458909" class="wp-caption-text">Now that it&#8217;s cute, it isn&#8217;t so useless.</figcaption></figure>
+<p><figure id="attachment_1458909" aria-describedby="caption-attachment-1458909" style="width: 300px" class="wp-caption alignright"><a href="https://hackaday.com/wp-content/uploads/2026/12/Grinchy-Box.gif"><img loading="lazy" decoding="async" data-attachment-id="1458909" data-permalink="https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor/grinchy-box/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Grinchy-Box.gif" data-orig-size="300,400" data-comments-opened="1" data-image-title="Grinchy-Box" data-image-description="" data-image-caption="&lt;p&gt;Now that it&amp;#8217;s cute, it isn&amp;#8217;t so useless.&lt;/p&gt;
+" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Grinchy-Box.gif?w=300" class="wp-image-1458909 size-full" src="https://hackaday.com/wp-content/uploads/2026/12/Grinchy-Box.gif" alt="" width="300" height="400" /></a><figcaption id="caption-attachment-1458909" class="wp-caption-text">Now that it&#8217;s cute, it isn&#8217;t so useless.</figcaption></figure></p>
 <p>The modifications to the box are incredibly simple. He&#8217;s simply scrubbed off the &#8220;useless box&#8221; label and affixed some holiday trimmings: a tiny Christmas Tree and present on the lid, and a handmade Grinch sticker attached to the arm. The sticker is made with regular paper and packing tape&#8211; the tape serves both to laminate it and hold it down. The tree was bought from Walmart and has tiny LEDs wired to turn on when you hit the box&#8217;s switch&#8211; until the Grinch-ified arm pops out and turns them off again. This could keep a small child busy quite a few blessed minutes of quiet, something that&#8217;s extra rare in the holiday season.</p>
 <p>[Ben] seems to have a knack for giving simple hacks a holiday flavour, like this <a href="https://hackaday.com/2024/12/13/flashy-paper-christmas-tree-does-it-with-a-555/">555-based Christmas tree.</a></p>
 <p>&nbsp;</p>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1458904</post-id>
@@ -225,41 +259,6 @@
 		</media:content>
 
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Grinchy-Box.gif" medium="image" />
-	</item>
-		<item>
-		<title>A Private, Self-Hosted 5G Network On Consumer Hardware</title>
-		<link>https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/</link>
-					<comments>https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/#comments</comments>
-		
-		<dc:creator><![CDATA[Bryan Cockfield]]></dc:creator>
-		<pubDate>Sun, 20 Dec 2026 00:00:30 +0000</pubDate>
-				<category><![CDATA[FPGA]]></category>
-		<category><![CDATA[Phone Hacks]]></category>
-		<category><![CDATA[5g]]></category>
-		<category><![CDATA[cellular]]></category>
-		<category><![CDATA[DECT]]></category>
-		<category><![CDATA[dect nr+]]></category>
-		<category><![CDATA[dectnrp]]></category>
-		<category><![CDATA[fpga]]></category>
-		<category><![CDATA[sda]]></category>
-		<category><![CDATA[zynq-7020]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1458964</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg 1422w, https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1458965" data-permalink="https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/private-5g-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg" data-orig-size="1422,800" data-comments-opened="1" data-image-title="private-5g-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg?w=800" /></div>Over the last few decades, cellular networks have allowed a large percentage of humanity to have always-on access to the world&#8217;s information. Generally, these networks are built and run by <a href="https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg 1422w, https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1458965" data-permalink="https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/private-5g-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg" data-orig-size="1422,800" data-comments-opened="1" data-image-title="private-5g-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg?w=800" /></div><p>Over the last few decades, cellular networks have allowed a large percentage of humanity to have always-on access to the world&#8217;s information. Generally, these networks are built and run by huge corporations. Building a personal cellular network for real cell modems has generally been out of reach or, at best, an extremely niche hobbyist project. But thanks to open standards of 5G and the relatively low cost of some off-the-shelf computing components, [Michal] has <a href="https://t4as.org/me/projects/dect-nr-plus-sdr/" target="_blank">built his own private 5G network that devices with real cellular modems can join</a>.</p>
-<p>This build focuses on a radio standard called DECT NR+ which is a separate standard that earned a 5G label, aimed at things like sensors, industrial devices and private networks. It can support mesh networking in some instances too, but [Michal]&#8217;s approach in development currently involves a more standard star layout with a base station. He&#8217;s using Zynq-7020 systems-on-chip with an AD9363 SDR as the base station. The base communicates with Nordic nRF9151 modems. The <code>dectnrp</code> implementation he&#8217;s using is open source, which is part of what makes a build like this possible, and [Michal] even found two bugs in it during his testing, which he fixed.</p>
-<p>One of the major hurdles when building a system like this is timing. The components on their own aren&#8217;t accurate enough for this standard, so the FPGA on the board was reprogrammed to better accommodate the real-time needs of the system. It&#8217;s also running at low power on a bench right now and isn&#8217;t at full speed yet, but it&#8217;s an impressive build that shows just what is possible now with the right hardware and a ton of expertise. <a href="https://hackaday.com/2021/06/02/how-to-run-a-first-generation-cell-phone-network/">There are also DIY cell networks that bring some of the older, now-unsupported technology back online in private networks</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1458964</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg" medium="image">
-			<media:title type="html">private-5g-main</media:title>
-		</media:content>
 	</item>
 	</channel>
 </rss>
