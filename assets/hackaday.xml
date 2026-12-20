@@ -13,7 +13,7 @@
 	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
 	<link>https://hackaday.com</link>
 	<description>Fresh hacks every day</description>
-	<lastBuildDate>Sat, 19 Dec 2026 22:53:16 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 20 Dec 2026 08:05:07 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,71 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>A Web Browser From Scratch, In 6000 Lines Of C</title>
+		<link>https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/</link>
+					<comments>https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/#respond</comments>
+		
+		<dc:creator><![CDATA[Jenny List]]></dc:creator>
+		<pubDate>Sun, 20 Dec 2026 18:00:11 +0000</pubDate>
+				<category><![CDATA[Software Hacks]]></category>
+		<category><![CDATA[browser]]></category>
+		<category><![CDATA[css]]></category>
+		<category><![CDATA[html]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1458994</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg?resize=400,225 400w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1459000" data-permalink="https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/santra-browser-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="santra-browser-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg?w=800" /></div>It&#8217;s a sad indictment of 2026 that when we see a seemingly impressive piece of work, our first instinct is to check to see how much it owes to an <a href="https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg?resize=400,225 400w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1459000" data-permalink="https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/santra-browser-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="santra-browser-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg?w=800" /></div><p>It&#8217;s a sad indictment of 2026 that when we see a seemingly impressive piece of work, our first instinct is to check to see how much it owes to an LLM. It&#8217;s refreshing, then, to see one that doesn&#8217;t have any of those cues and instead appears to be an impressive piece of work by a solitary developer. [Satish Singh] is here with Santra; <a href="https://github.com/7777Satish/Santra" target="_blank">it&#8217;s a web browser built from scratch in 6000 lines of C</a>. It may not be in the same league as the big boys in the browser world, but that doesn&#8217;t matter.</p>
+<p>As it stands, Santra renders HTML and CSS just fine. [Satish] describes it in his tip as being somewhere in the 1990s in terms of compatibility. In the same note, he mentions challenges of handling inline CSS, which we can believe is a problem that looks simpler than it turns out to be. The GitHub repository has instructions for building it under Debian. Sadly, because we use Arch btw, sorting out its dependencies while writing this proved to be difficult.</p>
+<p>In a world where two very similar browser engines dominate, it&#8217;s of extreme importance that there continues to be innovation in the browser space. This one may never progress beyond a hobby project; only time will tell. The great thing about it is that it&#8217;s <em>there</em>.</p>
+<p>If you&#8217;re looking for a fully featured browser that&#8217;s a step away from the norm, <a href="https://hackaday.com/2026/11/24/the-ladybird-browser-reaches-alpha/">there&#8217;s Ladybird</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1458994</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg" medium="image">
+			<media:title type="html">santra-browser-featured</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>Color e-ink Pokémon: Gotta Dither &#8216;Em All!</title>
+		<link>https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/</link>
+					<comments>https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/#comments</comments>
+		
+		<dc:creator><![CDATA[Erin Kennedy]]></dc:creator>
+		<pubDate>Sun, 20 Dec 2026 15:00:26 +0000</pubDate>
+				<category><![CDATA[Games]]></category>
+		<category><![CDATA[e-ink]]></category>
+		<category><![CDATA[ESP32]]></category>
+		<category><![CDATA[pokemon]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1458906</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg 1200w, https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1459042" data-permalink="https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/pokemon_eink_card-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg" data-orig-size="1200,675" data-comments-opened="1" data-image-meta="{&quot;title&quot;:&quot;pokemon_eink_card&quot;}" data-image-title="pokemon_eink_card" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?w=800" /></div>Collecting all 20,000 cards in the Pokémon trading card game is a daunting and expensive pursuit. [Zeroshot] has a solution: an electronic Pokémon card using an e-ink display. The trick <a href="https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg 1200w, https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459042" data-permalink="https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/pokemon_eink_card-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg" data-orig-size="1200,675" data-comments-opened="1" data-image-meta="{&quot;title&quot;:&quot;pokemon_eink_card&quot;}" data-image-title="pokemon_eink_card" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?w=800" /></div><p>Collecting all 20,000 cards in the <em>Pokémon</em> trading card game is a daunting and expensive pursuit. [Zeroshot] has a solution: <a href="https://www.instructables.com/Electronic-E-ink-Pokemon-Card/" target="_blank" rel="noopener" target="_blank">an electronic <em>Pokémon</em> card using an e-ink display</a>. The trick is that they hide the electronics in an enclosure that mimics graded card cases.</p>
+<p><a href="https://hackaday.com/wp-content/uploads/2026/12/pokeink_detail.jpg" target="_blank"><img loading="lazy" decoding="async" data-attachment-id="1459086" data-permalink="https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/pokeink_detail/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/pokeink_detail.jpg" data-orig-size="1072,585" data-comments-opened="1" data-image-title="pokeink_detail" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/pokeink_detail.jpg?w=800" class="alignright size-medium wp-image-1459086" src="https://hackaday.com/wp-content/uploads/2026/12/pokeink_detail.jpg?w=400" alt="" width="400" height="218" srcset="https://hackaday.com/wp-content/uploads/2026/12/pokeink_detail.jpg 1072w, https://hackaday.com/wp-content/uploads/2026/12/pokeink_detail.jpg?resize=250,136 250w, https://hackaday.com/wp-content/uploads/2026/12/pokeink_detail.jpg?resize=400,218 400w, https://hackaday.com/wp-content/uploads/2026/12/pokeink_detail.jpg?resize=800,437 800w" sizes="auto, (max-width: 400px) 100vw, 400px" /></a>[Zeroshot] designed a custom circuit board that connects an ESP32-C3 microcontroller to the e-ink display driver, micro SD card, and an accelerometer. The circuit uses all the GPIO pins on the little ESP32. To maintain battery life, the microcontroller goes into deep sleep mode, listening for an interrupt from the accelerometer. A quick shake triggers the interrupt and wakes up the MCU.</p>
+<p>Each shake chooses a card at random, weighted by rarity based on its tier. As a bonus, the e-ink refreshing process looks similar to the evolution animation in the older <em>Pokémon</em> video games! To avoid damaging the display, there is a cooldown period before shaking again.</p>
+<p>Translating the colors from the physical cards into six colors for the e-ink display was accomplished using dithering. By simulating the display in software, the dithering algorithm was fine-tuned for the best results for the artwork, borders, and labels. A script prepares all the cards, which are then stored on the micro SD card. Of course, it could also be used to display other cards, such as <em>Magic: The Gathering</em>.</p>
+<p>This is the perfect project to have nearby while also <a href="https://hackaday.com/2026/07/02/an-eink-esp32-based-gameboy/" target="_blank" rel="noopener">playing the original <em>Pokémon</em> games on an e-ink display</a>!</p>
+<p><span id="more-1458906"></span></p>
+<p><iframe loading="lazy" title="I built an electronic pokemon card… so I can own every card in existence" width="800" height="450" src="https://www.youtube.com/embed/YPbzR0cAHUI?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1458906</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg" medium="image">
+			<media:title type="html">pokemon_eink_card</media:title>
+		</media:content>
+
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/pokeink_detail.jpg?w=400" medium="image" />
+	</item>
+		<item>
 		<title>A DVD Player for the Sega Genesis</title>
 		<link>https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/</link>
 					<comments>https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/#respond</comments>
@@ -38,12 +103,12 @@
 		<category><![CDATA[Teensy 4.1]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1458985</guid>
 
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png 1366w, https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1458991" data-permalink="https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/sega-dvd-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png" data-orig-size="1366,768" data-comments-opened="1" data-image-title="sega-dvd-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png?w=800" /></div>Back in the 90s, video game console manufacturers had to plan a bit for the future. Hardware and software improved so rapidly back then that a console could be wildly <a href="https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png 1366w, https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1458991" data-permalink="https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/sega-dvd-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png" data-orig-size="1366,768" data-comments-opened="1" data-image-title="sega-dvd-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png?w=800" /></div><p>Back in the 90s, video game console manufacturers had to plan a bit for the future. Hardware and software improved so rapidly back then that a console could be wildly obsolete within a few years, so systems of the era often had expansion ports that hinted at the potential for additional capabilities being added in the future. Today those expansion ports are gold for console modders and can be used in all kinds of interesting ways <a href="https://www.youtube.com/watch?v=PRwg2ZJK9So" target="_blank">like this DVD add-on for the Genesis</a>.</p>
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png 1366w, https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1458991" data-permalink="https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/sega-dvd-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png" data-orig-size="1366,768" data-comments-opened="1" data-image-title="sega-dvd-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png?w=800" /></div>Back in the 90s, video game console manufacturers had to plan a bit for the future. Hardware and software improved so rapidly back then that a console could be wildly <a href="https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png 1366w, https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1458991" data-permalink="https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/sega-dvd-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png" data-orig-size="1366,768" data-comments-opened="1" data-image-title="sega-dvd-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png?w=800" /></div><p>Back in the 90s, video game console manufacturers had to plan a bit for the future. Hardware and software improved so rapidly back then that a console could be wildly obsolete within a few years, so systems of the era often had expansion ports that hinted at the potential for additional capabilities being added in the future. Today those expansion ports are gold for console modders and can be used in all kinds of interesting ways <a href="https://www.youtube.com/watch?v=PRwg2ZJK9So" target="_blank">like this DVD add-on for the Genesis</a>.</p>
 <p>This build comes to us from [Throaty Mumbo] who has been modding consoles in all kinds of interesting ways for a while now. He starts with a third party cartridge which has some modern features including a USB port, and was able to successfully stream DVD video through that to the Genesis&#8217; video output. But using a laptop and USB cables wasn&#8217;t an elegant solution here, so the final version uses a custom top-loading DVD enclosure reminiscent of the Sega CD, with a Teensy 4.1 handling the DVD decoding and a PGA2350 taking that data and passing it along to the Genesis through the expansion port.</p>
 <p>While the expansion port was popular for around a decade and makes these generations of consoles extremely popular for the modding and homebrew scenes, video game manufacturers eventually moved on to other quirky hardware designs to make their consoles stand out from the rest. <a href="https://hackaday.com/2026/04/06/playing-dvds-on-the-sega-dreamcast/">[Throaty Mumbo] used the Sega Dreamcast&#8217;s unique controller communications protocol to give that system a DVD drive as well</a>.</p>
 <p><span id="more-1458985"></span></p>
-<p><iframe title="Building a DVD Player for the Sega Genesis" width="800" height="450" src="https://www.youtube.com/embed/PRwg2ZJK9So?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<p><iframe loading="lazy" title="Building a DVD Player for the Sega Genesis" width="800" height="450" src="https://www.youtube.com/embed/PRwg2ZJK9So?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/feed/</wfw:commentRss>
@@ -164,7 +229,7 @@
 		<item>
 		<title>A Private, Self-Hosted 5G Network On Consumer Hardware</title>
 		<link>https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/</link>
-					<comments>https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/#respond</comments>
+					<comments>https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/#comments</comments>
 		
 		<dc:creator><![CDATA[Bryan Cockfield]]></dc:creator>
 		<pubDate>Sun, 20 Dec 2026 00:00:30 +0000</pubDate>
@@ -187,76 +252,13 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>2</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1458964</post-id>
 		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg" />
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg" medium="image">
 			<media:title type="html">private-5g-main</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Neural Net Gives Plotter Personalized Penmanship</title>
-		<link>https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/</link>
-					<comments>https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/#comments</comments>
-		
-		<dc:creator><![CDATA[Tyler August]]></dc:creator>
-		<pubDate>Sat, 19 Dec 2026 21:00:09 +0000</pubDate>
-				<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[handwriting]]></category>
-		<category><![CDATA[handwriting recognition]]></category>
-		<category><![CDATA[pen plotter]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1458881</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/DactusHandwritingPlotter1.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/DactusHandwritingPlotter1.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/DactusHandwritingPlotter1.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/DactusHandwritingPlotter1.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/DactusHandwritingPlotter1.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/DactusHandwritingPlotter1.jpg?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1458898" data-permalink="https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/dactushandwritingplotter1/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/DactusHandwritingPlotter1.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="DactusHandwritingPlotter1" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/DactusHandwritingPlotter1.jpg?w=800" /></div>Tired of having to move a pen with his hand like it&#8217;s still the 20th century, [Daniel Yordanov], decided to build a robot named Dactus to do it for him, <a href="https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/DactusHandwritingPlotter1.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/DactusHandwritingPlotter1.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/DactusHandwritingPlotter1.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/DactusHandwritingPlotter1.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/DactusHandwritingPlotter1.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/DactusHandwritingPlotter1.jpg?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1458898" data-permalink="https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/dactushandwritingplotter1/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/DactusHandwritingPlotter1.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="DactusHandwritingPlotter1" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/DactusHandwritingPlotter1.jpg?w=800" /></div><p>Tired of having to move a pen with his hand like it&#8217;s still the 20th century, [Daniel Yordanov], decided to build a robot named <a href="https://hackaday.io/project/207811-ductus-a-plotter-that-writes-in-your-handwriting" target="_blank">Dactus to do it for him, and perfectly replicate his handwriting to boot</a>.</p>
-<p>The physical build is a fairly simple Cartesian pen plotter run by an ESP32. It&#8217;s well executed, but not exactly revolutionary. The real secret sauce here is on the software side: the plotter isn&#8217;t just scribbling out a font that looks like [Daniel]&#8217;s handwriting. It&#8217;s using a neural net trained to reproduce handwriting, using a handwriting synthesis network based on [Graves]&#8217; <a href="https://arxiv.org/abs/1308.0850" target="_blank">2013 research</a>. He&#8217;s fine-tuned it to produce his own handwriting by scribbling a training set on a drawing tablet.</p>
-<p>Fine-tuning to his hand has to be via tablet rather than with OCR because it&#8217;s not training the shape of the letters but the movements that goes into creating them, allowing it to recreate natural-seeming variations. If you&#8217;re worried about the network spewing garbage, so was [Daniel], so a second network trained to read handwriting verifies the generated vectors before they go to the plotter.</p>
-<p>If you just want to personalize something but don&#8217;t need quite this level of accuracy, we&#8217;ve seen <a href="https://hackaday.com/2025/09/06/the-most-personalized-font-is-your-own-handwriting/">fonts based on handwriting </a>before, but those don&#8217;t have the natural-looking variation this project does.</p>
-<p><span id="more-1458881"></span></p>
-<p><iframe loading="lazy" title="I Built a Robot So I&amp;apos;d Never Have to Write Again" width="800" height="450" src="https://www.youtube.com/embed/v86EWbRuMEo?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1458881</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/DactusHandwritingPlotter1.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/DactusHandwritingPlotter1.jpg" medium="image">
-			<media:title type="html">DactusHandwritingPlotter1</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Your First Animatronics</title>
-		<link>https://hackaday.com/2026/12/19/your-first-animatronics/</link>
-					<comments>https://hackaday.com/2026/12/19/your-first-animatronics/#comments</comments>
-		
-		<dc:creator><![CDATA[Elliot Williams]]></dc:creator>
-		<pubDate>Sat, 19 Dec 2026 18:00:05 +0000</pubDate>
-				<category><![CDATA[Robots Hacks]]></category>
-		<category><![CDATA[animatronic]]></category>
-		<category><![CDATA[servo motor]]></category>
-		<category><![CDATA[shitty robot]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1458871</guid>
-
-					<description><![CDATA[<div><img width="800" height="533" src="https://hackaday.com/wp-content/uploads/2026/12/the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured.png 1200w, https://hackaday.com/wp-content/uploads/2026/12/the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured.png?resize=250,167 250w, https://hackaday.com/wp-content/uploads/2026/12/the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured.png?resize=400,267 400w, https://hackaday.com/wp-content/uploads/2026/12/the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured.png?resize=800,533 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1458883" data-permalink="https://hackaday.com/2026/12/19/your-first-animatronics/the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured.png" data-orig-size="1200,800" data-comments-opened="1" data-image-title="the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured.png?w=800" /></div>People like to anthropomorphize, it&#8217;s hard-wired pretty deep down in our brains. There&#8217;s not much else to which we can ascribe the uncanny success of [Ben Eagan]&#8217;s JeffBot and further <a href="https://hackaday.com/2026/12/19/your-first-animatronics/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="533" src="https://hackaday.com/wp-content/uploads/2026/12/the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured.png 1200w, https://hackaday.com/wp-content/uploads/2026/12/the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured.png?resize=250,167 250w, https://hackaday.com/wp-content/uploads/2026/12/the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured.png?resize=400,267 400w, https://hackaday.com/wp-content/uploads/2026/12/the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured.png?resize=800,533 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1458883" data-permalink="https://hackaday.com/2026/12/19/your-first-animatronics/the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured.png" data-orig-size="1200,800" data-comments-opened="1" data-image-title="the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured.png?w=800" /></div><p>People like to anthropomorphize, it&#8217;s hard-wired pretty deep down in our brains. There&#8217;s not much else to which we can ascribe the uncanny success of [Ben Eagan]&#8217;s <a href="https://cyber-omelette.com/posts/building-robotic-jeff-probst.html" target="_blank">JeffBot</a> and <a href="https://cyber-omelette.com/posts/an-animatronic-hello-world.html" target="_blank">further talking-head animatronic projects</a>. But if someone stranded you on a desert island with just an Arduino, a speaker, and two servo motors &#8230; well, we think it&#8217;ll turn out better than talking to a blood-covered volleyball.</p>
-<p>Let&#8217;s set expectations up front: this is shitty-robots style animatronics, propped up by the wonder of the Eliza-of-the-moment. We&#8217;re not 100% convinced by the between-robot banter that ensues, but we are nonetheless somehow charmed by the rolling cylinder eye-blink mechanism and the janky lower jaw. We can think of many ways to do this better, or differently at least, and maybe you can too.</p>
-<p>We think that&#8217;s the point. This is your callout to make your own low-budget animatronics, and since [Ben] made the 3D models of the eye-roller available, you can just steal that straight up. If you&#8217;ve got a pile of servos burning a hole in your junk pile, you could <a href="https://hackaday.com/2024/06/08/screwless-eyeballs-are-a-lesson-in-design-for-assembly/">do something much more realistic of course</a>, but that&#8217;s not the shitty-robots way.</p>
-<p><span id="more-1458871"></span></p>
-<p><iframe loading="lazy" title="The Simplest DIY Talking Head Known to Man" width="800" height="450" src="https://www.youtube.com/embed/KDMqT96bWl0?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/19/your-first-animatronics/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1458871</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured.png" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured.png" medium="image">
-			<media:title type="html">the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured</media:title>
 		</media:content>
 	</item>
 	</channel>
