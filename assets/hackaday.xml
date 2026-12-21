@@ -13,7 +13,7 @@
 	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
 	<link>https://hackaday.com</link>
 	<description>Fresh hacks every day</description>
-	<lastBuildDate>Sun, 20 Dec 2026 19:59:14 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 21 Dec 2026 01:23:51 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,9 +21,74 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>Teardown of a TDS Water Quality Meter</title>
+		<link>https://hackaday.com/2026/12/20/teardown-of-a-tds-water-quality-meter/</link>
+					<comments>https://hackaday.com/2026/12/20/teardown-of-a-tds-water-quality-meter/#respond</comments>
+		
+		<dc:creator><![CDATA[Maya Posch]]></dc:creator>
+		<pubDate>Mon, 21 Dec 2026 06:00:30 +0000</pubDate>
+				<category><![CDATA[Reverse Engineering]]></category>
+		<category><![CDATA[Teardown]]></category>
+		<category><![CDATA[water quality]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1459128</guid>
+
+					<description><![CDATA[<div><img width="800" height="544" src="https://hackaday.com/wp-content/uploads/2026/12/tds_water_quality_meter_electronupdate_youtube.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/tds_water_quality_meter_electronupdate_youtube.jpg 1127w, https://hackaday.com/wp-content/uploads/2026/12/tds_water_quality_meter_electronupdate_youtube.jpg?resize=250,170 250w, https://hackaday.com/wp-content/uploads/2026/12/tds_water_quality_meter_electronupdate_youtube.jpg?resize=400,272 400w, https://hackaday.com/wp-content/uploads/2026/12/tds_water_quality_meter_electronupdate_youtube.jpg?resize=800,544 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1459133" data-permalink="https://hackaday.com/2026/12/20/teardown-of-a-tds-water-quality-meter/tds_water_quality_meter_electronupdate_youtube/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/tds_water_quality_meter_electronupdate_youtube.jpg" data-orig-size="1127,767" data-comments-opened="1" data-image-title="tds_water_quality_meter_electronupdate_youtube" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/tds_water_quality_meter_electronupdate_youtube.jpg?w=800" /></div>Recently [electronupdate] came across a delightfully cheap water quality meter on a popular online retailer&#8217;s website and figured that it&#8217;d make for a nice teardown and analysis video. Total Dissolved <a href="https://hackaday.com/2026/12/20/teardown-of-a-tds-water-quality-meter/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="544" src="https://hackaday.com/wp-content/uploads/2026/12/tds_water_quality_meter_electronupdate_youtube.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/tds_water_quality_meter_electronupdate_youtube.jpg 1127w, https://hackaday.com/wp-content/uploads/2026/12/tds_water_quality_meter_electronupdate_youtube.jpg?resize=250,170 250w, https://hackaday.com/wp-content/uploads/2026/12/tds_water_quality_meter_electronupdate_youtube.jpg?resize=400,272 400w, https://hackaday.com/wp-content/uploads/2026/12/tds_water_quality_meter_electronupdate_youtube.jpg?resize=800,544 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1459133" data-permalink="https://hackaday.com/2026/12/20/teardown-of-a-tds-water-quality-meter/tds_water_quality_meter_electronupdate_youtube/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/tds_water_quality_meter_electronupdate_youtube.jpg" data-orig-size="1127,767" data-comments-opened="1" data-image-title="tds_water_quality_meter_electronupdate_youtube" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/tds_water_quality_meter_electronupdate_youtube.jpg?w=800" /></div><p>Recently [electronupdate] came across a delightfully cheap water quality meter on a popular online retailer&#8217;s website and figured that it&#8217;d make for a nice <a href="https://www.youtube.com/watch?v=AZi33CoPs-s" target="_blank">teardown and analysis video</a>.</p>
+<p>Total Dissolved Solids (<a href="https://en.wikipedia.org/wiki/Total_dissolved_solids" target="_blank">TDS</a>) is a measurement of dissolved organic and inorganic substances in a liquid, with said solids being in a molecular, ionized or micro-granular suspended form. These are small enough to pass through a 2-micrometer filter, otherwise they fall under the category of total suspended solids (TSS).</p>
+<p>Measuring TDS involves either gravimetric or conductivity measurements, with this TDS meter opting for the latter approach. Although the accuracy of this meter is definitely suspect, with no obvious way to calibrate the device, the probes in the water flow turn out to be real enough, and the connected, unmarked microcontroller generates an input signal and runs appropriate calculations that are displayed on the LC display.</p>
+<p>After exploring the functionality of TDS meters in general the MCU is decapped to explore its die. Inside is OTP ROM, a few hundred bytes of SRAM and the other typical elements of a cheap MCU. Perhaps not much of a surprise in there, but for about $5 it definitely seems like a nice little gadget.</p>
+<p><span id="more-1459128"></span></p>
+<p><iframe title="Water Quality Meter Teardown" width="800" height="450" src="https://www.youtube.com/embed/AZi33CoPs-s?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/20/teardown-of-a-tds-water-quality-meter/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1459128</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/tds_water_quality_meter_electronupdate_youtube.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/tds_water_quality_meter_electronupdate_youtube.jpg" medium="image">
+			<media:title type="html">tds_water_quality_meter_electronupdate_youtube</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>Mac Classic Spends Two Years on a Hot Canadian Roof</title>
+		<link>https://hackaday.com/2026/12/20/mac-classic-spends-two-years-on-a-hot-canadian-roof/</link>
+					<comments>https://hackaday.com/2026/12/20/mac-classic-spends-two-years-on-a-hot-canadian-roof/#comments</comments>
+		
+		<dc:creator><![CDATA[Adam Fabio]]></dc:creator>
+		<pubDate>Mon, 21 Dec 2026 03:00:17 +0000</pubDate>
+				<category><![CDATA[Mac Hacks]]></category>
+		<category><![CDATA[canada]]></category>
+		<category><![CDATA[mac]]></category>
+		<category><![CDATA[mac Classic]]></category>
+		<category><![CDATA[roof]]></category>
+		<category><![CDATA[torture]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1459059</guid>
+
+					<description><![CDATA[<div><img width="800" height="393" src="https://hackaday.com/wp-content/uploads/2026/12/toasty-feat.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/toasty-feat.jpg 5184w, https://hackaday.com/wp-content/uploads/2026/12/toasty-feat.jpg?resize=250,123 250w, https://hackaday.com/wp-content/uploads/2026/12/toasty-feat.jpg?resize=400,196 400w, https://hackaday.com/wp-content/uploads/2026/12/toasty-feat.jpg?resize=800,393 800w, https://hackaday.com/wp-content/uploads/2026/12/toasty-feat.jpg?resize=1536,754 1536w, https://hackaday.com/wp-content/uploads/2026/12/toasty-feat.jpg?resize=2048,1006 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459069" data-permalink="https://hackaday.com/2026/12/20/mac-classic-spends-two-years-on-a-hot-canadian-roof/toasty-feat/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/toasty-feat.jpg" data-orig-size="5184,2546" data-comments-opened="1" data-image-title="toasty-feat" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/toasty-feat.jpg?w=800" /></div>[John] over at CelGenStudios wanted to test just how well a vintage Macintosh could withstand the elements. So he put one on his roof for two years. The early Compact <a href="https://hackaday.com/2026/12/20/mac-classic-spends-two-years-on-a-hot-canadian-roof/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="393" src="https://hackaday.com/wp-content/uploads/2026/12/toasty-feat.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/toasty-feat.jpg 5184w, https://hackaday.com/wp-content/uploads/2026/12/toasty-feat.jpg?resize=250,123 250w, https://hackaday.com/wp-content/uploads/2026/12/toasty-feat.jpg?resize=400,196 400w, https://hackaday.com/wp-content/uploads/2026/12/toasty-feat.jpg?resize=800,393 800w, https://hackaday.com/wp-content/uploads/2026/12/toasty-feat.jpg?resize=1536,754 1536w, https://hackaday.com/wp-content/uploads/2026/12/toasty-feat.jpg?resize=2048,1006 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459069" data-permalink="https://hackaday.com/2026/12/20/mac-classic-spends-two-years-on-a-hot-canadian-roof/toasty-feat/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/toasty-feat.jpg" data-orig-size="5184,2546" data-comments-opened="1" data-image-title="toasty-feat" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/toasty-feat.jpg?w=800" /></div><p>[John] over at CelGenStudios wanted to test just how well a <a href="https://www.youtube.com/watch?v=fqgUs_T2ZCk" target="_blank">vintage Macintosh could withstand the elements</a>. So he put one on his roof for two years. The early Compact Macs are incredibly sturdy machines. [John] lives in the great white north of Canada. Broiling hot summers, winters where the temps drop to -40 C, insects, wind, fire. This Mac went through it all.</p>
+<p>One thing [John] notes is that this isn&#8217;t the original 1984 Mac. It&#8217;s a Mac classic, the cost-reduced machine which launched at $999 USD. This made it the first sub-kilobuck Mac. They&#8217;re limited machines: monochrome graphics, very little expansion, no options for high-speed networking. The low cost also made them sell like hotcakes—so these aren&#8217;t rare machines in any sense of the word.</p>
+<p>On the 2nd anniversary of the Mac&#8217;s ascent, [John] went up to the roof with an extension cord. He plugged it in and flipped the power switch. Believe it or not, the thing booted right there on the roof. It didn&#8217;t boot every time, though, so a bit of testing was in order. Back on the bench, a thorough teardown showed a bit of rust on the connectors, a floppy drive that needed a bit of grease, and a hard drive that was making some unhappy sounds —but worked fine. To really test things, [John] pulled out his copy of Snooper, a Mac diagnostics program. The logic board passed, the hard drive passed, and even the plastic was in good shape.</p>
+<p>The only thing left to do was christen this Mac &#8220;Roasty&#8221; and put it back up on the roof, this time for 5 years. If you like seeing old computers get torture tested, check out [John]&#8217;s inspiration for this test, <a href="https://hackaday.com/2024/01/23/crusty-the-story-of-the-mac-se-that-could/">Crusty the Mac</a>, which &#8220;survived&#8221; months underwater.</p>
+<p><span id="more-1459059"></span></p>
+<p><iframe loading="lazy" title="I Put a Macintosh Classic on my Roof for Two Years to See if it Would be Ruined" width="800" height="450" src="https://www.youtube.com/embed/fqgUs_T2ZCk?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/20/mac-classic-spends-two-years-on-a-hot-canadian-roof/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1459059</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/toasty-feat.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/toasty-feat.jpg" medium="image">
+			<media:title type="html">toasty-feat</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>Hackaday Links: December 20, 2026</title>
 		<link>https://hackaday.com/2026/12/20/hackaday-links-december-20-2026/</link>
-					<comments>https://hackaday.com/2026/12/20/hackaday-links-december-20-2026/#respond</comments>
+					<comments>https://hackaday.com/2026/12/20/hackaday-links-december-20-2026/#comments</comments>
 		
 		<dc:creator><![CDATA[Tom Nardi]]></dc:creator>
 		<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
@@ -40,19 +105,19 @@
 		<category><![CDATA[web scraping]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1459172&#038;preview=true&#038;preview_id=1459172</guid>
 
-					<description><![CDATA[<div><img width="800" height="430" src="https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg?w=800" class="attachment-large size-large wp-post-image" alt="Hackaday Links Column Banner" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg 800w, https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg?resize=250,134 250w, https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg?resize=400,215 400w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="137037" data-permalink="https://hackaday.com/2014/11/09/hackaday-links-november-9-2014/had-links-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg" data-orig-size="800,430" data-comments-opened="1" data-image-title="Hackaday Links" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg?w=800" /></div>While not a fun way to start off this week&#8217;s roundup post, it does seem important enough to lead with the news that Black &#38; Decker has announced a recall <a href="https://hackaday.com/2026/12/20/hackaday-links-december-20-2026/" class="read-more">&#8230;read more</a>]]></description>
+					<description><![CDATA[<div><img width="800" height="430" src="https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg?w=800" class="attachment-large size-large wp-post-image" alt="Hackaday Links Column Banner" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg 800w, https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg?resize=250,134 250w, https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg?resize=400,215 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="137037" data-permalink="https://hackaday.com/2014/11/09/hackaday-links-november-9-2014/had-links-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg" data-orig-size="800,430" data-comments-opened="1" data-image-title="Hackaday Links" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg?w=800" /></div>While not a fun way to start off this week&#8217;s roundup post, it does seem important enough to lead with the news that Black &#38; Decker has announced a recall <a href="https://hackaday.com/2026/12/20/hackaday-links-december-20-2026/" class="read-more">&#8230;read more</a>]]></description>
 										<content:encoded><![CDATA[<div><img width="800" height="430" src="https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg?w=800" class="attachment-large size-large wp-post-image" alt="Hackaday Links Column Banner" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg 800w, https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg?resize=250,134 250w, https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg?resize=400,215 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="137037" data-permalink="https://hackaday.com/2014/11/09/hackaday-links-november-9-2014/had-links-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg" data-orig-size="800,430" data-comments-opened="1" data-image-title="Hackaday Links" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg?w=800" /></div><p>While not a fun way to start off this week&#8217;s roundup post, it does seem important enough to lead with the news that Black &amp; Decker has announced a <a href="https://support.dewalt.com/hc/en-us/p/sawblades_recall" target="_blank">recall of their 10-inch DWA11060 and DWA11080 saw blades</a> due to the potential for their teeth to detach during use. The blades were sold individually and in combo packs, and sources are reporting that as many as one million of them could be out in the wild.</p>
 <p>Some of us may be guilty of having a nonchalant attitude towards recalls. There may or may not be a few devices that should technically have been returned to their makers within arm&#8217;s reach of where this post is being written. But having a saw tooth part ways with the blade at speed sounds horrifying enough that we wouldn&#8217;t take any chances. If you&#8217;ve got one of the blades in question, Black &amp; Decker will provide you with a prepaid shipping label so you can send it back and you&#8217;ll get a full refund.</p>
 <p>Hopefully the blades on NASA&#8217;s SkyFall Mars helicopters fare a bit better than when they spin up in the wispy upper atmosphere of the Red Planet. The <a href="https://science.nasa.gov/blogs/mars/2026/12/16/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing/" target="_blank">space agency recently completed initial wind tunnel testing</a> to study their performance, and the results so far are looking very promising. Another round of wind tunnel testing is scheduled for 2027 as the mission moves towards its tentative December 2028 launch date.</p>
 <p><span id="more-1459172"></span></p>
-<figure id="attachment_1459185" aria-describedby="caption-attachment-1459185" style="width: 436px" class="wp-caption alignright"><a href="https://hackaday.com/wp-content/uploads/2026/12/links_122026_marsrotor.jpg"><img decoding="async" data-attachment-id="1459185" data-permalink="https://hackaday.com/2026/12/20/hackaday-links-december-20-2026/links_122026_marsrotor/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/links_122026_marsrotor.jpg" data-orig-size="854,452" data-comments-opened="1" data-image-title="links_122026_marsrotor" data-image-description="" data-image-caption="&lt;p&gt;Prototype rotor for Mars SkyFall mission under testing. Image Credit: NASA&lt;/p&gt;
-" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/links_122026_marsrotor.jpg?w=800" class=" wp-image-1459185" src="https://hackaday.com/wp-content/uploads/2026/12/links_122026_marsrotor.jpg?w=400" alt="" width="436" height="230" srcset="https://hackaday.com/wp-content/uploads/2026/12/links_122026_marsrotor.jpg 854w, https://hackaday.com/wp-content/uploads/2026/12/links_122026_marsrotor.jpg?resize=250,132 250w, https://hackaday.com/wp-content/uploads/2026/12/links_122026_marsrotor.jpg?resize=400,212 400w, https://hackaday.com/wp-content/uploads/2026/12/links_122026_marsrotor.jpg?resize=800,423 800w" sizes="(max-width: 436px) 100vw, 436px" /></a><figcaption id="caption-attachment-1459185" class="wp-caption-text">Prototype rotor for Mars SkyFall mission under testing.</figcaption></figure>
+<figure id="attachment_1459185" aria-describedby="caption-attachment-1459185" style="width: 436px" class="wp-caption alignright"><a href="https://hackaday.com/wp-content/uploads/2026/12/links_122026_marsrotor.jpg"><img loading="lazy" decoding="async" data-attachment-id="1459185" data-permalink="https://hackaday.com/2026/12/20/hackaday-links-december-20-2026/links_122026_marsrotor/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/links_122026_marsrotor.jpg" data-orig-size="854,452" data-comments-opened="1" data-image-title="links_122026_marsrotor" data-image-description="" data-image-caption="&lt;p&gt;Prototype rotor for Mars SkyFall mission under testing. Image Credit: NASA&lt;/p&gt;
+" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/links_122026_marsrotor.jpg?w=800" class=" wp-image-1459185" src="https://hackaday.com/wp-content/uploads/2026/12/links_122026_marsrotor.jpg?w=400" alt="" width="436" height="230" srcset="https://hackaday.com/wp-content/uploads/2026/12/links_122026_marsrotor.jpg 854w, https://hackaday.com/wp-content/uploads/2026/12/links_122026_marsrotor.jpg?resize=250,132 250w, https://hackaday.com/wp-content/uploads/2026/12/links_122026_marsrotor.jpg?resize=400,212 400w, https://hackaday.com/wp-content/uploads/2026/12/links_122026_marsrotor.jpg?resize=800,423 800w" sizes="auto, (max-width: 436px) 100vw, 436px" /></a><figcaption id="caption-attachment-1459185" class="wp-caption-text">Prototype rotor for Mars SkyFall mission under testing.</figcaption></figure>
 <p>It might seem like this is a solved problem, as <a href="https://hackaday.com/2021/04/19/the-wright-stuff-first-powered-flight-on-mars-is-a-success/"><em>Ingenuity</em> already demonstrated that a rotorcraft can operate in the Martian atmosphere.</a> But <em>Ingenuity</em> had the advantage of hitching a ride to the surface attached to the <em>Perseverance</em> rover, and all of its flights started with the helicopter sitting stationary on the surface.</p>
 <p>The trio of helicopters for the SkyFall mission won&#8217;t have that luxury, and will need to be able to detach from the entry vehicle in mid-air. That&#8217;s a very different regime of flight, and there are no second chances if something goes wrong.</p>
 <p>On the subject of the spheres, the Moon will be at a distance of 221,612 miles (356,650 km) away from the Earth on Christmas Eve, marking its closest approach of 2026. While not technically occurring at the exact same time, this event roughly coincides with a full moon, <a href="https://www.space.com/stargazing/decembers-full-moon-is-the-biggest-of-2026-but-will-you-notice-the-difference" target="_blank">resulting in the year&#8217;s biggest and brightest Supermoon</a>. In fact, this is the <a href="https://weather.com/2026/12/18/science/space/christmas-eve-supermoon-closest-since-2018" target="_blank">closest full moon we&#8217;ve experienced since 2018</a>.</p>
 <p>That probably sounds a bit more exciting than it actually is, at least when perceived through human eyes. In 2017, the perennially online and misanthropic <a href="https://x.com/neiltyson/status/937349511558639617" target="_blank">Neil deGrasse Tyson likened the Supermoon</a> to eating a pizza that&#8217;s .1 inch larger in diameter than the 16-inch you usually order. But while your <del>mouth</del> eyes might not notice a huge difference, the seas are a bit more perceptive, and higher than normal tidal shifts should be expected.</p>
-<figure id="attachment_1459188" aria-describedby="caption-attachment-1459188" style="width: 323px" class="wp-caption alignleft"><a href="https://hackaday.com/wp-content/uploads/2026/12/links_122026_supermoon.jpg"><img decoding="async" data-attachment-id="1459188" data-permalink="https://hackaday.com/2026/12/20/hackaday-links-december-20-2026/links_122026_supermoon/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/links_122026_supermoon.jpg" data-orig-size="409,408" data-comments-opened="1" data-image-title="links_122026_supermoon" data-image-description="" data-image-caption="&lt;p&gt;Image Credit: Marco Langbroek&lt;/p&gt;
-" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/links_122026_supermoon.jpg?w=409" class="wp-image-1459188" src="https://hackaday.com/wp-content/uploads/2026/12/links_122026_supermoon.jpg?w=400" alt="" width="323" height="322" srcset="https://hackaday.com/wp-content/uploads/2026/12/links_122026_supermoon.jpg 409w, https://hackaday.com/wp-content/uploads/2026/12/links_122026_supermoon.jpg?resize=250,250 250w, https://hackaday.com/wp-content/uploads/2026/12/links_122026_supermoon.jpg?resize=400,400 400w" sizes="(max-width: 323px) 100vw, 323px" /></a><figcaption id="caption-attachment-1459188" class="wp-caption-text">Supermoon size comparison. Credit: <a href="https://commons.wikimedia.org/wiki/File:Supermoon_comparison.jpg" target="_blank">Marco Langbroek</a></figcaption></figure>
+<figure id="attachment_1459188" aria-describedby="caption-attachment-1459188" style="width: 323px" class="wp-caption alignleft"><a href="https://hackaday.com/wp-content/uploads/2026/12/links_122026_supermoon.jpg"><img loading="lazy" decoding="async" data-attachment-id="1459188" data-permalink="https://hackaday.com/2026/12/20/hackaday-links-december-20-2026/links_122026_supermoon/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/links_122026_supermoon.jpg" data-orig-size="409,408" data-comments-opened="1" data-image-title="links_122026_supermoon" data-image-description="" data-image-caption="&lt;p&gt;Image Credit: Marco Langbroek&lt;/p&gt;
+" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/links_122026_supermoon.jpg?w=409" class="wp-image-1459188" src="https://hackaday.com/wp-content/uploads/2026/12/links_122026_supermoon.jpg?w=400" alt="" width="323" height="322" srcset="https://hackaday.com/wp-content/uploads/2026/12/links_122026_supermoon.jpg 409w, https://hackaday.com/wp-content/uploads/2026/12/links_122026_supermoon.jpg?resize=250,250 250w, https://hackaday.com/wp-content/uploads/2026/12/links_122026_supermoon.jpg?resize=400,400 400w" sizes="auto, (max-width: 323px) 100vw, 323px" /></a><figcaption id="caption-attachment-1459188" class="wp-caption-text">Supermoon size comparison. Credit: <a href="https://commons.wikimedia.org/wiki/File:Supermoon_comparison.jpg" target="_blank">Marco Langbroek</a></figcaption></figure>
 <p>Speaking of something that you might not notice until somebody points it out, it seems <a href="https://www.androidauthority.com/google-search-account-comment-3747661/" target="_blank">Google has been limiting search results for users who aren&#8217;t logged in</a>. If you want to perform a search without having it tied to your Google account, you&#8217;ll now only receive three pages of results. The search giant says this is to combat automated scraping, and that most human users usually find what they&#8217;re looking for before that point anyway and won&#8217;t necessarily notice a difference.</p>
 <p>Now, we aren&#8217;t exactly shedding a tear for Google. That they have the audacity to complain about bots scraping their website for content is pretty wild given the way they operate, especially as of late. But we do know the pain of trying to run a website that&#8217;s being constantly bombarded by bots siphoning up content, and suspect that these sorts of reactive measures will become more common in the near future.</p>
 <p>It&#8217;s depressing to see the Internet get a little less open and free each year, but having the insight that we do, it&#8217;s difficult not to see it as an inevitability. We don&#8217;t know about any of you, but as 2026 comes to a close, we&#8217;re going to drown our sorrows in a 16.1 inch pizza as we consider what this means for the hacker community.</p>
@@ -61,7 +126,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/20/hackaday-links-december-20-2026/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>6</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1459172</post-id>
@@ -99,7 +164,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/feed/</wfw:commentRss>
-			<slash:comments>6</slash:comments>
+			<slash:comments>16</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1435717</post-id>
@@ -129,7 +194,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/feed/</wfw:commentRss>
-			<slash:comments>9</slash:comments>
+			<slash:comments>22</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1458994</post-id>
@@ -162,7 +227,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
+			<slash:comments>6</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1458906</post-id>
@@ -207,77 +272,6 @@
 		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png" />
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png" medium="image">
 			<media:title type="html">sega-dvd-main</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Nothing Jingles Like Bells You Make Yourself</title>
-		<link>https://hackaday.com/2026/12/20/nothing-jingles-like-bells-you-make-yourself/</link>
-					<comments>https://hackaday.com/2026/12/20/nothing-jingles-like-bells-you-make-yourself/#comments</comments>
-		
-		<dc:creator><![CDATA[Tyler August]]></dc:creator>
-		<pubDate>Sun, 20 Dec 2026 09:00:26 +0000</pubDate>
-				<category><![CDATA[Holiday Hacks]]></category>
-		<category><![CDATA[bells]]></category>
-		<category><![CDATA[brass]]></category>
-		<category><![CDATA[crafts]]></category>
-		<category><![CDATA[metalworking]]></category>
-		<category><![CDATA[sleigh bell]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1458926</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/making-jingle-bells.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/making-jingle-bells.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/making-jingle-bells.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/making-jingle-bells.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/making-jingle-bells.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/making-jingle-bells.jpg?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1458929" data-permalink="https://hackaday.com/2026/12/20/nothing-jingles-like-bells-you-make-yourself/making-jingle-bells/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/making-jingle-bells.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="making-jingle-bells" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/making-jingle-bells.jpg?w=800" /></div>Here&#8217;s a simple, totally analog holiday project to get your hands dirty with: making your own sleigh bells out of brass sheet, with hand tools. It&#8217;s easier than it looks <a href="https://hackaday.com/2026/12/20/nothing-jingles-like-bells-you-make-yourself/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/making-jingle-bells.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/making-jingle-bells.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/making-jingle-bells.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/making-jingle-bells.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/making-jingle-bells.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/making-jingle-bells.jpg?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1458929" data-permalink="https://hackaday.com/2026/12/20/nothing-jingles-like-bells-you-make-yourself/making-jingle-bells/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/making-jingle-bells.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="making-jingle-bells" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/making-jingle-bells.jpg?w=800" /></div><p>Here&#8217;s a simple, totally analog holiday project to get your hands dirty with: making your own sleigh bells out of brass sheet, with hand tools. It&#8217;s easier than it looks if you know what you&#8217;re doing, and tanks to [Max Randolf] <a href="https://www.youtube.com/watch?v=pC-QRPY8HRU" target="_blank">over on YouTube</a> soon you&#8217;ll know too.</p>
-<p>[Max] is a blacksmith, but you don&#8217;t need a fire or anvil to make brass bells. Aside from a suitable sheet of material &#8212; ideally brass, but a tin can might work in a pinch &#8212; all you&#8217;ll need is a compass, a ball-peen hammer, a punch, a drill, some tin snips, and a file. For that matter, you can skip the compass if you want to CAD and print a template instead of drawing it out old-school like [Max] shows us in the video. Then it&#8217;s just a matter of cutting the template out of the brass and whacking away.</p>
-<p>The key, according to [Max], is to always strike the center of the indentation you are making. Whacking the brass into a nice cupped shape needs a wooden mandrel, but he makes that just by whacking at what looks like an old log, and then going to town on the brass with the ball-peen hammer until it folds up. He knocks some nice decorations into it with a punch first, but that part is optional.</p>
-<p>The little ball inside the bell is apparently called the jinglet. Thanks for the new word, [Max]! It can essentially be made out of anything hard, from a marble to a rock or old nut. As long as it&#8217;s big enough to stay put, it should work. Then it&#8217;s just a matter of closing it up with some more hammering and plier work, and polishing up the bells to be pretty. If that&#8217;s all clear as mud, [Max] demonstrates the process very well in the video below.</p>
-<p>Sure, you could get the same thing at Wal-Mart and skip all the work, but what&#8217;s jolly about that? If these bells aren&#8217;t high-tech enough for you, perhaps combine them with this <a href="https://hackaday.com/2020/12/24/ringing-in-the-holidays-with-self-playing-chimes/">self-playing chime project</a> from some years back. If you need a sleigh to go with the bells, <a href="https://hackaday.com/2015/02/26/dogless-dog-sleigh-is-perfect-for-your-winter-commute/">we&#8217;ve featured that too</a>.</p>
-<p><span id="more-1458926"></span></p>
-<p><iframe loading="lazy" title="How To Make Your Own Jingle Bells" width="800" height="450" src="https://www.youtube.com/embed/pC-QRPY8HRU?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/20/nothing-jingles-like-bells-you-make-yourself/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1458926</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/making-jingle-bells.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/making-jingle-bells.jpg" medium="image">
-			<media:title type="html">making-jingle-bells</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Reviving the N-Gage Online Experience</title>
-		<link>https://hackaday.com/2026/12/19/reviving-the-n-gage-online-experience/</link>
-					<comments>https://hackaday.com/2026/12/19/reviving-the-n-gage-online-experience/#comments</comments>
-		
-		<dc:creator><![CDATA[Bryan Cockfield]]></dc:creator>
-		<pubDate>Sun, 20 Dec 2026 06:00:33 +0000</pubDate>
-				<category><![CDATA[Games]]></category>
-		<category><![CDATA[bluetooth]]></category>
-		<category><![CDATA[gaming]]></category>
-		<category><![CDATA[multiplayer]]></category>
-		<category><![CDATA[N-Gage]]></category>
-		<category><![CDATA[nokia]]></category>
-		<category><![CDATA[online]]></category>
-		<category><![CDATA[phantomlink]]></category>
-		<category><![CDATA[sega]]></category>
-		<category><![CDATA[server]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1458902</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/nokia-ngage-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/nokia-ngage-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/12/nokia-ngage-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/nokia-ngage-featured.jpg?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1458943" data-permalink="https://hackaday.com/2026/12/19/reviving-the-n-gage-online-experience/nokia-ngage-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/nokia-ngage-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="nokia-ngage-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/nokia-ngage-featured.jpg?w=800" /></div>For around two decades, Sega was a key competitor in the video game console wars. They competed by attempting to place technological capability at the forefront of their consoles, often <a href="https://hackaday.com/2026/12/19/reviving-the-n-gage-online-experience/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/nokia-ngage-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/nokia-ngage-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/12/nokia-ngage-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/nokia-ngage-featured.jpg?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1458943" data-permalink="https://hackaday.com/2026/12/19/reviving-the-n-gage-online-experience/nokia-ngage-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/nokia-ngage-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="nokia-ngage-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/nokia-ngage-featured.jpg?w=800" /></div><p>For around two decades, Sega was a key competitor in the video game console wars. They competed by attempting to place technological capability at the forefront of their consoles, often hoisting their own petards in the process. The Dreamcast is perhaps their most famous, despite having many technical advantages over the GameCube and Playstation 2, it was just a bit too far ahead of its time to catch on. Their handheld mobile phone/console collaboration with Nokia called the N-Gage was another such foray, complete with online multiplayer all the way back in 2003. While long since discontinued, <a href="https://github.com/ngagesdk/PhantomLink" target="_blank">one group is bringing back that multiplayer experience on the original hardware in the modern era with a piece of software called PhantomLink</a>.</p>
-<p>The N-Gage connected players together through two main channels. Locally, players could connect via Bluetooth for a multiplayer gaming experience with up to four people, but the system also supported another mode called the N-Gage Arena, which connected players across the Internet. The Arena was only supported for certain games, but the PhantomLink software is able to support both. For Arena games like <em>Pocket Kingdom</em> the software acts as a bridge, sitting between the phone and the modern Internet and connecting the console to the PhantomLink servers. But it also supports the local multiplayer modes and brings them to the wider Internet as well, meaning that games that were once local-only multiplayer are now able to be played with friends anywhere online.</p>
-<p>One of the benefits of the modern Internet being fast and widespread is bringing older online systems like these back from the dead, and realizing the full potential of systems like these which were once ahead of their time and not fully appreciated as a result. A gaming-first cell phone from five years before the first iPhone even debuted was quite remarkable in retrospect, and there are <a href="https://hackaday.com/2019/07/31/run-your-own-phone-to-bring-the-dreamcast-back-online/">plenty of other projects which keep other Sega systems online and usable</a> even in the modern world.</p>
-<p>Header: Evan-Amos, <a href="https://commons.wikimedia.org/wiki/File:Nokia-NGage-LL.jpg" target="_blank">Public domain</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/19/reviving-the-n-gage-online-experience/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1458902</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/nokia-ngage-featured.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/nokia-ngage-featured.jpg" medium="image">
-			<media:title type="html">nokia-ngage-featured</media:title>
 		</media:content>
 	</item>
 	</channel>
