@@ -13,7 +13,7 @@
 	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
 	<link>https://hackaday.com</link>
 	<description>Fresh hacks every day</description>
-	<lastBuildDate>Wed, 23 Dec 2026 14:34:43 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 23 Dec 2026 18:08:12 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,9 +21,100 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>FLOSS Weekly Episode 886: You Got Bruced</title>
+		<link>https://hackaday.com/2026/12/23/floss-weekly-episode-886-you-got-bruced/</link>
+					<comments>https://hackaday.com/2026/12/23/floss-weekly-episode-886-you-got-bruced/#respond</comments>
+		
+		<dc:creator><![CDATA[Jonathan Bennett]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 19:30:19 +0000</pubDate>
+				<category><![CDATA[Hackaday Columns]]></category>
+		<category><![CDATA[Podcasts]]></category>
+		<category><![CDATA[Bruce]]></category>
+		<category><![CDATA[FLOSS Weekly]]></category>
+		<category><![CDATA[pentesting]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1459882&#038;preview=true&#038;preview_id=1459882</guid>
+
+					<description><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg 3000w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=400,242 400w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=800,484 800w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=1536,929 1536w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=2048,1239 2048w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="483960" data-permalink="https://hackaday.com/pipewire-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg" data-orig-size="3000,1815" data-comments-opened="1" data-image-title="Pipewire" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" /></div>This week Jonathan chats with Pr3y and Pirata about the Bruce Firmware! When the Flipper Zero was restricted in Brazil, these pentesters took matters into their own hands and wrote <a href="https://hackaday.com/2026/12/23/floss-weekly-episode-886-you-got-bruced/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg 3000w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=400,242 400w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=800,484 800w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=1536,929 1536w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=2048,1239 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="483960" data-permalink="https://hackaday.com/pipewire-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg" data-orig-size="3000,1815" data-comments-opened="1" data-image-title="Pipewire" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" /></div><p>This week <a href="https://x.com/jp_bennett" target="_blank">Jonathan</a> chats with Pr3y and Pirata about the Bruce Firmware! When the Flipper Zero was restricted in Brazil, these pentesters took matters into their own hands and wrote an alternate firmware for ESP32 devices. What&#8217;s the list of attacks that Bruce supports? Watch to find out!<br />
+<span id="more-1459882"></span></p>
+<ul>
+<li><a href="https://bruce.computer/" rel="nofollow" target="_blank">https://bruce.computer/</a></li>
+<li><a href="https://github.com/brucedevices/firmware" rel="nofollow" target="_blank">https://github.com/brucedevices/firmware</a></li>
+</ul>
+<p><iframe title="FLOSS 886 - You Got Bruced" width="800" height="450" src="https://www.youtube.com/embed/O86YrZxrzXw?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<p>Did you know you can watch the live recording of the show right on <a href="https://www.youtube.com/@FLOSSWeekly" target="_blank">our YouTube Channel</a>? Have someone you&#8217;d like us to interview? Let us know, or have the guest contact us! <a href="https://docs.google.com/spreadsheets/d/1znEmwiDRjujujRaL_AmJbZgahG2z9EQuLs8C3U64wcI/edit?gid=0#gid=0" target="_blank">Take a look at the schedule here</a>.</p>
+<p><iframe style="border: medium none currentcolor;" title="Embed Player" src="https://play.libsyn.com/embed/episode/id/44211227/height/192/theme/modern/size/large/thumbnail/yes/custom-color/fcab1c/time-start/00:00:00/hide-playlist/yes/download/yes/font-color/271b04" width="100%" height="192" scrolling="no" allowfullscreen="allowfullscreen"></iframe></p>
+<p><a href="https://traffic.libsyn.com/forcedn/b27a1a7a-dbb9-4922-ac3e-601e2d6ca1e1/FLOSS-886.mp3" target="_blank">Direct Download</a> in DRM-free MP3.</p>
+<p>If you&#8217;d rather read along, <a href="https://flossweekly.libsyn.com/episode-886-transcript" target="_blank">here&#8217;s the transcript for this week&#8217;s episode</a>.</p>
+<div id="sidebar-mobile-1" class="widget_text widget widget_custom_html amr_widget"><div class="textwidget custom-html-widget"><h3>Places to follow the FLOSS Weekly Podcast:</h3>
+
+<ul>
+	<!--  <li><a href="">Google Podcasts</a></li>  -->
+	<!-- <li><a href="">iTunes</a></li>  -->
+	<li><a href="https://feeds.libsyn.com/499093/spotify" target="_blank">Spotify</a></li>
+	<!--  <li><a href="">Stitcher</a></li>  -->
+	<li><a href="https://feeds.libsyn.com/499093/rss" target="_blank">RSS</a></li>
+		<!-- <li><a href="">YouTube</a></li>  -->
+</ul></div></div>
+<hr />
+<p>Theme music: &#8220;Newer Wave&#8221; Kevin MacLeod (incompetech.com)</p>
+<p>Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">Creative Commons: By Attribution 4.0 License</a></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/23/floss-weekly-episode-886-you-got-bruced/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1459882</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg" medium="image">
+			<media:title type="html">Pipewire</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>2026 Supercon Talks: Thin Films for Science</title>
+		<link>https://hackaday.com/2026/12/23/2026-supercon-talks-thin-films-for-science/</link>
+					<comments>https://hackaday.com/2026/12/23/2026-supercon-talks-thin-films-for-science/#comments</comments>
+		
+		<dc:creator><![CDATA[Elliot Williams]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 18:00:36 +0000</pubDate>
+				<category><![CDATA[cons]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Science]]></category>
+		<category><![CDATA[2026 Hackaday Supercon]]></category>
+		<category><![CDATA[spin coat]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1459848</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/supercon-2026-baird-bankovich-achieving-quality-photoresist-uniformity-on-asymmetric-substrates-shot0006.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/supercon-2026-baird-bankovich-achieving-quality-photoresist-uniformity-on-asymmetric-substrates-shot0006.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/supercon-2026-baird-bankovich-achieving-quality-photoresist-uniformity-on-asymmetric-substrates-shot0006.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/supercon-2026-baird-bankovich-achieving-quality-photoresist-uniformity-on-asymmetric-substrates-shot0006.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/supercon-2026-baird-bankovich-achieving-quality-photoresist-uniformity-on-asymmetric-substrates-shot0006.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/supercon-2026-baird-bankovich-achieving-quality-photoresist-uniformity-on-asymmetric-substrates-shot0006.jpg?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459856" data-permalink="https://hackaday.com/2026/12/23/2026-supercon-talks-thin-films-for-science/supercon-2026-baird-bankovich-achieving-quality-photoresist-uniformity-on-asymmetric-substrates-shot0006/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/supercon-2026-baird-bankovich-achieving-quality-photoresist-uniformity-on-asymmetric-substrates-shot0006.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="supercon-2026-baird-bankovich-achieving-quality-photoresist-uniformity-on-asymmetric-substrates-shot0006" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/supercon-2026-baird-bankovich-achieving-quality-photoresist-uniformity-on-asymmetric-substrates-shot0006.jpg?w=800" /></div>It’s no secret that Hackaday readers are a diverse bunch, with many different projects and problems before them. Even by our standards, though, [Baird Bankovich]’s application is unique: his lab <a href="https://hackaday.com/2026/12/23/2026-supercon-talks-thin-films-for-science/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/supercon-2026-baird-bankovich-achieving-quality-photoresist-uniformity-on-asymmetric-substrates-shot0006.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/supercon-2026-baird-bankovich-achieving-quality-photoresist-uniformity-on-asymmetric-substrates-shot0006.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/supercon-2026-baird-bankovich-achieving-quality-photoresist-uniformity-on-asymmetric-substrates-shot0006.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/supercon-2026-baird-bankovich-achieving-quality-photoresist-uniformity-on-asymmetric-substrates-shot0006.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/supercon-2026-baird-bankovich-achieving-quality-photoresist-uniformity-on-asymmetric-substrates-shot0006.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/supercon-2026-baird-bankovich-achieving-quality-photoresist-uniformity-on-asymmetric-substrates-shot0006.jpg?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459856" data-permalink="https://hackaday.com/2026/12/23/2026-supercon-talks-thin-films-for-science/supercon-2026-baird-bankovich-achieving-quality-photoresist-uniformity-on-asymmetric-substrates-shot0006/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/supercon-2026-baird-bankovich-achieving-quality-photoresist-uniformity-on-asymmetric-substrates-shot0006.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="supercon-2026-baird-bankovich-achieving-quality-photoresist-uniformity-on-asymmetric-substrates-shot0006" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/supercon-2026-baird-bankovich-achieving-quality-photoresist-uniformity-on-asymmetric-substrates-shot0006.jpg?w=800" /></div><p>It’s no secret that Hackaday readers are a diverse bunch, with many different projects and problems before them. Even by our standards, though, [Baird Bankovich]’s application is unique: his lab at Cornell is developing a novel far-infrared spectrometer for space telescopes that they’ll test on a <a href="https://poemm.astro.cornell.edu/" target="_blank">balloon mission over Antarctica</a>. To do that, they need to deposit super-fine metal lines on a silicon brick. And to do that, they need a very uniform photoresist.</p>
+<p>But resist layers aren’t just for space telescope sensors – we used to use them for making printed circuit boards, adventurous hackers are doing their own photolithography for <a href="https://hackaday.com/2017/02/25/the-fab-lab-next-door-diy-semiconductors/">DIY silicon</a> or <a href="https://hackaday.com/2026/07/05/seeing-bacteria-nanoprisms-and-more-with-an-atomic-force-microscope/">optics projects</a>, and more. So keep this talk in mind, which [Baird] suggests could have had the catchier title “How to Choose Photoresist Application Methods for Your Substrate”, when you find yourself in his shoes.</p>
+<p><span id="more-1459848"></span></p>
+<p><iframe loading="lazy" title="Supercon 2026 Baird Bankovich: Achieving Quality Photoresist Uniformity  on Asymmetric Substrates" width="800" height="450" src="https://www.youtube.com/embed/M7KL10ZZ2gA?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<h2 id="spin-coating-vs-everything-else">Spin Coating vs Everything Else</h2>
+<p>Spin coating is the obvious choice here, and [Baird]’s lab examined the technique in detail and came up with a clever twist to meet their relatively extreme uniformity requirements. Basically, you put a blob of whatever you’re coating with in the center of the surface you’d like to coat, and you <em>spin</em> it. Centrifugal force spreads the coating across the surface, the solvent evaporates, and you’re done. Spin faster, and it deposits a thinner layer.</p>
+<p>There are a few complications. First, the force applied isn’t radially uniform unless your substrate is a disk, and [Baird]’s lab had a rectangular chunk to coat. They got pooling in the corners. But even more deviously, the air flow over the substrate isn’t uniform as it is with a disk. They solved this by embedding the silicon chunk in a specially milled, disk-shaped “airflow shield”.</p>
+<p>But you might think of other ways of putting a thin film onto a block. They investigated spray coating, dip coating, and, most interestingly to us, slot-die extrusion. Success with spray coating depends a lot on the sprayer you’re using, and even with an ultrasonic sprayer head, they ended up with thick layers of resist.</p>
+<p>Dip coating is more interesting than you’d think. You dip the piece in the coating and pull it out, and the interplay between its viscosity and surface adhesion thins it as it runs off. But other factors are at work here, like temperature, the speed at which you pull the substrate out of the bath, and how quickly the solvent in the resist evaporates. This method can give superb results, but you’re largely at the whims of resist chemistry, which may not be something you can alter.</p>
+<p>Finally, slot-die extrusion is the coolest. They created a wedge-shaped head that spreads the resist out over the surface in question, hovers just about 1 micron over the surface, and squirts the resist out at just the right rate. It’s like 3D printing with a super-wide print head, if that helps. And indeed, they did use a surplus Ultimaker for the testing. In the end, it’s promising, but also very sensitive to the mechanical setup, and there’s a real risk of scratching the surface with the slot-die along the way.</p>
+<h2 id="you-probably-just-want-spin-coating">You Probably Just Want Spin Coating</h2>
+<p>In the end, he shows a flow chart to help you pick among the various methods, and four out of six paths end up in spin coating. If your substrate is thin or round, spin it. In their case, even though they had a chunky rectangle, they ended up building a chuck to essentially make it round after all, and spin-coated.</p>
+<p>But the other methods look useful for thicker films, odd shapes, or extremely volatile resist chemistries. There <em>is</em> no one-size-fits-all, and this was a great glimpse into just one of the tiny little steps along the way to fabricating a one-off custom piece of science equipment. It’s great that they chased down the edge cases and reported on them to us, and it’s fun to see the other options. We think a slot-die extruder filled with chocolate frosting might just be something we need at home.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/23/2026-supercon-talks-thin-films-for-science/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1459848</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/supercon-2026-baird-bankovich-achieving-quality-photoresist-uniformity-on-asymmetric-substrates-shot0006.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/supercon-2026-baird-bankovich-achieving-quality-photoresist-uniformity-on-asymmetric-substrates-shot0006.jpg" medium="image">
+			<media:title type="html">supercon-2026-baird-bankovich-achieving-quality-photoresist-uniformity-on-asymmetric-substrates-shot0006</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>Beating Minecraft via LLM</title>
 		<link>https://hackaday.com/2026/12/23/beating-minecraft-via-llm/</link>
-					<comments>https://hackaday.com/2026/12/23/beating-minecraft-via-llm/#respond</comments>
+					<comments>https://hackaday.com/2026/12/23/beating-minecraft-via-llm/#comments</comments>
 		
 		<dc:creator><![CDATA[Ian Bos]]></dc:creator>
 		<pubDate>Wed, 23 Dec 2026 15:00:35 +0000</pubDate>
@@ -36,17 +127,17 @@
 		<category><![CDATA[minecraft]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1459472</guid>
 
-					<description><![CDATA[<div><img width="800" height="375" src="https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png 1920w, https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png?resize=250,117 250w, https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png?resize=400,188 400w, https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png?resize=800,375 800w, https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png?resize=1536,720 1536w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1459717" data-permalink="https://hackaday.com/2026/12/23/beating-minecraft-via-llm/ai-beats-minecraft-1-14-screenshot-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png" data-orig-size="1920,900" data-comments-opened="1" data-image-title="AI Beats Minecraft 1-14 screenshot" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png?w=800" /></div>We’ve all heard about the AI escapes by now, causing chaos by breaking out of sandboxes and into other companies. But what about the real benchmarks &#8212; if these new <a href="https://hackaday.com/2026/12/23/beating-minecraft-via-llm/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="375" src="https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png 1920w, https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png?resize=250,117 250w, https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png?resize=400,188 400w, https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png?resize=800,375 800w, https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png?resize=1536,720 1536w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1459717" data-permalink="https://hackaday.com/2026/12/23/beating-minecraft-via-llm/ai-beats-minecraft-1-14-screenshot-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png" data-orig-size="1920,900" data-comments-opened="1" data-image-title="AI Beats Minecraft 1-14 screenshot" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png?w=800" /></div><p>We’ve all heard about the AI escapes by now, causing chaos by breaking out of sandboxes and into other companies. But what about the real benchmarks &#8212; if these new models are so great and all, why not have them <a href="https://www.youtube.com/watch?v=NyXR19wM9vA" target="_blank">beat <em>Minecraft</em></a>?</p>
+					<description><![CDATA[<div><img width="800" height="375" src="https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png 1920w, https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png?resize=250,117 250w, https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png?resize=400,188 400w, https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png?resize=800,375 800w, https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png?resize=1536,720 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459717" data-permalink="https://hackaday.com/2026/12/23/beating-minecraft-via-llm/ai-beats-minecraft-1-14-screenshot-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png" data-orig-size="1920,900" data-comments-opened="1" data-image-title="AI Beats Minecraft 1-14 screenshot" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png?w=800" /></div>We’ve all heard about the AI escapes by now, causing chaos by breaking out of sandboxes and into other companies. But what about the real benchmarks &#8212; if these new <a href="https://hackaday.com/2026/12/23/beating-minecraft-via-llm/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="375" src="https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png 1920w, https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png?resize=250,117 250w, https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png?resize=400,188 400w, https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png?resize=800,375 800w, https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png?resize=1536,720 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459717" data-permalink="https://hackaday.com/2026/12/23/beating-minecraft-via-llm/ai-beats-minecraft-1-14-screenshot-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png" data-orig-size="1920,900" data-comments-opened="1" data-image-title="AI Beats Minecraft 1-14 screenshot" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png?w=800" /></div><p>We’ve all heard about the AI escapes by now, causing chaos by breaking out of sandboxes and into other companies. But what about the real benchmarks &#8212; if these new models are so great and all, why not have them <a href="https://www.youtube.com/watch?v=NyXR19wM9vA" target="_blank">beat <em>Minecraft</em></a>?</p>
 <p>[Emergent Garden] tested some of the newest model’s abilities at working together to beat <em>Minecraft</em> via a grant from the Center for AI Safety. While this might not seem too difficult with claims being made about new capabilities, it’s not like these models are meant for <em>Minecraft</em> speed runs. Any time sensitive actions would suffer having to wait for models to respond, so there are certain “commands” that have been optimized from the agents prior to their play through. Well, optimized may be a bit of a reach, “sloptimized” is the preferred term.</p>
 <p>Regardless, the models eventually made it to the end after a long period of relentless work from the agents. Not all models made it, GLM and ChatGPT’s agents ended up breaking down into anxious behaviors before finishing. Yet, what was accomplished still remains a lesson in practical application in live behaviors.</p>
 <p>While Minecraft might not be the best example of world changing capabilities. You should check out this mini <a href="https://hackaday.com/2026/07/07/an-interactive-tomato-farm-overseen-by-ai/">tomato farm run by AI</a>! Okay, maybe not world changing either, but you should still check it out!</p>
 <p><span id="more-1459472"></span></p>
-<p><iframe title="AI Beats Minecraft" width="800" height="450" src="https://www.youtube.com/embed/NyXR19wM9vA?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<p><iframe loading="lazy" title="AI Beats Minecraft" width="800" height="450" src="https://www.youtube.com/embed/NyXR19wM9vA?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/23/beating-minecraft-via-llm/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>10</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1459472</post-id>
@@ -86,7 +177,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/23/a-flying-whale-some-strings-attached/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
+			<slash:comments>3</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1459624</post-id>
@@ -159,7 +250,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
+			<slash:comments>6</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1459627</post-id>
@@ -195,7 +286,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
+			<slash:comments>5</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1459562</post-id>
@@ -203,97 +294,6 @@
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/spec.png" medium="image">
 			<media:title type="html">spec</media:title>
 		</media:content>
-	</item>
-		<item>
-		<title>A Singing Fruit Fly</title>
-		<link>https://hackaday.com/2026/12/22/a-singing-fruit-fly/</link>
-					<comments>https://hackaday.com/2026/12/22/a-singing-fruit-fly/#comments</comments>
-		
-		<dc:creator><![CDATA[Erin Kennedy]]></dc:creator>
-		<pubDate>Wed, 23 Dec 2026 00:00:51 +0000</pubDate>
-				<category><![CDATA[Misc Hacks]]></category>
-		<category><![CDATA[Musical Hacks]]></category>
-		<category><![CDATA[bio-inspired]]></category>
-		<category><![CDATA[connectome]]></category>
-		<category><![CDATA[ESP32]]></category>
-		<category><![CDATA[fruit fly]]></category>
-		<category><![CDATA[synthesizer]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1459229</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg?w=800" class="attachment-large size-large wp-post-image" alt="Replica fruit fly glowing with multi-coloured LEDs" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg 1200w, https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459248" data-permalink="https://hackaday.com/pokemon_eink_card-4/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg" data-orig-size="1200,675" data-comments-opened="1" data-image-meta="{&quot;created_timestamp&quot;:&quot;1797725165&quot;,&quot;title&quot;:&quot;pokemon_eink_card&quot;}" data-image-title="fruitfly_instrument" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg?w=800" /></div>Ever wonder what the world would be like if pigs could actually fly, and fruit flies could really sing? We get to have a glimpse of the latter, thanks to <a href="https://hackaday.com/2026/12/22/a-singing-fruit-fly/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg?w=800" class="attachment-large size-large wp-post-image" alt="Replica fruit fly glowing with multi-coloured LEDs" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg 1200w, https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459248" data-permalink="https://hackaday.com/pokemon_eink_card-4/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg" data-orig-size="1200,675" data-comments-opened="1" data-image-meta="{&quot;created_timestamp&quot;:&quot;1797725165&quot;,&quot;title&quot;:&quot;pokemon_eink_card&quot;}" data-image-title="fruitfly_instrument" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg?w=800" /></div><p>Ever wonder what the world would be like if pigs could actually fly, and fruit flies could really sing? We get to have a glimpse of the latter, thanks to [StrelkoMania] creating a <a href="https://www.youtube.com/watch?v=PTrYfzuL5as" target="_blank" rel="noopener" target="_blank">fruit fly musical instrument</a> based on the real fruit fly brain!</p>
-<p><img loading="lazy" decoding="async" data-attachment-id="1459239" data-permalink="https://hackaday.com/2026/12/22/a-singing-fruit-fly/screenshot-2026-12-20-at-7-32-54-pm-copy/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.32.54-PM-copy.png" data-orig-size="1185,800" data-comments-opened="1" data-image-title="Screenshot 2026-12-20 at 7.32.54 PM copy" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.32.54-PM-copy.png?w=800" class=" wp-image-1459239 alignright" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.32.54-PM-copy.png?w=400" alt="List mapping fruit fly body parts to their sound" width="366" height="247" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.32.54-PM-copy.png 1185w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.32.54-PM-copy.png?resize=250,169 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.32.54-PM-copy.png?resize=400,270 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.32.54-PM-copy.png?resize=800,540 800w" sizes="auto, (max-width: 366px) 100vw, 366px" />Earlier this year, <a href="https://research.google/blog/a-connectomics-milestone-mapping-the-complete-male-fruit-fly-brain/" target="_blank" rel="noopener" target="_blank">researchers revealed</a> the complete male fruit fly brain and central nervous system, <a href="https://www.nature.com/articles/s41586-026-10735-w" target="_blank" rel="noopener" target="_blank">containing 10^8 synaptic connections</a>. This <a href="https://flywire.ai/" target="_blank" rel="noopener" target="_blank">complex mapping can be visualised</a>, showing how everything connects.</p>
-<p>To make the fruit fly into a musical instrument, [StrelkoMania] broke the project down into three parts: sensing, thinking, and acting. This relates to the three parts of the fruit fly connectome, being the optic lobe, central brain, and ventral nerve cord respectively.</p>
-<p>&nbsp;</p>
-<p>A total of eleven regions (including the butt) were mapped to play their own unique sound and light up. Using an ESP32-S3, the sounds and lights were assigned to separate cores as to not interfere with each other. The sounds are generated live by stacking sine waves and adjusting the tone. This gets converted to a digital signal by the MCU, then sent to amplifiers and two speakers (which were harvested from an old television).</p>
-<p><img loading="lazy" decoding="async" data-attachment-id="1459244" data-permalink="https://hackaday.com/2026/12/22/a-singing-fruit-fly/screenshot-2026-12-20-at-7-40-39-pm-copy/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.40.39-PM-copy.png" data-orig-size="917,523" data-comments-opened="1" data-image-title="Screenshot 2026-12-20 at 7.40.39 PM copy" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.40.39-PM-copy.png?w=800" class="wp-image-1459244 alignleft" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.40.39-PM-copy.png?w=400" alt="Electronics wiring inside of the control box" width="374" height="213" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.40.39-PM-copy.png 917w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.40.39-PM-copy.png?resize=250,143 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.40.39-PM-copy.png?resize=400,228 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.40.39-PM-copy.png?resize=800,456 800w" sizes="auto, (max-width: 374px) 100vw, 374px" /></p>
-<p>Using 3D print files available from the <a href="https://licensing.micragateway.org/product/the-3d-printed-fruit-fly---physical-copies-and-stl-files-for-printing" target="_blank" rel="noopener" target="_blank">University of Birmingham</a> sculpted by <a href="https://elllano.artstation.com/projects/Ka53VB" target="_blank" rel="noopener" target="_blank">Joaquin Villa</a>, [StrelkoMania] 3D printed the fruit fly as an 80:1 scale (the size of a small rabbit) on the new <a href="https://formlabs.com/3d-printers/form-studio-1/" target="_blank" rel="noopener" target="_blank">Formlabs Form Studio 1</a> SLA printer with alpha clear resin.</p>
-<p>The lights were installed into the fruit fly, with each section getting their own strip. As well, two servos were added to make the wings move.</p>
-<p>The controls are housed in a repurposed wooden art box, complete with a sliding shelf to hide the electronics in. There are the eleven buttons on the top, labelled with their respective body part, that are connected to a port expander to interface with the microcontroller. In addition to the buttons, there’s MIDI input to control the fruit fly, and MIDI output.</p>
-<p><img loading="lazy" decoding="async" data-attachment-id="1459241" data-permalink="https://hackaday.com/2026/12/22/a-singing-fruit-fly/screenshot-2026-12-20-at-7-49-53-pm-copy/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.49.53-PM-copy.png" data-orig-size="1068,899" data-comments-opened="1" data-image-title="Screenshot 2026-12-20 at 7.49.53 PM copy" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.49.53-PM-copy.png?w=742" class="wp-image-1459241 alignright" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.49.53-PM-copy.png?w=400" alt="Fruit fly musical instrument with other musical instruments in the background" width="322" height="271" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.49.53-PM-copy.png 1068w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.49.53-PM-copy.png?resize=250,210 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.49.53-PM-copy.png?resize=400,337 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.49.53-PM-copy.png?resize=742,625 742w" sizes="auto, (max-width: 322px) 100vw, 322px" /></p>
-<p>Buttons on the front can change the brightness to three levels, adjust the volume, and enable different animation types such as pulsing like a neuron, glow and slow fade, and random sparkle. The device is powered through one wall wart, with a fuse added for safety.</p>
-<p>As with any respectable build, the magic smoke did get let out. Thankfully, none of the peripherals were connected at the time. After repairing it, tracking down bugs, it worked, and it was on its way to [LOOKMUMNOCOMPUTER].</p>
-<p>Looking quite at home in its new digs, [LOOKMUMNOCOMPUTER] <a href="https://youtu.be/nJfntQyMh7U?si=Jjg-WpdQg6J91rzg&amp;t=1441" target="_blank">created a quick mix</a> with the new fruit fly instrument!</p>
-<p>We can’t wait to see what these fruit flies will be up to next, especially after <a href="https://hackaday.com/2026/09/14/fly-brain-connectome-used-to-trade-stocks-and-play-games/" target="_blank" rel="noopener">playing games and trading stocks</a>!</p>
-<p><span id="more-1459229"></span></p>
-<p><iframe loading="lazy" title="I Built A Fruit Fly That Makes Music" width="800" height="450" src="https://www.youtube.com/embed/PTrYfzuL5as?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/22/a-singing-fruit-fly/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1459229</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg" medium="image">
-			<media:title type="html">fruitfly_instrument</media:title>
-		</media:content>
-
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.32.54-PM-copy.png?w=400" medium="image">
-			<media:title type="html">List mapping fruit fly body parts to their sound</media:title>
-		</media:content>
-
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.40.39-PM-copy.png?w=400" medium="image">
-			<media:title type="html">Electronics wiring inside of the control box</media:title>
-		</media:content>
-
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.49.53-PM-copy.png?w=400" medium="image">
-			<media:title type="html">Fruit fly musical instrument with other musical instruments in the background</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Tomy Tutor Transfer: a Bitbanged Serial Port in TMS9995 Assembly</title>
-		<link>https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/</link>
-					<comments>https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/#comments</comments>
-		
-		<dc:creator><![CDATA[Maya Posch]]></dc:creator>
-		<pubDate>Tue, 22 Dec 2026 21:00:43 +0000</pubDate>
-				<category><![CDATA[Retrocomputing]]></category>
-		<category><![CDATA[Reverse Engineering]]></category>
-		<category><![CDATA[tms9900]]></category>
-		<category><![CDATA[TMS9918]]></category>
-		<category><![CDATA[tomy tutor]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1459109</guid>
-
-					<description><![CDATA[<div><img width="800" height="602" src="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg 4080w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?resize=250,188 250w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?resize=400,301 400w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?resize=800,602 800w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?resize=1536,1157 1536w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?resize=2048,1542 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459513" data-permalink="https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/pxl_20261211_231017485/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg" data-orig-size="4080,3072" data-comments-opened="1" data-image-meta="{&quot;aperture&quot;:&quot;1.85&quot;,&quot;camera&quot;:&quot;Pixel 7 Pro&quot;,&quot;created_timestamp&quot;:&quot;1797001817&quot;,&quot;focal_length&quot;:&quot;6.81&quot;,&quot;iso&quot;:&quot;136&quot;,&quot;shutter_speed&quot;:&quot;0.043163&quot;,&quot;orientation&quot;:&quot;1&quot;}" data-image-title="PXL_20261211_231017485" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?w=800" /></div>The Tomy Tutor was an interesting home computer from the early 1980s, being one of the few to feature a Texas Instruments MPU. Similar to the TMS9900-based TI-99/4A it features <a href="https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="602" src="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg 4080w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?resize=250,188 250w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?resize=400,301 400w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?resize=800,602 800w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?resize=1536,1157 1536w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?resize=2048,1542 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459513" data-permalink="https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/pxl_20261211_231017485/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg" data-orig-size="4080,3072" data-comments-opened="1" data-image-meta="{&quot;aperture&quot;:&quot;1.85&quot;,&quot;camera&quot;:&quot;Pixel 7 Pro&quot;,&quot;created_timestamp&quot;:&quot;1797001817&quot;,&quot;focal_length&quot;:&quot;6.81&quot;,&quot;iso&quot;:&quot;136&quot;,&quot;shutter_speed&quot;:&quot;0.043163&quot;,&quot;orientation&quot;:&quot;1&quot;}" data-image-title="PXL_20261211_231017485" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?w=800" /></div><p>The Tomy Tutor was an interesting home computer from the early 1980s, being one of the few to feature a Texas Instruments MPU. Similar to the TMS9900-based TI-99/4A it features the closely related 16-bit TMS9995 and inherits the same system architecture with most system memory being accessed via the TMS9918 graphics IC. While Tomy had hoped to release many accessories for it, most of them ultimately never saw the light of day, or a release outside of Japan.</p>
-<p><img loading="lazy" decoding="async" data-attachment-id="1459514" data-permalink="https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/pxl_20260420_2108586212_thumb/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/PXL_20260420_2108586212_thumb.jpg" data-orig-size="3072,3072" data-comments-opened="1" data-image-meta="{&quot;aperture&quot;:&quot;2.2&quot;,&quot;camera&quot;:&quot;Pixel 7 Pro&quot;,&quot;created_timestamp&quot;:&quot;1776694138&quot;,&quot;focal_length&quot;:&quot;1.95&quot;,&quot;iso&quot;:&quot;444&quot;,&quot;shutter_speed&quot;:&quot;0.041995&quot;,&quot;orientation&quot;:&quot;1&quot;}" data-image-title="PXL_20260420_210858621~2_thumb" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/PXL_20260420_2108586212_thumb.jpg?w=625" class="size-medium wp-image-1459514 alignright" src="https://hackaday.com/wp-content/uploads/2026/12/PXL_20260420_2108586212_thumb.jpg?w=400" alt="" width="400" height="400" srcset="https://hackaday.com/wp-content/uploads/2026/12/PXL_20260420_2108586212_thumb.jpg 3072w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20260420_2108586212_thumb.jpg?resize=250,250 250w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20260420_2108586212_thumb.jpg?resize=400,400 400w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20260420_2108586212_thumb.jpg?resize=625,625 625w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20260420_2108586212_thumb.jpg?resize=1536,1536 1536w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20260420_2108586212_thumb.jpg?resize=2048,2048 2048w" sizes="auto, (max-width: 400px) 100vw, 400px" /></p>
-<p>This left the Tomy Tutor as just another disappointing home computer in the eyes of many North-American users, but [Cameron Kaiser] tries to prove in a recent blog post that it really wasn&#8217;t such a bad system <a href="https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html" target="_blank">by hacking in a bit-banged serial port</a>.</p>
-<p>Taking the cassette interface as the starting point, the Tutor Transfer system was implemented by hijacking said cassette interface, mixing in the decrementer peripheral&#8217;s interrupt line with assembly code.</p>
-<p>Add in a copious amount of reverse-engineering, Tomy Tutor archaeology using original paper schematics, an incorrect MAME implementation and the unceremonious chopping up of the case of a Tutor to fit a custom cartridge and you got all the ingredients for a classical hacking journey.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1459109</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg" medium="image">
-			<media:title type="html">PXL_20261211_231017485</media:title>
-		</media:content>
-
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/PXL_20260420_2108586212_thumb.jpg?w=400" medium="image" />
 	</item>
 	</channel>
 </rss>
