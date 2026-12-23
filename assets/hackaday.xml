@@ -13,7 +13,7 @@
 	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
 	<link>https://hackaday.com</link>
 	<description>Fresh hacks every day</description>
-	<lastBuildDate>Tue, 22 Dec 2026 19:25:13 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 22 Dec 2026 20:55:05 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,97 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>A Singing Fruit Fly</title>
+		<link>https://hackaday.com/2026/12/22/a-singing-fruit-fly/</link>
+					<comments>https://hackaday.com/2026/12/22/a-singing-fruit-fly/#respond</comments>
+		
+		<dc:creator><![CDATA[Erin Kennedy]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 00:00:51 +0000</pubDate>
+				<category><![CDATA[Misc Hacks]]></category>
+		<category><![CDATA[Musical Hacks]]></category>
+		<category><![CDATA[bio-inspired]]></category>
+		<category><![CDATA[connectome]]></category>
+		<category><![CDATA[ESP32]]></category>
+		<category><![CDATA[fruit fly]]></category>
+		<category><![CDATA[synthesizer]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1459229</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg?w=800" class="attachment-large size-large wp-post-image" alt="Replica fruit fly glowing with multi-coloured LEDs" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg 1200w, https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1459248" data-permalink="https://hackaday.com/pokemon_eink_card-4/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg" data-orig-size="1200,675" data-comments-opened="1" data-image-meta="{&quot;created_timestamp&quot;:&quot;1797725165&quot;,&quot;title&quot;:&quot;pokemon_eink_card&quot;}" data-image-title="fruitfly_instrument" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg?w=800" /></div>Ever wonder what the world would be like if pigs could actually fly, and fruit flies could really sing? We get to have a glimpse of the latter, thanks to <a href="https://hackaday.com/2026/12/22/a-singing-fruit-fly/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg?w=800" class="attachment-large size-large wp-post-image" alt="Replica fruit fly glowing with multi-coloured LEDs" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg 1200w, https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459248" data-permalink="https://hackaday.com/pokemon_eink_card-4/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg" data-orig-size="1200,675" data-comments-opened="1" data-image-meta="{&quot;created_timestamp&quot;:&quot;1797725165&quot;,&quot;title&quot;:&quot;pokemon_eink_card&quot;}" data-image-title="fruitfly_instrument" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg?w=800" /></div><p>Ever wonder what the world would be like if pigs could actually fly, and fruit flies could really sing? We get to have a glimpse of the latter, thanks to [StrelkoMania] creating a <a href="https://www.youtube.com/watch?v=PTrYfzuL5as" target="_blank" rel="noopener" target="_blank">fruit fly musical instrument</a> based on the real fruit fly brain!</p>
+<p><img decoding="async" data-attachment-id="1459239" data-permalink="https://hackaday.com/2026/12/22/a-singing-fruit-fly/screenshot-2026-12-20-at-7-32-54-pm-copy/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.32.54-PM-copy.png" data-orig-size="1185,800" data-comments-opened="1" data-image-title="Screenshot 2026-12-20 at 7.32.54 PM copy" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.32.54-PM-copy.png?w=800" class=" wp-image-1459239 alignright" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.32.54-PM-copy.png?w=400" alt="List mapping fruit fly body parts to their sound" width="366" height="247" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.32.54-PM-copy.png 1185w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.32.54-PM-copy.png?resize=250,169 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.32.54-PM-copy.png?resize=400,270 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.32.54-PM-copy.png?resize=800,540 800w" sizes="(max-width: 366px) 100vw, 366px" />Earlier this year, <a href="https://research.google/blog/a-connectomics-milestone-mapping-the-complete-male-fruit-fly-brain/" target="_blank" rel="noopener" target="_blank">researchers revealed</a> the complete male fruit fly brain and central nervous system, <a href="https://www.nature.com/articles/s41586-026-10735-w" target="_blank" rel="noopener" target="_blank">containing 10^8 synaptic connections</a>. This <a href="https://flywire.ai/" target="_blank" rel="noopener" target="_blank">complex mapping can be visualised</a>, showing how everything connects.</p>
+<p>To make the fruit fly into a musical instrument, [StrelkoMania] broke the project down into three parts: sensing, thinking, and acting. This relates to the three parts of the fruit fly connectome, being the optic lobe, central brain, and ventral nerve cord respectively.</p>
+<p>&nbsp;</p>
+<p>A total of eleven regions (including the butt) were mapped to play their own unique sound and light up. Using an ESP32-S3, the sounds and lights were assigned to separate cores as to not interfere with each other. The sounds are generated live by stacking sine waves and adjusting the tone. This gets converted to a digital signal by the MCU, then sent to amplifiers and two speakers (which were harvested from an old television).</p>
+<p><img decoding="async" data-attachment-id="1459244" data-permalink="https://hackaday.com/2026/12/22/a-singing-fruit-fly/screenshot-2026-12-20-at-7-40-39-pm-copy/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.40.39-PM-copy.png" data-orig-size="917,523" data-comments-opened="1" data-image-title="Screenshot 2026-12-20 at 7.40.39 PM copy" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.40.39-PM-copy.png?w=800" class="wp-image-1459244 alignleft" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.40.39-PM-copy.png?w=400" alt="Electronics wiring inside of the control box" width="374" height="213" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.40.39-PM-copy.png 917w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.40.39-PM-copy.png?resize=250,143 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.40.39-PM-copy.png?resize=400,228 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.40.39-PM-copy.png?resize=800,456 800w" sizes="(max-width: 374px) 100vw, 374px" /></p>
+<p>Using 3D print files available from the <a href="https://licensing.micragateway.org/product/the-3d-printed-fruit-fly---physical-copies-and-stl-files-for-printing" target="_blank" rel="noopener" target="_blank">University of Birmingham</a> sculpted by <a href="https://elllano.artstation.com/projects/Ka53VB" target="_blank" rel="noopener" target="_blank">Joaquin Villa</a>, [StrelkoMania] 3D printed the fruit fly as an 80:1 scale (the size of a small rabbit) on the new <a href="https://formlabs.com/3d-printers/form-studio-1/" target="_blank" rel="noopener" target="_blank">Formlabs Form Studio 1</a> SLA printer with alpha clear resin.</p>
+<p>The lights were installed into the fruit fly, with each section getting their own strip. As well, two servos were added to make the wings move.</p>
+<p>The controls are housed in a repurposed wooden art box, complete with a sliding shelf to hide the electronics in. There are the eleven buttons on the top, labelled with their respective body part, that are connected to a port expander to interface with the microcontroller. In addition to the buttons, there’s MIDI input to control the fruit fly, and MIDI output.</p>
+<p><img loading="lazy" decoding="async" data-attachment-id="1459241" data-permalink="https://hackaday.com/2026/12/22/a-singing-fruit-fly/screenshot-2026-12-20-at-7-49-53-pm-copy/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.49.53-PM-copy.png" data-orig-size="1068,899" data-comments-opened="1" data-image-title="Screenshot 2026-12-20 at 7.49.53 PM copy" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.49.53-PM-copy.png?w=742" class="wp-image-1459241 alignright" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.49.53-PM-copy.png?w=400" alt="Fruit fly musical instrument with other musical instruments in the background" width="322" height="271" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.49.53-PM-copy.png 1068w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.49.53-PM-copy.png?resize=250,210 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.49.53-PM-copy.png?resize=400,337 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.49.53-PM-copy.png?resize=742,625 742w" sizes="auto, (max-width: 322px) 100vw, 322px" /></p>
+<p>Buttons on the front can change the brightness to three levels, adjust the volume, and enable different animation types such as pulsing like a neuron, glow and slow fade, and random sparkle. The device is powered through one wall wart, with a fuse added for safety.</p>
+<p>As with any respectable build, the magic smoke did get let out. Thankfully, none of the peripherals were connected at the time. After repairing it, tracking down bugs, it worked, and it was on its way to [LOOKMUMNOCOMPUTER].</p>
+<p>Looking quite at home in its new digs, [LOOKMUMNOCOMPUTER] <a href="https://youtu.be/nJfntQyMh7U?si=Jjg-WpdQg6J91rzg&amp;t=1441" target="_blank">created a quick mix</a> with the new fruit fly instrument!</p>
+<p>We can’t wait to see what these fruit flies will be up to next, especially after <a href="https://hackaday.com/2026/09/14/fly-brain-connectome-used-to-trade-stocks-and-play-games/" target="_blank" rel="noopener">playing games and trading stocks</a>!</p>
+<p><span id="more-1459229"></span></p>
+<p><iframe loading="lazy" title="I Built A Fruit Fly That Makes Music" width="800" height="450" src="https://www.youtube.com/embed/PTrYfzuL5as?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/22/a-singing-fruit-fly/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1459229</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg" medium="image">
+			<media:title type="html">fruitfly_instrument</media:title>
+		</media:content>
+
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.32.54-PM-copy.png?w=400" medium="image">
+			<media:title type="html">List mapping fruit fly body parts to their sound</media:title>
+		</media:content>
+
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.40.39-PM-copy.png?w=400" medium="image">
+			<media:title type="html">Electronics wiring inside of the control box</media:title>
+		</media:content>
+
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-7.49.53-PM-copy.png?w=400" medium="image">
+			<media:title type="html">Fruit fly musical instrument with other musical instruments in the background</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>Tomy Tutor Transfer: a Bitbanged Serial Port in TMS9995 Assembly</title>
+		<link>https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/</link>
+					<comments>https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/#comments</comments>
+		
+		<dc:creator><![CDATA[Maya Posch]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 21:00:43 +0000</pubDate>
+				<category><![CDATA[Retrocomputing]]></category>
+		<category><![CDATA[Reverse Engineering]]></category>
+		<category><![CDATA[tms9900]]></category>
+		<category><![CDATA[TMS9918]]></category>
+		<category><![CDATA[tomy tutor]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1459109</guid>
+
+					<description><![CDATA[<div><img width="800" height="602" src="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg 4080w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?resize=250,188 250w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?resize=400,301 400w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?resize=800,602 800w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?resize=1536,1157 1536w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?resize=2048,1542 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459513" data-permalink="https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/pxl_20261211_231017485/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg" data-orig-size="4080,3072" data-comments-opened="1" data-image-meta="{&quot;aperture&quot;:&quot;1.85&quot;,&quot;camera&quot;:&quot;Pixel 7 Pro&quot;,&quot;created_timestamp&quot;:&quot;1797001817&quot;,&quot;focal_length&quot;:&quot;6.81&quot;,&quot;iso&quot;:&quot;136&quot;,&quot;shutter_speed&quot;:&quot;0.043163&quot;,&quot;orientation&quot;:&quot;1&quot;}" data-image-title="PXL_20261211_231017485" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?w=800" /></div>The Tomy Tutor was an interesting home computer from the early 1980s, being one of the few to feature a Texas Instruments MPU. Similar to the TMS9900-based TI-99/4A it features <a href="https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="602" src="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg 4080w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?resize=250,188 250w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?resize=400,301 400w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?resize=800,602 800w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?resize=1536,1157 1536w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?resize=2048,1542 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459513" data-permalink="https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/pxl_20261211_231017485/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg" data-orig-size="4080,3072" data-comments-opened="1" data-image-meta="{&quot;aperture&quot;:&quot;1.85&quot;,&quot;camera&quot;:&quot;Pixel 7 Pro&quot;,&quot;created_timestamp&quot;:&quot;1797001817&quot;,&quot;focal_length&quot;:&quot;6.81&quot;,&quot;iso&quot;:&quot;136&quot;,&quot;shutter_speed&quot;:&quot;0.043163&quot;,&quot;orientation&quot;:&quot;1&quot;}" data-image-title="PXL_20261211_231017485" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?w=800" /></div><p>The Tomy Tutor was an interesting home computer from the early 1980s, being one of the few to feature a Texas Instruments MPU. Similar to the TMS9900-based TI-99/4A it features the closely related 16-bit TMS9995 and inherits the same system architecture with most system memory being accessed via the TMS9918 graphics IC. While Tomy had hoped to release many accessories for it, most of them ultimately never saw the light of day, or a release outside of Japan.</p>
+<p><img loading="lazy" decoding="async" data-attachment-id="1459514" data-permalink="https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/pxl_20260420_2108586212_thumb/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/PXL_20260420_2108586212_thumb.jpg" data-orig-size="3072,3072" data-comments-opened="1" data-image-meta="{&quot;aperture&quot;:&quot;2.2&quot;,&quot;camera&quot;:&quot;Pixel 7 Pro&quot;,&quot;created_timestamp&quot;:&quot;1776694138&quot;,&quot;focal_length&quot;:&quot;1.95&quot;,&quot;iso&quot;:&quot;444&quot;,&quot;shutter_speed&quot;:&quot;0.041995&quot;,&quot;orientation&quot;:&quot;1&quot;}" data-image-title="PXL_20260420_210858621~2_thumb" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/PXL_20260420_2108586212_thumb.jpg?w=625" class="size-medium wp-image-1459514 alignright" src="https://hackaday.com/wp-content/uploads/2026/12/PXL_20260420_2108586212_thumb.jpg?w=400" alt="" width="400" height="400" srcset="https://hackaday.com/wp-content/uploads/2026/12/PXL_20260420_2108586212_thumb.jpg 3072w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20260420_2108586212_thumb.jpg?resize=250,250 250w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20260420_2108586212_thumb.jpg?resize=400,400 400w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20260420_2108586212_thumb.jpg?resize=625,625 625w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20260420_2108586212_thumb.jpg?resize=1536,1536 1536w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20260420_2108586212_thumb.jpg?resize=2048,2048 2048w" sizes="auto, (max-width: 400px) 100vw, 400px" /></p>
+<p>This left the Tomy Tutor as just another disappointing home computer in the eyes of many North-American users, but [Cameron Kaiser] tries to prove in a recent blog post that it really wasn&#8217;t such a bad system <a href="https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html" target="_blank">by hacking in a bit-banged serial port</a>.</p>
+<p>Taking the cassette interface as the starting point, the Tutor Transfer system was implemented by hijacking said cassette interface, mixing in the decrementer peripheral&#8217;s interrupt line with assembly code.</p>
+<p>Add in a copious amount of reverse-engineering, Tomy Tutor archaeology using original paper schematics, an incorrect MAME implementation and the unceremonious chopping up of the case of a Tutor to fit a custom cartridge and you got all the ingredients for a classical hacking journey.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1459109</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg" medium="image">
+			<media:title type="html">PXL_20261211_231017485</media:title>
+		</media:content>
+
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/PXL_20260420_2108586212_thumb.jpg?w=400" medium="image" />
+	</item>
+		<item>
 		<title>I Cast A Very Small Lightning Bolt</title>
 		<link>https://hackaday.com/2026/12/22/i-cast-a-very-small-lightning-bolt/</link>
 					<comments>https://hackaday.com/2026/12/22/i-cast-a-very-small-lightning-bolt/#comments</comments>
@@ -36,22 +127,22 @@
 		<category><![CDATA[zapper]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1458970</guid>
 
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/panel-lit.jpg?w=800" class="attachment-large size-large wp-post-image" alt="Medieval appearance control panel, 5 digital displays, 4 knobs and a button marked &quot;ROLL&quot;" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/panel-lit.jpg 1600w, https://hackaday.com/wp-content/uploads/2026/12/panel-lit.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/panel-lit.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/panel-lit.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/panel-lit.jpg?resize=1536,864 1536w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1458983" data-permalink="https://hackaday.com/2026/12/22/i-cast-a-very-small-lightning-bolt/panel-lit/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/panel-lit.jpg" data-orig-size="1600,900" data-comments-opened="1" data-image-title="panel-lit" data-image-description="" data-image-caption="&lt;p&gt;The Empathy Box 2000&lt;/p&gt;
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/panel-lit.jpg?w=800" class="attachment-large size-large wp-post-image" alt="Medieval appearance control panel, 5 digital displays, 4 knobs and a button marked &quot;ROLL&quot;" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/panel-lit.jpg 1600w, https://hackaday.com/wp-content/uploads/2026/12/panel-lit.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/panel-lit.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/panel-lit.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/panel-lit.jpg?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1458983" data-permalink="https://hackaday.com/2026/12/22/i-cast-a-very-small-lightning-bolt/panel-lit/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/panel-lit.jpg" data-orig-size="1600,900" data-comments-opened="1" data-image-title="panel-lit" data-image-description="" data-image-caption="&lt;p&gt;The Empathy Box 2000&lt;/p&gt;
 " data-large-file="https://hackaday.com/wp-content/uploads/2026/12/panel-lit.jpg?w=800" /></div>Receiving a zap at some point goes with the hacker territory. For most of us, this is unintentional (to each their own), but it takes the twisty mind of a <a href="https://hackaday.com/2026/12/22/i-cast-a-very-small-lightning-bolt/" class="read-more">&#8230;read more</a>]]></description>
 										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/panel-lit.jpg?w=800" class="attachment-large size-large wp-post-image" alt="Medieval appearance control panel, 5 digital displays, 4 knobs and a button marked &quot;ROLL&quot;" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/panel-lit.jpg 1600w, https://hackaday.com/wp-content/uploads/2026/12/panel-lit.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/panel-lit.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/panel-lit.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/panel-lit.jpg?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1458983" data-permalink="https://hackaday.com/2026/12/22/i-cast-a-very-small-lightning-bolt/panel-lit/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/panel-lit.jpg" data-orig-size="1600,900" data-comments-opened="1" data-image-title="panel-lit" data-image-description="" data-image-caption="&lt;p&gt;The Empathy Box 2000&lt;/p&gt;
 " data-large-file="https://hackaday.com/wp-content/uploads/2026/12/panel-lit.jpg?w=800" /></div><p>Receiving a zap at some point goes with the hacker territory. For most of us, this is unintentional (to each their own), but it takes the twisty mind of a Dungeon Master (DM), like [gearscodeandfire], to deliberately <a href="https://gearscodeandfire.com/builds/empathy-box-2000/" target="_blank">apply shocks at random</a> as dictated by virtual dice. A thrilling game for up to four people: strap these electrodes onto your arm; it&#8217;ll be fun.</p>
 <p>We usually see this done in a <em>relatively</em> safe way using <a href="https://hackaday.com/2026/08/23/bluetooth-shock-collar-keeps-wearer-on-task/">commercial shock or TENS modules</a>, but [gearscodeandfire] has rolled his own, hiding a couple of 18650 cells and an XL6019 boost converter per player in The Empathy Box 2000&#8217;s intimidating, medieval-themed case to provide a stimulating 50 V at 82 mA.</p>
 <p>Made as a tasteful Secret Santa gift, the contrivance sports an array of knobs, dials, and assorted frobnications that fit right in with a Dungeons and Dragons scenario. The damage a player normally receives in a game is determined by the DM with a rulebook, accompanied by the throw of dice. The number of rolls and size of dice (D6, D10, etc.) are set on the Empathy Box. The &#8220;ROLL&#8221; button is pushed, and the result is sent via ESP-NOW to a bunch of custom ESP32 boards, determining how many joules are dumped into which unlucky participant.</p>
-<figure id="attachment_1458989" aria-describedby="caption-attachment-1458989" style="width: 400px" class="wp-caption alignright"><img decoding="async" data-attachment-id="1458989" data-permalink="https://hackaday.com/2026/12/22/i-cast-a-very-small-lightning-bolt/ebox-crew-circuit/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/ebox-crew-circuit.jpg" data-orig-size="1600,900" data-comments-opened="1" data-image-title="ebox-crew-circuit" data-image-description="" data-image-caption="&lt;p&gt;How to deliver an asymmetric biphasic zap&lt;/p&gt;
-" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/ebox-crew-circuit.jpg?w=800" class="size-medium wp-image-1458989" src="https://hackaday.com/wp-content/uploads/2026/12/ebox-crew-circuit.jpg?w=400" alt="Rough schematic showing how to electrocute an arm" width="400" height="225" srcset="https://hackaday.com/wp-content/uploads/2026/12/ebox-crew-circuit.jpg 1600w, https://hackaday.com/wp-content/uploads/2026/12/ebox-crew-circuit.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/ebox-crew-circuit.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/ebox-crew-circuit.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/ebox-crew-circuit.jpg?resize=1536,864 1536w" sizes="(max-width: 400px) 100vw, 400px" /><figcaption id="caption-attachment-1458989" class="wp-caption-text">How to deliver an asymmetric biphasic zap</figcaption></figure>
+<figure id="attachment_1458989" aria-describedby="caption-attachment-1458989" style="width: 400px" class="wp-caption alignright"><img loading="lazy" decoding="async" data-attachment-id="1458989" data-permalink="https://hackaday.com/2026/12/22/i-cast-a-very-small-lightning-bolt/ebox-crew-circuit/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/ebox-crew-circuit.jpg" data-orig-size="1600,900" data-comments-opened="1" data-image-title="ebox-crew-circuit" data-image-description="" data-image-caption="&lt;p&gt;How to deliver an asymmetric biphasic zap&lt;/p&gt;
+" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/ebox-crew-circuit.jpg?w=800" class="size-medium wp-image-1458989" src="https://hackaday.com/wp-content/uploads/2026/12/ebox-crew-circuit.jpg?w=400" alt="Rough schematic showing how to electrocute an arm" width="400" height="225" srcset="https://hackaday.com/wp-content/uploads/2026/12/ebox-crew-circuit.jpg 1600w, https://hackaday.com/wp-content/uploads/2026/12/ebox-crew-circuit.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/ebox-crew-circuit.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/ebox-crew-circuit.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/ebox-crew-circuit.jpg?resize=1536,864 1536w" sizes="auto, (max-width: 400px) 100vw, 400px" /><figcaption id="caption-attachment-1458989" class="wp-caption-text">How to deliver an asymmetric biphasic zap</figcaption></figure>
 <p>You&#8217;re not getting off with anything as simple as a brief pulse, though. For reasons of fairness, a current sink measures the current going through you, ensuring that a trembling, sweaty participant gets the same energy dump as a dry, inexperienced participant. In an attempt to prevent players <a href="https://hackaday.com/2021/11/26/the-unofficial-guide-to-avoiding-electrocution/">getting crisped</a>, the current passes through two 4.7μF capacitors. However, the victim is still in the circuit when the capacitor relaxes for the return pulse, thus receiving a parting blow.</p>
 <p>We note that putting yourself in a circuit is not something to be done without serious consideration of your life choices, particularly if you want more choices later. But for those brave enough to do battle with dragons, the files for the custom boards, firmware, enclosure, and so forth are <a href="https://github.com/dan-gearscodeandfire/empathy-box-2000" target="_blank">up on GitHub</a> under an MIT license.</p>
 <p><span id="more-1458970"></span></p>
-<p><iframe title="I Built a D&amp;D Box That Shocks You When You Get Hit" width="800" height="450" src="https://www.youtube.com/embed/UMM_eq19DVA?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<p><iframe loading="lazy" title="I Built a D&amp;D Box That Shocks You When You Get Hit" width="800" height="450" src="https://www.youtube.com/embed/UMM_eq19DVA?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/22/i-cast-a-very-small-lightning-bolt/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
+			<slash:comments>4</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1458970</post-id>
@@ -116,7 +207,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/22/the-fictional-invention-of-the-cell-phone/feed/</wfw:commentRss>
-			<slash:comments>6</slash:comments>
+			<slash:comments>8</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1459346</post-id>
@@ -155,7 +246,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/22/3d-printing-a-proper-train/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
+			<slash:comments>3</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1459359</post-id>
@@ -208,7 +299,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/22/the-nes-was-almost-a-home-gambling-system/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
+			<slash:comments>2</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1459219</post-id>
@@ -248,84 +339,13 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/22/making-a-100-year-old-airplane-with-21st-century-technology/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
+			<slash:comments>8</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1459431</post-id>
 		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/wingRib.jpg" />
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/wingRib.jpg" medium="image">
 			<media:title type="html">wingRib</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Bicycle Provides Power for Thresher</title>
-		<link>https://hackaday.com/2026/12/22/bicycle-provides-power-for-thresher/</link>
-					<comments>https://hackaday.com/2026/12/22/bicycle-provides-power-for-thresher/#comments</comments>
-		
-		<dc:creator><![CDATA[Bryan Cockfield]]></dc:creator>
-		<pubDate>Tue, 22 Dec 2026 09:00:32 +0000</pubDate>
-				<category><![CDATA[Tool Hacks]]></category>
-		<category><![CDATA[agriculture]]></category>
-		<category><![CDATA[bicycle]]></category>
-		<category><![CDATA[chaff]]></category>
-		<category><![CDATA[flour]]></category>
-		<category><![CDATA[grain]]></category>
-		<category><![CDATA[human-powered]]></category>
-		<category><![CDATA[mill]]></category>
-		<category><![CDATA[seeds]]></category>
-		<category><![CDATA[thresher]]></category>
-		<category><![CDATA[wheat]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1459174</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/bike-thresher-main.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/bike-thresher-main.png 1366w, https://hackaday.com/wp-content/uploads/2026/12/bike-thresher-main.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/bike-thresher-main.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/bike-thresher-main.png?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459432" data-permalink="https://hackaday.com/2026/12/22/bicycle-provides-power-for-thresher/bike-thresher-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/bike-thresher-main.png" data-orig-size="1366,768" data-comments-opened="1" data-image-title="bike-thresher-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/bike-thresher-main.png?w=800" /></div>For the bulk of human history, most people spent a large portion of their time finding and preparing food or producing textiles from plants. Even after the agricultural revolution, a <a href="https://hackaday.com/2026/12/22/bicycle-provides-power-for-thresher/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/bike-thresher-main.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/bike-thresher-main.png 1366w, https://hackaday.com/wp-content/uploads/2026/12/bike-thresher-main.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/bike-thresher-main.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/bike-thresher-main.png?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459432" data-permalink="https://hackaday.com/2026/12/22/bicycle-provides-power-for-thresher/bike-thresher-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/bike-thresher-main.png" data-orig-size="1366,768" data-comments-opened="1" data-image-title="bike-thresher-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/bike-thresher-main.png?w=800" /></div><p>For the bulk of human history, most people spent a large portion of their time finding and preparing food or producing textiles from plants. Even after the agricultural revolution, a huge amount of effort went into tedious tasks like ginning, milling, spinning, carding, and plenty of other specialized tasks. For things like grain this can be an exceptionally labor-intensive process without the help of machinery and other tools for tasks like winnowing, dehulling, or reaping. Threshing is another such activity, and for [Greenhill Forge]&#8217;s homegrown, organic wheat and barley <a href="https://www.youtube.com/watch?v=QP3seVRAe1g" target="_blank">he&#8217;s constructed a bicycle-powered thresher</a>.</p>
-<p>Threshing is the process that removes the grain from the rest of the stalk of the plant. There are many ways threshers work but the basic premise is outlined in this build. First, the stalks are placed into a rotating drum with metal flails on it, which knock the grains loose from the chaff but not so hard that the grains are damaged. From there, the heavier grains fall through a screen while the lighter chaff material is blown away by a fan. The drum and the fan are connected together by a belt, with a second belt attached from the drum to a bicycle wheel. Pedaling the bike turns the thresher and powers the fan, and from there all that&#8217;s needed is to feed the plant material into the drum and then send the processed grain through a mill for the first step of making bread or beer.</p>
-<p>Ordinarily a thresher for a huge monoculture farm would be an extraordinarily expensive piece of specialty agricultural equipment, but for a small batch it&#8217;s possible to recreate simpler, less expensive methods for processing various self-grown agricultural products. After all, this has been done for thousands of years and it&#8217;s only within about the last century or so that we&#8217;ve had access to large industrial equipment. [Greenhill Forge] has plenty of other videos demonstrating seemingly complex industrial processes using off-the-shelf components too, <a href="https://hackaday.com/2026/10/18/off-grid-refrigeration-using-fire-and-salt/">like this one where he builds a refrigerator with salt water and fire</a>.</p>
-<p><span id="more-1459174"></span></p>
-<p><iframe loading="lazy" title="I Built a Bicycle Powered Thresher to Make Bread from Homegrown Wheat" width="800" height="450" src="https://www.youtube.com/embed/QP3seVRAe1g?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/22/bicycle-provides-power-for-thresher/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1459174</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/bike-thresher-main.png" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/bike-thresher-main.png" medium="image">
-			<media:title type="html">bike-thresher-main</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Used Motor Oil Is not an Ideal Fuel, But It Works</title>
-		<link>https://hackaday.com/2026/12/21/used-motor-oil-is-not-an-ideal-fuel-but-it-works/</link>
-					<comments>https://hackaday.com/2026/12/21/used-motor-oil-is-not-an-ideal-fuel-but-it-works/#comments</comments>
-		
-		<dc:creator><![CDATA[Tyler August]]></dc:creator>
-		<pubDate>Tue, 22 Dec 2026 06:00:01 +0000</pubDate>
-				<category><![CDATA[Transportation Hacks]]></category>
-		<category><![CDATA[automotive]]></category>
-		<category><![CDATA[diesel engine]]></category>
-		<category><![CDATA[motor oil]]></category>
-		<category><![CDATA[recycling]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1459370</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/motor-oil-burning-car.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/motor-oil-burning-car.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/motor-oil-burning-car.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/motor-oil-burning-car.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/motor-oil-burning-car.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/motor-oil-burning-car.jpg?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459376" data-permalink="https://hackaday.com/2026/12/21/used-motor-oil-is-not-an-ideal-fuel-but-it-works/motor-oil-burning-car/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/motor-oil-burning-car.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="motor-oil-burning-car" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/motor-oil-burning-car.jpg?w=800" /></div>Diesel fuel is made of oil. Motor oil is oil. Can you run a diesel car on motor oil? That seems like one of those silly questions you get from <a href="https://hackaday.com/2026/12/21/used-motor-oil-is-not-an-ideal-fuel-but-it-works/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/motor-oil-burning-car.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/motor-oil-burning-car.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/motor-oil-burning-car.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/motor-oil-burning-car.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/motor-oil-burning-car.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/motor-oil-burning-car.jpg?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459376" data-permalink="https://hackaday.com/2026/12/21/used-motor-oil-is-not-an-ideal-fuel-but-it-works/motor-oil-burning-car/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/motor-oil-burning-car.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="motor-oil-burning-car" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/motor-oil-burning-car.jpg?w=800" /></div><p>Diesel fuel is made of oil. Motor oil is oil. Can you run a diesel car on motor oil? That seems like one of those silly questions you get from a kid and then can&#8217;t explain why not. They&#8217;re not exactly the same, but it&#8217;s not as obviously wrong as trying to burn gasoline is. Well, as it turns out, with an old and perhaps disposable engine, you can&#8211; but not very well, as [James Cooperider] <a href="https://www.youtube.com/watch?v=dJ1ZMFTgd50" target="_blank">demonstrates in a recent video</a>.</p>
-<p>A modern, electronic turbodiesel would almost certainly choke on the filtered motor oil [James] forces his 1980s-vintage VW to choke down, but the old all-mechanical engine takes it like a champ. The word &#8220;filtered&#8221; is key there; one of the reasons you change your oil in the first place is that it fills up with tiny particulates of carbon or metals that are not friends with lubrication, and would not play any better with the injectors. Aside from that, all [James] has done aside from putting a gravity-fed tank on the roof of his Rabbit is take the hood off, and add some plumbing and a heat-exchanger inside.</p>
-<p>Much like running veggie oil&#8211; which <a href="https://hackaday.com/2005/10/21/vegetable-oil-benz/">we featured long, long ago</a>&#8211;motor oil needs heating get it thin enough to work, so the car starts on diesel the heat exchanger warms the oil tank before it is ready to switch. Upon switching, aside from the unpleasant smell of burned oil, the other thing you&#8217;ll notice is a big drop in power. There&#8217;s no dyno testing in the video, but a the standard 0-60 MPH test fails, because the car can&#8217;t get up to 60 MPH! That&#8217;s about 96 km/h and should be well within the performance envelope of a stock rabbit, even with the lack of hood and draggy roof tank slowing things down. To prove the fuel was the problem, not aerodymics [James] repeats the test with an internal tank and still can&#8217;t get up to speed.</p>
-<p>For [James], it turns out that this source of free fuel costs too much to be worth bothering with&#8211; especially considering how poorly it ran after his testing. Perhaps more filtering would have helped with that. Your milage may vary, and some people in the video&#8217;s comments report having better luck burning motor oil in various vehicles dating back to the oil crisis of the 1970s. We can&#8217;t help but wonder i<a href="https://hackaday.com/2025/12/13/condensing-diesel-heater-hack-is-dripping-with-efficiency/">f a diesel heater</a> would be a better match for motor oil than an engine, though.</p>
-<p><span id="more-1459370"></span></p>
-<p><iframe loading="lazy" title="This Car Runs on Used Motor Oil" width="800" height="450" src="https://www.youtube.com/embed/dJ1ZMFTgd50?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/21/used-motor-oil-is-not-an-ideal-fuel-but-it-works/feed/</wfw:commentRss>
-			<slash:comments>34</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1459370</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/motor-oil-burning-car.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/motor-oil-burning-car.jpg" medium="image">
-			<media:title type="html">motor-oil-burning-car</media:title>
 		</media:content>
 	</item>
 	</channel>
