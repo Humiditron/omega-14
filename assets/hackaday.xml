@@ -13,7 +13,7 @@
 	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
 	<link>https://hackaday.com</link>
 	<description>Fresh hacks every day</description>
-	<lastBuildDate>Wed, 23 Dec 2026 18:08:12 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 24 Dec 2026 00:53:10 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,73 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>Overengineering a Router to Show off to Friends</title>
+		<link>https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends/</link>
+					<comments>https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends/#comments</comments>
+		
+		<dc:creator><![CDATA[Fenix Guthrie]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 00:00:07 +0000</pubDate>
+				<category><![CDATA[Network Hacks]]></category>
+		<category><![CDATA[linux wifi]]></category>
+		<category><![CDATA[router]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1459677</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/routerFeat.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/routerFeat.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/routerFeat.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/routerFeat.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/routerFeat.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/routerFeat.jpg?resize=1536,864 1536w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1459877" data-permalink="https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends/routerfeat/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/routerFeat.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="routerFeat" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/routerFeat.jpg?w=800" /></div>Routers are one of the most important aspects of home networking. Concerned by that the aging Google WiFi router would become unsupported [Made By Dennis] decided to get a new <a href="https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/routerFeat.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/routerFeat.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/routerFeat.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/routerFeat.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/routerFeat.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/routerFeat.jpg?resize=1536,864 1536w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1459877" data-permalink="https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends/routerfeat/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/routerFeat.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="routerFeat" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/routerFeat.jpg?w=800" /></div><p>Routers are one of the most important aspects of home networking. Concerned by that the aging Google WiFi router would become unsupported [Made By Dennis] decided to get a new one. Naturally, rather than buying a router on the interpreter, <a href="https://youtu.be/XJ351LOvpf0" target="_blank">the solution is to build something a little more than overkill. </a></p>
+<p>A router has to handle quite a few jobs, plus a few extra in this case. Ethernet switching, providing DHCP, providing WiFi, traffic and NAT. In this case, the extras include managed PoE, NTP synchronization with GPS, cellular network backup, and an IEEE 802.15.4​ card. In a modern router, much of the performance dependent functionality is expedited by hardware acceleration. However, such complex chips from the likes of Qualcom are fairly unattainable for the home hacker. As such, a normal home made router uses something like a Raspberry Pi compute module, which exposes PCIe and built in WiFi, <a href="https://hackaday.com/2026/09/21/diy-router-on-x86-e-waste-openwrt-and-opnsense/">or perhaps a repurposed X86 PC,</a> but it&#8217;s not exactly blazingly fast.</p>
+<p><span id="more-1459677"></span></p>
+<p>Instead, [Dennis] manages to track down a used NXP LX2160A COM Express card. A COM Express card is decidedly unhelpful without a properly engineered carrier board and correct firmware configuration. Fortunately, NXP is rather forthcoming about the board design and chip features. The core functionality of the router is wired networking, and the NXP chip provides 16 Ethernet MACs, plus 24 PCIE gen 3 lanes. Routing to five Ethernet ports is rather simple with a phy. However, the four SFP ports requires far tighter signal timing, which [Dennis] with two signal re-timers and manual tuning of the NXP chip in software. The WiFi is provided by a pair of 8 devices Noni industrial four channel mini PCIE cards.</p>
+<p>The software configuration is equally over the top. While a standard Linux kernel configuration can get the job done, it can&#8217;t quite beat out an off the shelf Acer router. The natural solution is writing a complete userspace networking stack from scratch, which ends up being slower. The kernel&#8217;s AF_XDP library allows for the program to maintain its own networking queue and talk more directly to the driver enabling faster networking. Furthermore, multiplexing this process across multiple threads also increases the performance.</p>
+<p>But, if you remember, there are ten Ethernet ports, plus an additional two wifi cards. While the data would never strictly enter userspace, the packet data needed to transfer said data would have to be transferred across multiple queues introducing new bottlenecks. Fortunately, the NXP chip has a 114 Gbps network switch which can be configured in software. This allows for all the Ethernet connections to appear to the program as a single device with hardware acceleration handling the device multiplexing. To get WiFi into the same switch, a small eBPF program redirects the WiFi driver&#8217;s networking protocols into the chip&#8217;s hardware switch.</p>
+<p>The results are quite impressive. 50 Gbps over Ethernet and 11Gbps over WiFi with 12 us of latency. Of course, this is limited by the slow DSL internet, but in ideal conditions it makes for very impressive LAN connection speeds!</p>
+<p>Thanks [DjBiohazard] for the tip!</p>
+<p><iframe title="I just wanted a router. It escalated." width="800" height="450" src="https://www.youtube.com/embed/XJ351LOvpf0?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<p>&nbsp;</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends/feed/</wfw:commentRss>
+			<slash:comments>5</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1459677</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/routerFeat.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/routerFeat.jpg" medium="image">
+			<media:title type="html">routerFeat</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>The Pregnancy Test Actually IS Positive for DOOM This Time</title>
+		<link>https://hackaday.com/2026/12/23/the-pregnancy-test-actually-is-positive-for-doom-this-time/</link>
+					<comments>https://hackaday.com/2026/12/23/the-pregnancy-test-actually-is-positive-for-doom-this-time/#comments</comments>
+		
+		<dc:creator><![CDATA[Tyler August]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 21:00:20 +0000</pubDate>
+				<category><![CDATA[Microcontrollers]]></category>
+		<category><![CDATA[does it run doom]]></category>
+		<category><![CDATA[doom]]></category>
+		<category><![CDATA[pregnancy test]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1459909</guid>
+
+					<description><![CDATA[<div><img width="800" height="372" src="https://hackaday.com/wp-content/uploads/2026/12/pregnancy-test-DOOM-e1798056249589.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/pregnancy-test-DOOM-e1798056249589.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/pregnancy-test-DOOM-e1798056249589.jpg?resize=250,116 250w, https://hackaday.com/wp-content/uploads/2026/12/pregnancy-test-DOOM-e1798056249589.jpg?resize=400,186 400w, https://hackaday.com/wp-content/uploads/2026/12/pregnancy-test-DOOM-e1798056249589.jpg?resize=800,372 800w, https://hackaday.com/wp-content/uploads/2026/12/pregnancy-test-DOOM-e1798056249589.jpg?resize=1536,714 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459915" data-permalink="https://hackaday.com/2026/12/23/the-pregnancy-test-actually-is-positive-for-doom-this-time/pregnancy-test-doom/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/pregnancy-test-DOOM-e1798056249589.jpg" data-orig-size="1920,893" data-comments-opened="1" data-image-title="pregnancy-test-DOOM" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/pregnancy-test-DOOM-e1798056249589.jpg?w=800" /></div>Some time ago there was an (in)famous hack where DOOM was supposedly running on a pregnancy test&#8211; but relied on a bit of a brain transplant, which led to [atc1441] <a href="https://hackaday.com/2026/12/23/the-pregnancy-test-actually-is-positive-for-doom-this-time/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="372" src="https://hackaday.com/wp-content/uploads/2026/12/pregnancy-test-DOOM-e1798056249589.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/pregnancy-test-DOOM-e1798056249589.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/pregnancy-test-DOOM-e1798056249589.jpg?resize=250,116 250w, https://hackaday.com/wp-content/uploads/2026/12/pregnancy-test-DOOM-e1798056249589.jpg?resize=400,186 400w, https://hackaday.com/wp-content/uploads/2026/12/pregnancy-test-DOOM-e1798056249589.jpg?resize=800,372 800w, https://hackaday.com/wp-content/uploads/2026/12/pregnancy-test-DOOM-e1798056249589.jpg?resize=1536,714 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459915" data-permalink="https://hackaday.com/2026/12/23/the-pregnancy-test-actually-is-positive-for-doom-this-time/pregnancy-test-doom/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/pregnancy-test-DOOM-e1798056249589.jpg" data-orig-size="1920,893" data-comments-opened="1" data-image-title="pregnancy-test-DOOM" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/pregnancy-test-DOOM-e1798056249589.jpg?w=800" /></div><p>Some time ago there was an (in)famous hack where <em>DOOM</em> was supposedly running on a pregnancy test&#8211; but relied on a bit of a brain transplant, which led to [atc1441] decide to see if he could do it stock: to <a href="https://www.youtube.com/watch?v=s5oWpTba09I" target="_blank">put DOOM on a pregnancy test</a> with no hardware modifications&#8211; and <a href="https://github.com/atc1441/Pregnancy_Test_DOOM" target="_blank">share the code on GitHub</a>.</p>
+<p>Now it&#8217;s not quite the standalone &#8220;pee and see blue lines&#8221; tester you can pick up at the dollar store. This is a more complex fertility-tracking unit that consists of a base station with a STM32F103VCT6 at its heart and a 240&#215;320 touch panel display. This particular STM32, for those of us who haven&#8217;t memorized the catalog, has a Cortex-M3 at 64 MHz, 512 KiB of flash, and 48 KiB of RAM. A 1MB serial flash chip is present on top of that. That&#8217;s pretty cramped for <em>DOOM</em>, but [atc1441] manages to squeeze it in by forgetting about the WAD and its loader and just feeding the game textures as you go along. Some might argue it doesn&#8217;t count, but we figure that since  the base station <em>does</em> take a peed upon stick as input on its bottom for evaluation, it is in fact a pregnancy test.</p>
+<p>What&#8217;s fun is that while the movement controls are rendered as a D-pad on the touch screen, the fire button is also tied to the test strips you load into the unit: poke the strip in to fire. Even better, when you&#8217;re not playing <em>DOOM</em>, it still works as a pregnancy test unit. You can see all that in action in the video embedded below. If nothing else, we should all appreciate how helpful Clearblue engineers were at leaving test pins for [atc1441] to access behind the batteries. If only all products were so easily hackable!</p>
+<p>If you&#8217;re wondering how digital pregnancy tests actually work, we covered a teardown<a href="https://hackaday.com/2020/09/09/digital-pregnancy-tests-use-leds-to-read-between-the-lines/"> of a standalone unit here</a>. Oddly enough, this isn&#8217;t the first time we&#8217;ve seen DOOM on a device that <a href="https://hackaday.com/2026/10/21/clotty-the-custom-period-tracker-can-of-course-run-doom/">can track the menstrual cycle</a>.</p>
+<p><span id="more-1459909"></span></p>
+<p><iframe loading="lazy" title="Congratulations, it&amp;apos;s DOOM on a Pregnancy test" width="800" height="450" src="https://www.youtube.com/embed/s5oWpTba09I?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/23/the-pregnancy-test-actually-is-positive-for-doom-this-time/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1459909</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/pregnancy-test-DOOM-e1798056249589.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/pregnancy-test-DOOM-e1798056249589.jpg" medium="image">
+			<media:title type="html">pregnancy-test-DOOM</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>FLOSS Weekly Episode 886: You Got Bruced</title>
 		<link>https://hackaday.com/2026/12/23/floss-weekly-episode-886-you-got-bruced/</link>
 					<comments>https://hackaday.com/2026/12/23/floss-weekly-episode-886-you-got-bruced/#respond</comments>
@@ -34,16 +101,16 @@
 		<category><![CDATA[pentesting]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1459882&#038;preview=true&#038;preview_id=1459882</guid>
 
-					<description><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg 3000w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=400,242 400w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=800,484 800w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=1536,929 1536w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=2048,1239 2048w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="483960" data-permalink="https://hackaday.com/pipewire-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg" data-orig-size="3000,1815" data-comments-opened="1" data-image-title="Pipewire" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" /></div>This week Jonathan chats with Pr3y and Pirata about the Bruce Firmware! When the Flipper Zero was restricted in Brazil, these pentesters took matters into their own hands and wrote <a href="https://hackaday.com/2026/12/23/floss-weekly-episode-886-you-got-bruced/" class="read-more">&#8230;read more</a>]]></description>
+					<description><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg 3000w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=400,242 400w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=800,484 800w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=1536,929 1536w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=2048,1239 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="483960" data-permalink="https://hackaday.com/pipewire-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg" data-orig-size="3000,1815" data-comments-opened="1" data-image-title="Pipewire" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" /></div>This week Jonathan chats with Pr3y and Pirata about the Bruce Firmware! When the Flipper Zero was restricted in Brazil, these pentesters took matters into their own hands and wrote <a href="https://hackaday.com/2026/12/23/floss-weekly-episode-886-you-got-bruced/" class="read-more">&#8230;read more</a>]]></description>
 										<content:encoded><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg 3000w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=400,242 400w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=800,484 800w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=1536,929 1536w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=2048,1239 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="483960" data-permalink="https://hackaday.com/pipewire-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg" data-orig-size="3000,1815" data-comments-opened="1" data-image-title="Pipewire" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" /></div><p>This week <a href="https://x.com/jp_bennett" target="_blank">Jonathan</a> chats with Pr3y and Pirata about the Bruce Firmware! When the Flipper Zero was restricted in Brazil, these pentesters took matters into their own hands and wrote an alternate firmware for ESP32 devices. What&#8217;s the list of attacks that Bruce supports? Watch to find out!<br />
 <span id="more-1459882"></span></p>
 <ul>
 <li><a href="https://bruce.computer/" rel="nofollow" target="_blank">https://bruce.computer/</a></li>
 <li><a href="https://github.com/brucedevices/firmware" rel="nofollow" target="_blank">https://github.com/brucedevices/firmware</a></li>
 </ul>
-<p><iframe title="FLOSS 886 - You Got Bruced" width="800" height="450" src="https://www.youtube.com/embed/O86YrZxrzXw?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<p><iframe loading="lazy" title="FLOSS 886 - You Got Bruced" width="800" height="450" src="https://www.youtube.com/embed/O86YrZxrzXw?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
 <p>Did you know you can watch the live recording of the show right on <a href="https://www.youtube.com/@FLOSSWeekly" target="_blank">our YouTube Channel</a>? Have someone you&#8217;d like us to interview? Let us know, or have the guest contact us! <a href="https://docs.google.com/spreadsheets/d/1znEmwiDRjujujRaL_AmJbZgahG2z9EQuLs8C3U64wcI/edit?gid=0#gid=0" target="_blank">Take a look at the schedule here</a>.</p>
-<p><iframe style="border: medium none currentcolor;" title="Embed Player" src="https://play.libsyn.com/embed/episode/id/44211227/height/192/theme/modern/size/large/thumbnail/yes/custom-color/fcab1c/time-start/00:00:00/hide-playlist/yes/download/yes/font-color/271b04" width="100%" height="192" scrolling="no" allowfullscreen="allowfullscreen"></iframe></p>
+<p><iframe loading="lazy" style="border: medium none currentcolor;" title="Embed Player" src="https://play.libsyn.com/embed/episode/id/44211227/height/192/theme/modern/size/large/thumbnail/yes/custom-color/fcab1c/time-start/00:00:00/hide-playlist/yes/download/yes/font-color/271b04" width="100%" height="192" scrolling="no" allowfullscreen="allowfullscreen"></iframe></p>
 <p><a href="https://traffic.libsyn.com/forcedn/b27a1a7a-dbb9-4922-ac3e-601e2d6ca1e1/FLOSS-886.mp3" target="_blank">Direct Download</a> in DRM-free MP3.</p>
 <p>If you&#8217;d rather read along, <a href="https://flossweekly.libsyn.com/episode-886-transcript" target="_blank">here&#8217;s the transcript for this week&#8217;s episode</a>.</p>
 <div id="sidebar-mobile-1" class="widget_text widget widget_custom_html amr_widget"><div class="textwidget custom-html-widget"><h3>Places to follow the FLOSS Weekly Podcast:</h3>
@@ -102,7 +169,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/23/2026-supercon-talks-thin-films-for-science/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
+			<slash:comments>3</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1459848</post-id>
@@ -137,7 +204,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/23/beating-minecraft-via-llm/feed/</wfw:commentRss>
-			<slash:comments>10</slash:comments>
+			<slash:comments>16</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1459472</post-id>
@@ -177,7 +244,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/23/a-flying-whale-some-strings-attached/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
+			<slash:comments>5</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1459624</post-id>
@@ -191,7 +258,7 @@
 		<item>
 		<title>Crashing the Bird Feeder Party</title>
 		<link>https://hackaday.com/2026/12/23/crashing-the-bird-feeder-party/</link>
-					<comments>https://hackaday.com/2026/12/23/crashing-the-bird-feeder-party/#respond</comments>
+					<comments>https://hackaday.com/2026/12/23/crashing-the-bird-feeder-party/#comments</comments>
 		
 		<dc:creator><![CDATA[Erin Kennedy]]></dc:creator>
 		<pubDate>Wed, 23 Dec 2026 09:00:31 +0000</pubDate>
@@ -213,7 +280,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/23/crashing-the-bird-feeder-party/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>3</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1458894</post-id>
@@ -224,75 +291,6 @@
 
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/birdbrain-frigate-haussperling.jpg?w=400" medium="image">
 			<media:title type="html">Camera view from a bird feeder detecting a bird</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Writing to MiniDiscs From Your Browser in 2026</title>
-		<link>https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/</link>
-					<comments>https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/#comments</comments>
-		
-		<dc:creator><![CDATA[Jeremy Geppert]]></dc:creator>
-		<pubDate>Wed, 23 Dec 2026 06:00:29 +0000</pubDate>
-				<category><![CDATA[digital audio hacks]]></category>
-		<category><![CDATA[Portable Audio Hacks]]></category>
-		<category><![CDATA[digital music]]></category>
-		<category><![CDATA[minidisc]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1459627</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg?w=800" class="attachment-large size-large wp-post-image" alt="MiniDisc player and random minidiscs" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg 3722w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg?resize=1536,864 1536w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg?resize=2048,1152 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459641" data-permalink="https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/pxl_20261222_211543724-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg" data-orig-size="3722,2093" data-comments-opened="1" data-image-meta="{&quot;aperture&quot;:&quot;1.73&quot;,&quot;camera&quot;:&quot;Pixel 6a&quot;,&quot;created_timestamp&quot;:&quot;1797952543&quot;,&quot;focal_length&quot;:&quot;4.38&quot;,&quot;iso&quot;:&quot;69&quot;,&quot;shutter_speed&quot;:&quot;0.008295&quot;,&quot;orientation&quot;:&quot;1&quot;}" data-image-title="feature wmdpro" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg?w=800" /></div>The popularity of the MiniDisc recording format peaked between 1995 and 2005, although Sony actually didn&#8217;t stop producing new media until February of 2025. But the format still enjoys a <a href="https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg?w=800" class="attachment-large size-large wp-post-image" alt="MiniDisc player and random minidiscs" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg 3722w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg?resize=1536,864 1536w, https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg?resize=2048,1152 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459641" data-permalink="https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/pxl_20261222_211543724-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg" data-orig-size="3722,2093" data-comments-opened="1" data-image-meta="{&quot;aperture&quot;:&quot;1.73&quot;,&quot;camera&quot;:&quot;Pixel 6a&quot;,&quot;created_timestamp&quot;:&quot;1797952543&quot;,&quot;focal_length&quot;:&quot;4.38&quot;,&quot;iso&quot;:&quot;69&quot;,&quot;shutter_speed&quot;:&quot;0.008295&quot;,&quot;orientation&quot;:&quot;1&quot;}" data-image-title="feature wmdpro" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg?w=800" /></div><p>The popularity of the MiniDisc recording format peaked between 1995 and 2005, although Sony actually didn&#8217;t stop producing new media until February of 2025. But the format still enjoys a sizable following, and that means there&#8217;s still a need for getting music onto this rewritable magneto-optical media. This is where <a href="https://www.minidisc.wiki/guides/webminidisc/start" target="_blank">WebMD Pro</a> comes in.</p>
-<figure id="attachment_1459639" aria-describedby="caption-attachment-1459639" style="width: 400px" class="wp-caption alignright"><a href="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-151403.png"><img loading="lazy" decoding="async" data-attachment-id="1459639" data-permalink="https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/screenshot-2026-12-22-151403/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-151403.png" data-orig-size="1017,725" data-comments-opened="1" data-image-title="WebMD Pro UI" data-image-description="" data-image-caption="&lt;p&gt;WebMD Pro UI&lt;/p&gt;
-" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-151403.png?w=800" class="wp-image-1459639 size-medium" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-151403.png?w=400" alt="View of the WebMD Pro interface" width="400" height="285" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-151403.png 1017w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-151403.png?resize=250,178 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-151403.png?resize=400,285 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-151403.png?resize=800,570 800w" sizes="auto, (max-width: 400px) 100vw, 400px" /></a><figcaption id="caption-attachment-1459639" class="wp-caption-text">WebMD Pro UI</figcaption></figure>
-<p>As the minidisc.wiki describes, &#8220;<em>Web MiniDisc Pro is a web app that can copy (almost) any audio file onto a Sony MiniDisc using the NetMD USB protocol.</em>&#8221; The assumes the device you are connecting to is NetMD compatible of course. You will also need a Mini USB cable from your drawer of tangled USB cables to connect between your computer and the MiniDisc recorder.</p>
-<p>From there it is just some clicking and waiting while the files get converted and written to the MiniDisc. There is even an option to automatically name the files based on the ID3 tags of the source audio files.</p>
-<p>The <a href="https://www.minidisc.wiki/" target="_blank">MiniDisc Wiki</a> is a great resource for troubleshooting any issues you have with WMDPro to learning about the many different MiniDisc devices that exist. We truly enjoyed the long lost experience of carefully curating a playlist due to being limited on how much music could be stored on a single disc.</p>
-<p>Of course, writing new tracks to MiniDisc only makes sense if you&#8217;ve got a way play them back. Fortunately, the community has been <a href="https://hackaday.com/2023/01/29/wireless-minidisc-walkman-has-bluetooth-inside/">working on ways to keep the old players going in the modern era</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/feed/</wfw:commentRss>
-			<slash:comments>6</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1459627</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg" medium="image">
-			<media:title type="html">feature wmdpro</media:title>
-		</media:content>
-
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-151403.png?w=400" medium="image">
-			<media:title type="html">View of the WebMD Pro interface</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Chemical Identification by ATR-FTIR</title>
-		<link>https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir/</link>
-					<comments>https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir/#comments</comments>
-		
-		<dc:creator><![CDATA[Al Williams]]></dc:creator>
-		<pubDate>Wed, 23 Dec 2026 03:00:47 +0000</pubDate>
-				<category><![CDATA[Science]]></category>
-		<category><![CDATA[ftir]]></category>
-		<category><![CDATA[raman spectroscopy]]></category>
-		<category><![CDATA[spectroscopy]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1459562</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/spec.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/spec.png 800w, https://hackaday.com/wp-content/uploads/2026/12/spec.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/spec.png?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459576" data-permalink="https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir/spec-14/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/spec.png" data-orig-size="800,450" data-comments-opened="1" data-image-title="spec" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/spec.png?w=800" /></div>[The Signal Path] showcases an unassuming device that provides both Raman spectroscopy and ATR-FTIR (attenuated total reflectance–Fourier transform infrared) spectroscopy. It isn&#8217;t inexpensive, but these devices may be as close <a href="https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/spec.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/spec.png 800w, https://hackaday.com/wp-content/uploads/2026/12/spec.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/spec.png?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459576" data-permalink="https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir/spec-14/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/spec.png" data-orig-size="800,450" data-comments-opened="1" data-image-title="spec" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/spec.png?w=800" /></div><p>[The Signal Path] showcases an unassuming <a href="https://www.youtube.com/watch?v=L3_jJGdtM-4" target="_blank">device</a> that provides both Raman spectroscopy and ATR-FTIR (attenuated total reflectance–Fourier transform infrared) spectroscopy. It isn&#8217;t inexpensive, but these devices may be as close to a tricorder as you&#8217;ll get in the near future. You can watch the video below.</p>
-<p>Before he gets to the main device, he shows an Agilent device that even looks through apparently opaque containers using a form of Raman spectrometry. Raman used to be a lab trick, but the advent of simple lasers and optical spectrum analyzers has made it much more accessible.</p>
-<p><span id="more-1459562"></span>FTIR, though, is a bit more complex. It requires a variable infrared source and moving parts, along with complex optical components, one of which is made from diamond. The video explains how it all works.</p>
-<p>The measurements start around 16:30. The meter runs Linux, so he could install VNC and operate the device remotely, which is better than trying to point a camera at it. Some things are more detectable by Raman, and others by ATR-FTIR. In the video, Raman easily detected some ibuprofen but failed to detect copper sulfate. The IR analysis picked that up with no trouble. On the other hand, IR failed on another sample that Raman quickly identified as sulfur.</p>
-<p>Realistically, you&#8217;re unlikely to find either of these under your tree this holiday season. They are worth a fortune, and even a used unit on eBay may go for $20,000 or so. Still, you can dream. Or build some of it <a href="https://hackaday.com/2026/07/05/2026-frikkin-lasers-challenge-a-3d-printed-raman-spectrometer/">yourself</a>. An ATR-FTIR might be a little out of reach, but you can <a href="https://hackaday.com/2015/04/22/a-diy-fourier-transform-spectrometer/">still get close</a>.</p>
-<p><iframe loading="lazy" title="TSP #352 - Raman Spectroscopy &amp; FTIR Are Magic! Thermo Scientific Gemini Chemical Identification" width="800" height="450" src="https://www.youtube.com/embed/L3_jJGdtM-4?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1459562</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/spec.png" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/spec.png" medium="image">
-			<media:title type="html">spec</media:title>
 		</media:content>
 	</item>
 	</channel>
