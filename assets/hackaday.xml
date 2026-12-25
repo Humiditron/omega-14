@@ -13,7 +13,7 @@
 	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
 	<link>https://hackaday.com</link>
 	<description>Fresh hacks every day</description>
-	<lastBuildDate>Thu, 24 Dec 2026 16:24:53 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 24 Dec 2026 17:51:22 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,9 +21,73 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>C-Portify: USB-B Replacement That Fits</title>
+		<link>https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/</link>
+					<comments>https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/#comments</comments>
+		
+		<dc:creator><![CDATA[Matt Varian]]></dc:creator>
+		<pubDate>Fri, 25 Dec 2026 00:00:03 +0000</pubDate>
+				<category><![CDATA[hardware]]></category>
+		<category><![CDATA[retrofit]]></category>
+		<category><![CDATA[USB C]]></category>
+		<category><![CDATA[usb-b]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1459995</guid>
+
+					<description><![CDATA[<div><img width="692" height="389" src="https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png?w=692" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png 692w, https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png?resize=400,225 400w" sizes="(max-width: 692px) 100vw, 692px" data-attachment-id="1459999" data-permalink="https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/montage_800x-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png" data-orig-size="692,389" data-comments-opened="1" data-image-title="montage_800x-banner" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png?w=692" /></div>We probably all have a handful of devices sitting around with that old USB-B port on them. For a good while it was the de facto way to connect to <a href="https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="692" height="389" src="https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png?w=692" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png 692w, https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png?resize=400,225 400w" sizes="(max-width: 692px) 100vw, 692px" data-attachment-id="1459999" data-permalink="https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/montage_800x-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png" data-orig-size="692,389" data-comments-opened="1" data-image-title="montage_800x-banner" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png?w=692" /></div><p dir="auto">We probably all have a handful of devices sitting around with that old USB-B port on them. For a good while it was the de facto way to connect to your printer, and it used to even be found on the Arduino development boards. No doubt you’ve been in a situation where you were hunting for that one old USB-B cable to get something up and running again. [1c3d1v3r] took on this problem with <a href="https://github.com/1c3d1v3r/C-Portify" target="_blank" rel="noopener noreferrer nofollow" target="_blank">C-Portify</a>, a custom PCB that brings that connector forward in time.</p>
+<p dir="auto">The USB standard has a plethora of different connectors, one of the most common being the USB 2.0 Type B. The C-Portify project is a pair of custom PCBs that emulate the footprint of the USB-B connector but present a USB-C interface. Once you’ve built it, you can one-for-one swap it with almost any USB-B port on any device. The board is made up of just one small surface-mount USB-C port and two SMD resistors that communicate with the USB-C cable so power is supplied just as it was with the USB-B port. The PCB also has four holes that line up with the through-holes on the old USB-B connector; this lets you easily drop in a pin to connect it to the board beneath, or solder directly if you couldn’t fully clear the old pads. A second, thinner PCB forms the front face around the USB-C connector so nothing can sneak inside the device through the space left by the smaller connector.</p>
+<p dir="auto">This is an awesome little project and an easy build that leads to lots of other fun retrofit projects as you update your old devices with the now ubiquitous USB-C port. Thanks [1c3d1v3r] for sharing your cool project. Do be sure to check out the other <a href="https://hackaday.com/blog/?s=retrofit" target="_blank" rel="noopener noreferrer nofollow">retrofit projects</a> we’ve featured here before!</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1459995</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png" medium="image">
+			<media:title type="html">montage_800x-banner</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>One of the Last CRT Televisions, Modded with European SCART Flair</title>
+		<link>https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/</link>
+					<comments>https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/#respond</comments>
+		
+		<dc:creator><![CDATA[Drew Littrell]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 21:00:10 +0000</pubDate>
+				<category><![CDATA[Video Hacks]]></category>
+		<category><![CDATA[cathode ray tubes]]></category>
+		<category><![CDATA[crt]]></category>
+		<category><![CDATA[retro console]]></category>
+		<category><![CDATA[scart]]></category>
+		<category><![CDATA[television]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1460015</guid>
+
+					<description><![CDATA[<div><img width="800" height="448" src="https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?w=800" class="attachment-large size-large wp-post-image" alt="Retro Tech YouTube thumbnail of Toshiba CRT TV RGB Mod" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg 2423w, https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?resize=400,224 400w, https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?resize=800,448 800w, https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?resize=1536,860 1536w, https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?resize=2048,1147 2048w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460016" data-permalink="https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/toshiba-crt-rgb-mod-1/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg" data-orig-size="2423,1357" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="Toshiba CRT RGB Mod 1" data-image-description="&lt;p&gt;Man pointing to CRT TV that has been modified for RGB video signals. &lt;/p&gt;
+" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?w=800" /></div>There were a few years there in the mid-2000&#8217;s where display technology straddled a line. Rudimentary LCD televisions were on the same shelf with the tried and true analog CRT. <a href="https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="448" src="https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?w=800" class="attachment-large size-large wp-post-image" alt="Retro Tech YouTube thumbnail of Toshiba CRT TV RGB Mod" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg 2423w, https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?resize=400,224 400w, https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?resize=800,448 800w, https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?resize=1536,860 1536w, https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?resize=2048,1147 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460016" data-permalink="https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/toshiba-crt-rgb-mod-1/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg" data-orig-size="2423,1357" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="Toshiba CRT RGB Mod 1" data-image-description="&lt;p&gt;Man pointing to CRT TV that has been modified for RGB video signals. &lt;/p&gt;
+" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?w=800" /></div><p>There were a few years there in the mid-2000&#8217;s where display technology straddled a line. Rudimentary LCD televisions were on the same shelf with the tried and true analog CRT. The latter offered a robust design with an immense weight that required entire rooms to be designed around them; while the former was light enough for a single person to move around to the relief of older cousins everywhere. One of those late era CRT TV&#8217;s was the Toshiba 24AF45 (weighing in at 73 lbs.), and [Steve] took the time to <a href="https://www.youtube.com/watch?v=I15cmwdJwIU" target="_blank">mod it into an incredible retro game machine</a> complete with a RGB SCART video connection.</p>
+<p>To say this CRT had a &#8220;rough ride&#8221; would be a bit of an understatement. The restoration of this set was an uphill battle, from the cosmetic damage to the corner of the frame to the huge gouge in the power cable. In the video below, [Steve] shows some pictures of what condition the screen was in with color warping due to the deflection yoke being out of alignment. Upon opening up the Toshiba set, it was revealed that it was actually an Orion tube on the inside. Further research would yield that Toshiba had an agreement to outsource the manufacturing of their television business to Orion in 2001, and the company announced they would be <a href="https://en.wikipedia.org/wiki/Toshiba" target="_blank">discontinuing tube televisions altogether in 2004</a>. The fact that this particular TV had a manufacture date of February 2005 likely made it part of one of the last batches to exit the assembly line.</p>
+<p>The Toshiba 24AF45 originally came equipped with multiple composite video inputs in both the front and rear of the set in addition to featuring both a superior S-Video and component video connections. Since this television was designed to be sold in the North American market, only RCA jacks were considered for video sources. So in order to give this television the full range of retro video glory, [Steve] installed a SCART connection via a custom PCB with properly attenuated signaling. The mod involves directly wiring into the television&#8217;s on-screen menu display circuitry as to allow the RGB video to take advantage of the clarity of the component video input. Plus since the TV is over twenty years old, [Steve] went the extra mile to re-flow all the solder joints in addition to replacing all the capacitors. After such a thorough restoration, hopefully this CRT has another twenty years or more of classic gaming ahead of it.<br />
+<span id="more-1460015"></span></p>
+<p><iframe loading="lazy" title="Revisiting the Toshiba 24AF45 CRT -  Now with RGB!" width="800" height="450" src="https://www.youtube.com/embed/I15cmwdJwIU?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1460015</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg" medium="image">
+			<media:title type="html">Toshiba CRT RGB Mod 1</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>3D Printer Music Just in Time for the Holidays</title>
 		<link>https://hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays/</link>
-					<comments>https://hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays/#respond</comments>
+					<comments>https://hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays/#comments</comments>
 		
 		<dc:creator><![CDATA[Jeremy Geppert]]></dc:creator>
 		<pubDate>Thu, 24 Dec 2026 19:30:28 +0000</pubDate>
@@ -32,16 +96,16 @@
 		<category><![CDATA[3d printer plays music]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1459970</guid>
 
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg?w=800" class="attachment-large size-large wp-post-image" alt="Print heads with different notes indicated" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg 1252w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1459976" data-permalink="https://hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays/screenshot-2026-12-23-163007/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg" data-orig-size="1252,704" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="3D Printer Music Feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg?w=800" /></div>What better way to add some hacker flare to your holidays than some festive music from your 3D printer? [Ryan] at Mostly Automated has composed some holiday tunes and even <a href="https://hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg?w=800" class="attachment-large size-large wp-post-image" alt="Print heads with different notes indicated" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg 1252w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1459976" data-permalink="https://hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays/screenshot-2026-12-23-163007/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg" data-orig-size="1252,704" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="3D Printer Music Feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg?w=800" /></div><p>What better way to add some hacker flare to your holidays than some festive music from your 3D printer? [Ryan] at <em>Mostly Automated</em> has composed some holiday tunes and even <a href="https://github.com/Mostly-Automated/printer-music" target="_blank">provided a script so you can play <em>Carol of the Bells</em> on your Bambu P2S</a>.</p>
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg?w=800" class="attachment-large size-large wp-post-image" alt="Print heads with different notes indicated" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg 1252w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459976" data-permalink="https://hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays/screenshot-2026-12-23-163007/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg" data-orig-size="1252,704" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="3D Printer Music Feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg?w=800" /></div>What better way to add some hacker flare to your holidays than some festive music from your 3D printer? [Ryan] at Mostly Automated has composed some holiday tunes and even <a href="https://hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg?w=800" class="attachment-large size-large wp-post-image" alt="Print heads with different notes indicated" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg 1252w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459976" data-permalink="https://hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays/screenshot-2026-12-23-163007/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg" data-orig-size="1252,704" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="3D Printer Music Feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg?w=800" /></div><p>What better way to add some hacker flare to your holidays than some festive music from your 3D printer? [Ryan] at <em>Mostly Automated</em> has composed some holiday tunes and even <a href="https://github.com/Mostly-Automated/printer-music" target="_blank">provided a script so you can play <em>Carol of the Bells</em> on your Bambu P2S</a>.</p>
 <p>While the song comes from the printer itself, it is cleaned up, shaped and mixed to be more pleasing to human ears. Each note is one move of the print head while the speed sets the pitch. As a bonus, no firmware changes are needed since this hack is just G-code. It <em>shouldn&#8217;t</em> void your warranty. We can&#8217;t promise anything though.</p>
 <p>Replicating different notes took different techniques to include varied ramp speeds for high and low notes. [Ryan] gets into the details and the process in the video below. This isn&#8217;t the first time we have seen <a href="https://hackaday.com/2020/01/19/play-that-funky-3d-printer/">3D printers making music</a> and we hope it isn&#8217;t the last.</p>
 <p><span id="more-1459970"></span></p>
-<p><iframe title="My 3D Printer Plays the Sugar Plum Fairy" width="800" height="450" src="https://www.youtube.com/embed/W9RoavRJZ70?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<p><iframe loading="lazy" title="My 3D Printer Plays the Sugar Plum Fairy" width="800" height="450" src="https://www.youtube.com/embed/W9RoavRJZ70?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1459970</post-id>
@@ -75,7 +139,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/24/first-stem-project-two-coils-one-transistor-no-soldering/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
+			<slash:comments>10</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1459755</post-id>
@@ -188,7 +252,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/24/this-week-in-security-holiday-family-security-litellm-octoprint-signal-proofs/feed/</wfw:commentRss>
-			<slash:comments>7</slash:comments>
+			<slash:comments>9</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1459729</post-id>
@@ -216,7 +280,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/24/the-voyager-1-spacecraft-returns-science-data-again/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
+			<slash:comments>6</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1459822</post-id>
@@ -249,86 +313,13 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
+			<slash:comments>9</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1459722</post-id>
 		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/Perfectly-smooth-prints-without-supports-or-glue-1-49-screenshot-1.png" />
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Perfectly-smooth-prints-without-supports-or-glue-1-49-screenshot-1.png" medium="image">
 			<media:title type="html">Perfectly smooth prints without supports or glue 1-49 screenshot</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Merry Christmascene!</title>
-		<link>https://hackaday.com/2026/12/23/merry-christmascene/</link>
-					<comments>https://hackaday.com/2026/12/23/merry-christmascene/#comments</comments>
-		
-		<dc:creator><![CDATA[Vik Olliver]]></dc:creator>
-		<pubDate>Thu, 24 Dec 2026 06:00:38 +0000</pubDate>
-				<category><![CDATA[chemistry hacks]]></category>
-		<category><![CDATA[Science]]></category>
-		<category><![CDATA[AFM]]></category>
-		<category><![CDATA[Chemistry]]></category>
-		<category><![CDATA[christmas]]></category>
-		<category><![CDATA[christmas light show]]></category>
-		<category><![CDATA[graphene]]></category>
-		<category><![CDATA[nanotechnology]]></category>
-		<category><![CDATA[stm]]></category>
-		<category><![CDATA[tree]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1459775</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/christmasene.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/christmasene.jpg 800w, https://hackaday.com/wp-content/uploads/2026/12/christmasene.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/christmasene.jpg?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459955" data-permalink="https://hackaday.com/2026/12/23/merry-christmascene/christmasene/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/christmasene.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="christmasene" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/christmasene.jpg?w=800" /></div>Christmascene is what you get when chemists from the International Iberian Nanotechnology Laboratory (INL), in Portugal, Empa in Switzerland, TU Dresden, and the Max Planck Institute of Microstructure Physics in <a href="https://hackaday.com/2026/12/23/merry-christmascene/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/christmasene.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/christmasene.jpg 800w, https://hackaday.com/wp-content/uploads/2026/12/christmasene.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/christmasene.jpg?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459955" data-permalink="https://hackaday.com/2026/12/23/merry-christmascene/christmasene/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/christmasene.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="christmasene" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/christmasene.jpg?w=800" /></div><p><a href="https://www.mpi-halle.mpg.de/christmascene" target="_blank">Christmascene</a> is what you get when chemists from the <a href="https://inl.int/" target="_blank">International Iberian Nanotechnology Laboratory</a> (INL), in Portugal, <a href="https://www.empa.ch/" target="_blank">Empa</a> in Switzerland, <a href="https://tu-dresden.de/" target="_blank">TU Dresden</a>, and the <a href="https://www.mpi-halle.mpg.de/2437/msp" target="_blank">Max Planck Institute of Microstructure Physics</a> in Germany get together over the design for a Christmas card. It joins a long-standing line of chemists&#8217; amusing molecules including <a href="https://en.wikipedia.org/wiki/Chicken_wire_(chemistry)" target="_blank">dimethyl chickenwire</a>, <a href="https://en.wikipedia.org/wiki/Penguinone" target="_blank">penguinone</a>, and <a href="https://en.wikipedia.org/wiki/Arsole" target="_blank">arsole</a>, but is absolutely real.</p>
-<p>Getting the molecule&#8217;s 39 carbon atoms into the right shape is serious science. We can&#8217;t quite yet bash individual carbon atoms together to form bonds that precisely, though INL researcher João Henriques and colleagues have a computational tool called <a href="https://carboquant.empa.ch/?afd_azwaf_tok=eyJraWQiOiI3NDBDNkY2RkQwRkExOENBMDkwQTk3Nzk0N0M2NEY3NThDQzZBM0IxNzA2RTY2RTBCMkI0QjcyMjBBODQ5RjA4IiwiYWxnIjoiUlMyNTYifQ.eyJhdWQiOiJjYXJib3F1YW50LmVtcGEuY2giLCJleHAiOjE3OTgwMjA5NTEsImlhdCI6MTc5ODAyMDk0MSwiaXNzIjoidGllcjEtNWM5ZGM4ODc5NS14cmY0biIsInN1YiI6IjE3OS42NS4xODUuMjQiLCJkYXRhIjp7InR5cGUiOiJpc3N1ZWQiLCJyZWYiOiIyMDI2MTIyM1QxMDE1NDFaLTE1YzlkYzg4Nzk1eHJmNG5oQzFMQVhta2JjMDAwMDAwMDF1ZzAwMDAwMDAwOTdyZyIsImIiOiIweEt3SEJjUk42OHN4OWQ2WWc0SDhDcDJnRk9xVWZCQkthR1VjVTBUU1hJIiwiaCI6IkJ3OGRCR29td3NOZUdJdDJxQkpoQmdmMThrLXg0WmtHWThxbDRld1IxbFEifX0.gBt_cKk64K3tE6sk36Q5qdpUQVfp-MRh4uqZfGmR8jWmPdNaDy1xUgNGBU3Y0UTezRoWQXQpMM7iCTGqkbR74xcWR1v2UsVnFWyOBlOOggSf4DnxH0bnuM9PLhQgSk2rlQEzqDYiMGHmznP3tQ9jFOHM71umLM7-QmeauVuUmVNkOg81XYurSgYLdJmjGgBECBYiXt3VSn-l0u4cRWP1Hn1YJlhzawp5T74ul3knrn50oe7gw-tFnKznk7JB1GF7v-VvIvwF8otRNziJ8vddBgGF8mAb_kUzNPrtSxQkLy48Vk-uVNjsSb1Au16NM-Bc96HCARgPrBRIFaCtDixZvw.WF3obl2IDtqgvMFRqVdYkD5s" target="_blank">CarboQuant</a>. This allows researchers to design a precursor molecule, which is made using conventional organic chemistry, with the carbons in roughly the right places. From there, heating in a hard vacuum on a metal plate drives of hydrogen and reforms the carbon-carbon bonds to leave a graphene nanostructure shaped, well, like a tree.</p>
-<figure id="attachment_1459794" aria-describedby="caption-attachment-1459794" style="width: 400px" class="wp-caption alignright"><img loading="lazy" decoding="async" data-attachment-id="1459794" data-permalink="https://hackaday.com/2026/12/23/merry-christmascene/christmascene_carboquant_aparatus/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/christmascene_carboquant_aparatus.jpeg" data-orig-size="1872,1248" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="christmascene_carboquant_aparatus" data-image-description="" data-image-caption="&lt;p&gt;CarboQuant cyclodehydrogenation aparatus&lt;/p&gt;
-" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/christmascene_carboquant_aparatus.jpeg?w=800" class="wp-image-1459794 size-medium" src="https://hackaday.com/wp-content/uploads/2026/12/christmascene_carboquant_aparatus.jpeg?w=400" alt="Rats nest of tubing and expensive shiny steel parts joined with flanges to form " width="400" height="267" srcset="https://hackaday.com/wp-content/uploads/2026/12/christmascene_carboquant_aparatus.jpeg 1872w, https://hackaday.com/wp-content/uploads/2026/12/christmascene_carboquant_aparatus.jpeg?resize=250,167 250w, https://hackaday.com/wp-content/uploads/2026/12/christmascene_carboquant_aparatus.jpeg?resize=400,267 400w, https://hackaday.com/wp-content/uploads/2026/12/christmascene_carboquant_aparatus.jpeg?resize=800,533 800w, https://hackaday.com/wp-content/uploads/2026/12/christmascene_carboquant_aparatus.jpeg?resize=1536,1024 1536w" sizes="auto, (max-width: 400px) 100vw, 400px" /><figcaption id="caption-attachment-1459794" class="wp-caption-text">CarboQuant cyclodehydrogenation apparatus (INL)</figcaption></figure>
-<p>The slight problem with a tree 1.3 nanometres tall is proving you&#8217;ve got it. Fortunately they don&#8217;t have to <a href="https://hackaday.com/2015/08/22/building-an-atomic-force-microscope-on-the-cheap/">build their own Atomic Force Microscope</a> or put it on their Christmas list because they&#8217;ve already got a very nice one.</p>
-<p>In the video you&#8217;ll see an actual AFM image resolving the shape of a christmascene molecule. But the fun part comes when you probe tortured graphene nanostructures with a Scanning Tunnelling Microscope (STM) which measures the electron states in the molecule with a fine tip. By using the STM to introduce charge at one point with that tip, you can cause a pattern of quantum state changes across the molecule, which the STM shows as colour-coded carbons in a simulation. That&#8217;s a molecular circuit and a way to make nanoscale electronics in the future. For today though, it&#8217;s just a holiday light display that deserves cheerful seasonal music.</p>
-<p>So, put another log on the fire, refill your eggnog, grab a mince pie, and watch the festive video.</p>
-<p><iframe loading="lazy" title="Christmascene: a single molecule Christmas tree." width="800" height="450" src="https://www.youtube.com/embed/kVbC7tO-3q8?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
-<p>&nbsp;</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/23/merry-christmascene/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1459775</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/christmasene.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/christmasene.jpg" medium="image">
-			<media:title type="html">christmasene</media:title>
-		</media:content>
-
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/christmascene_carboquant_aparatus.jpeg?w=400" medium="image">
-			<media:title type="html">Rats nest of tubing and expensive shiny steel parts joined with flanges to form </media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>How Animal Cells Encode Their Position in the Body</title>
-		<link>https://hackaday.com/2026/12/23/how-animal-cells-encode-their-position-in-the-body/</link>
-					<comments>https://hackaday.com/2026/12/23/how-animal-cells-encode-their-position-in-the-body/#comments</comments>
-		
-		<dc:creator><![CDATA[Maya Posch]]></dc:creator>
-		<pubDate>Thu, 24 Dec 2026 03:00:48 +0000</pubDate>
-				<category><![CDATA[Science]]></category>
-		<category><![CDATA[cellular regeneration]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1435806</guid>
-
-					<description><![CDATA[<div><img width="800" height="260" src="https://hackaday.com/wp-content/uploads/2026/12/axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026.jpg 1201w, https://hackaday.com/wp-content/uploads/2026/12/axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026.jpg?resize=250,81 250w, https://hackaday.com/wp-content/uploads/2026/12/axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026.jpg?resize=400,130 400w, https://hackaday.com/wp-content/uploads/2026/12/axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026.jpg?resize=800,260 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459550" data-permalink="https://hackaday.com/2026/12/23/how-animal-cells-encode-their-position-in-the-body/axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026.jpg" data-orig-size="1201,390" data-comments-opened="1" data-image-title="axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026.jpg?w=800" /></div>During the development of an animal from a single cell into a conglomeration of many cell and tissue types, there are a number of mechanisms in play that orchestrate the <a href="https://hackaday.com/2026/12/23/how-animal-cells-encode-their-position-in-the-body/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="260" src="https://hackaday.com/wp-content/uploads/2026/12/axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026.jpg 1201w, https://hackaday.com/wp-content/uploads/2026/12/axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026.jpg?resize=250,81 250w, https://hackaday.com/wp-content/uploads/2026/12/axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026.jpg?resize=400,130 400w, https://hackaday.com/wp-content/uploads/2026/12/axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026.jpg?resize=800,260 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459550" data-permalink="https://hackaday.com/2026/12/23/how-animal-cells-encode-their-position-in-the-body/axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026.jpg" data-orig-size="1201,390" data-comments-opened="1" data-image-title="axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026.jpg?w=800" /></div><p>During the development of an animal from a single cell into a conglomeration of many cell and tissue types, there are a number of mechanisms in play that orchestrate the development along strict positional lines. This is how we generally end up with just one head, two arms, and a standardized set of organs in fairly typical locations.</p>
-<p>Knowing which part of the body a cell in is forms thus also a crucial factor when it comes to cellular regeneration, with [Conor L. McMann] et al. showing in <a href="https://www.nature.com/articles/s41467-026-79708-x" target="_blank">a recent article</a> in <em>Nature Communications</em> that even us non-limb regenerating vertebrates retain such positional memory.</p>
-<p>This is perhaps not so surprising due to us primates sharing an evolutionary origin with lizards and axolotl, but as significant regenerative capabilities <a href="https://hackaday.com/2025/07/28/be-more-axolotl-how-humans-may-one-day-regrow-limbs-and-organs/">have been lost</a> in our evolutionary branches beyond a few hold-outs like our liver, it was always a question in how far such positional knowledge was still retained.</p>
-<p>What the researchers found were similar gene expressions in the adult limbs of axolotl and mice, with both featuring developmental transcription factors in connective tissue (fibroblasts). This suggests that such positional memory remains intact even in species that no longer feature limb regeneration, making it more likely that with the right genetic tweaks we could restore such functionality, even if temporarily when it&#8217;s required.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/23/how-animal-cells-encode-their-position-in-the-body/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1435806</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026.jpg" medium="image">
-			<media:title type="html">axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026</media:title>
 		</media:content>
 	</item>
 	</channel>
