@@ -13,7 +13,7 @@
 	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
 	<link>https://hackaday.com</link>
 	<description>Fresh hacks every day</description>
-	<lastBuildDate>Fri, 25 Dec 2026 06:42:03 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 25 Dec 2026 06:47:16 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,9 +21,82 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>It’s a Christmas E-ink Bauble Miracle!</title>
+		<link>https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/</link>
+					<comments>https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/#respond</comments>
+		
+		<dc:creator><![CDATA[Erin Kennedy]]></dc:creator>
+		<pubDate>Fri, 25 Dec 2026 21:00:07 +0000</pubDate>
+				<category><![CDATA[Holiday Hacks]]></category>
+		<category><![CDATA[bauble]]></category>
+		<category><![CDATA[christmas]]></category>
+		<category><![CDATA[Christmas decoration]]></category>
+		<category><![CDATA[e-ink]]></category>
+		<category><![CDATA[ESP32]]></category>
+		<category><![CDATA[ornament]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1460259</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?w=800" class="attachment-large size-large wp-post-image" alt="An e-ink ornament on a Christmas tree, enclosed in an aluminum teardrop shape enclosure" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg 1200w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460267" data-permalink="https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/eink_bauble/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg" data-orig-size="1200,675" data-comments-opened="1" data-image-meta="{&quot;title&quot;:&quot;eink_bauble&quot;}" data-image-title="eink_bauble" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?w=800" /></div>[Carl Bugeja] was on the quest to make a Christmas bauble for his wife, an avid bauble collector. What unfolded next on the journey was nothing short of a series <a href="https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?w=800" class="attachment-large size-large wp-post-image" alt="An e-ink ornament on a Christmas tree, enclosed in an aluminum teardrop shape enclosure" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg 1200w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460267" data-permalink="https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/eink_bauble/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg" data-orig-size="1200,675" data-comments-opened="1" data-image-meta="{&quot;title&quot;:&quot;eink_bauble&quot;}" data-image-title="eink_bauble" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?w=800" /></div><p>[Carl Bugeja] was <a href="https://www.youtube.com/watch?v=Cv4TAnJEOos" target="_blank" rel="noopener" target="_blank">on the quest to make a Christmas bauble</a> for his wife, an avid bauble collector. What unfolded next on the journey was nothing short of a series of miracles to complete and deliver the gift before Christmas.</p>
+<p>The project started with a few requirements: look cool, display photos, and last the entire holiday on one charge. To accomplish this, [Carl Bugeja] selected a six colour round e-ink display, which can display twelve colours through dithering. A custom circuit board contains the display driver, lithium-polymer battery charger, USB-C, an ESP32-C6-Mini, and a cutout for the battery to sit in.</p>
+<p><img decoding="async" data-attachment-id="1460268" data-permalink="https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/screenshot-2026-12-24-at-9-59-20-pm/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png" data-orig-size="870,850" data-comments-opened="1" data-image-title="Screenshot 2026-12-24 at 9.59.20 PM" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png?w=640" class="size-medium wp-image-1460268 alignright" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png?w=400" alt="Red circuit board in the shape of a circle with a cutout for the battery" width="400" height="391" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png 870w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png?resize=250,244 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png?resize=400,391 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png?resize=640,625 640w" sizes="(max-width: 400px) 100vw, 400px" />The device uses just 97 µA while in sleep mode, waking up every 30 minutes to change the photo. The low power consumption was achieved using two voltage regulators: one for the display and the other for the MCU, which allowed the display to be turned off while in sleep mode.</p>
+<p>A teardrop shaped bezel with a transparent lens forms the enclosure, milled from anodized aluminum (with a holly laser-engraved onto it, too). The tolerances of the milled enclosure were different from the 3D printed prototype, and ended up shattering the display. Thankfully, [Carl] had a spare.</p>
+<p>With only three days remaining, a new revision of the circuit board arrived. Upon enclosing it, the display shattered again, this time due to the small addition of height from the solder on the standoffs.</p>
+<p>Time for a miracle, with only one display left. [Carl] added a 3D printed spacer, and assembled both halves with glue. With much anticipation, it all worked! The gift was delivered with a few hours remaining, and received as one of the best baubles. Mission accomplished!</p>
+<p>In the spirit of down to the wire Christmas ornaments, <a href="https://hackaday.com/2021/12/16/christmas-lithophanes-make-neat-decorations/">you might consider making your own 3D printed lithopanes</a>.</p>
+<p><span id="more-1460259"></span></p>
+<p><iframe title="I Put a Full-Color E-Ink Screen in a Christmas Bauble" width="800" height="450" src="https://www.youtube.com/embed/Cv4TAnJEOos?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1460259</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg" medium="image">
+			<media:title type="html">eink_bauble</media:title>
+		</media:content>
+
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png?w=400" medium="image">
+			<media:title type="html">Red circuit board in the shape of a circle with a cutout for the battery</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>The Curiosity Rover Becomes Longest Operating Mars Surface Mission</title>
+		<link>https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/</link>
+					<comments>https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/#comments</comments>
+		
+		<dc:creator><![CDATA[Maya Posch]]></dc:creator>
+		<pubDate>Fri, 25 Dec 2026 18:00:25 +0000</pubDate>
+				<category><![CDATA[Space]]></category>
+		<category><![CDATA[Curiosity]]></category>
+		<category><![CDATA[curiosity rover]]></category>
+		<category><![CDATA[mars]]></category>
+		<category><![CDATA[mars rover]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1460071</guid>
+
+					<description><![CDATA[<div><img width="800" height="428" src="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg 1065w, https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?resize=250,134 250w, https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?resize=400,214 400w, https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?resize=800,428 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460090" data-permalink="https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/mars_curiosity_rover_nasa/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg" data-orig-size="1065,570" data-comments-opened="1" data-image-title="mars_curiosity_rover_nasa" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?w=800" /></div>Although the Perseverance rover has stolen much of the limelight the past years as it trundled over the surface of Mars alongside its Ingenuity helicopter buddy, the Curiosity rover is still going strong <a href="https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="428" src="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg 1065w, https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?resize=250,134 250w, https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?resize=400,214 400w, https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?resize=800,428 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460090" data-permalink="https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/mars_curiosity_rover_nasa/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg" data-orig-size="1065,570" data-comments-opened="1" data-image-title="mars_curiosity_rover_nasa" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?w=800" /></div><p>Although the <em>Perseverance</em> rover has stolen much of the limelight the past years as it trundled over the surface of Mars alongside its <em>Ingenuity</em> helicopter buddy, the <em>Curiosity</em> rover is still going strong since it landed on Aeolis Palus inside the Gale crater on August 6 of 2012. The car-sized rover is still going strong today, which allowed it to break the record for longest operating surface on Mars, an event <a href="https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/" target="_blank">marked by NASA with a <em>Curiosity</em> rover selfie</a>.</p>
+<p>The previous record was held by <em>Opportunity</em>, a much smaller (185 kg vs 899 kg) and solar-powered rover that used to scurry around on Mars along with its sibling <em>Spirit</em> until <a href="https://hackaday.com/2018/08/28/martian-dust-storm-may-spell-doom-for-rover/">increasing dust cover</a> on the solar panels along with potential other issues led to us saying farewell to <em>Opportunity</em> in early 2019 when it ceased to respond, an incredible 5,111 sols into its 90 sols mission.</p>
+<p>With <em>Curiosity</em> now well past this count, and powered by a <a href="https://hackaday.com/2023/05/03/nasas-voyager-space-probes-reserve-power-and-the-intricacies-of-rtg-based-power-systems/">radio-isotope generator</a> (RTG) that also keeps its electronics toasty warm during the cold Martian nights, it would seem that this rover is well-equipped as it heads into new territory. Without solar panels to get covered, its lifespan is mostly limited by its multi-mission RTG (MMRTG), which still produces about 100 Watt of the original 110 Watt after passing its minimum rated lifespan at 14 years.</p>
+<p>So far the biggest problem that the rover had to struggle with was a rapid degradation of its wheels, which was addressed by a <a href="https://hackaday.com/2023/05/02/nasas-curiosity-mars-rover-gets-a-major-software-upgrade/">major 2023 firmware update</a> that reduces the amount of steering that the rover has to perform. Overall we&#8217;re fortunate to have <em>Curiosity</em> and its sibling <em>Perseverance</em> on Mars to do not just scientific exploration, but also to <a href="https://hackaday.com/2024/12/02/exploring-the-sounds-and-sights-of-alien-worlds/">record the sounds of Mars</a> in lieu of us Earth-bound humans.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1460071</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg" medium="image">
+			<media:title type="html">mars_curiosity_rover_nasa</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>Egg Boy Color Was Designed to Crack a Smile No Matter the Size</title>
 		<link>https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size/</link>
-					<comments>https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size/#respond</comments>
+					<comments>https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size/#comments</comments>
 		
 		<dc:creator><![CDATA[Drew Littrell]]></dc:creator>
 		<pubDate>Fri, 25 Dec 2026 15:00:49 +0000</pubDate>
@@ -35,19 +108,19 @@
 		<category><![CDATA[videogames]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1460023</guid>
 
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?w=800" class="attachment-large size-large wp-post-image" alt="Egg Boy Color Project YouTube Thumbnail from Leggo My Froggo" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg 2222w, https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?resize=1536,864 1536w, https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?resize=2048,1152 2048w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460024" data-permalink="https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size/egg-boy-color-leggo-my-froggo-header/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg" data-orig-size="2222,1250" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="Egg Boy Color Leggo My Froggo Header" data-image-description="&lt;p&gt;A hand holding a tiny custom Game Boy game system comparing the size of the original model.&lt;/p&gt;
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?w=800" class="attachment-large size-large wp-post-image" alt="Egg Boy Color Project YouTube Thumbnail from Leggo My Froggo" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg 2222w, https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?resize=1536,864 1536w, https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?resize=2048,1152 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460024" data-permalink="https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size/egg-boy-color-leggo-my-froggo-header/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg" data-orig-size="2222,1250" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="Egg Boy Color Leggo My Froggo Header" data-image-description="&lt;p&gt;A hand holding a tiny custom Game Boy game system comparing the size of the original model.&lt;/p&gt;
 " data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?w=800" /></div>For as long as handheld game systems have existed, sneaking a game session in the middle of class was always a kid&#8217;s dream. Being able to do literally anything besides <a href="https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?w=800" class="attachment-large size-large wp-post-image" alt="Egg Boy Color Project YouTube Thumbnail from Leggo My Froggo" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg 2222w, https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?resize=1536,864 1536w, https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?resize=2048,1152 2048w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460024" data-permalink="https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size/egg-boy-color-leggo-my-froggo-header/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg" data-orig-size="2222,1250" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="Egg Boy Color Leggo My Froggo Header" data-image-description="&lt;p&gt;A hand holding a tiny custom Game Boy game system comparing the size of the original model.&lt;/p&gt;
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?w=800" class="attachment-large size-large wp-post-image" alt="Egg Boy Color Project YouTube Thumbnail from Leggo My Froggo" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg 2222w, https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?resize=1536,864 1536w, https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?resize=2048,1152 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460024" data-permalink="https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size/egg-boy-color-leggo-my-froggo-header/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg" data-orig-size="2222,1250" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="Egg Boy Color Leggo My Froggo Header" data-image-description="&lt;p&gt;A hand holding a tiny custom Game Boy game system comparing the size of the original model.&lt;/p&gt;
 " data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg?w=800" /></div><p>For as long as handheld game systems have existed, sneaking a game session in the middle of class was always a kid&#8217;s dream. Being able to do literally <em>anything</em> besides the lesson placed in front of them has always been the goal in any decade. For a kid in the late 1990&#8217;s that dream took the form of a Game Boy, which would fit in a pocket though hiding it quickly required mastering of slight of hand. This custom mod of a <a href="https://bitbuilt.net/forums/threads/2026-contest-entry-egg-boy-color.7352/" target="_blank">Game Boy Color from [Chris], called the Egg Boy Color</a>, is small enough to palm while invoking the original system&#8217;s iconic design.</p>
 <p>The Egg Boy Color itself is roughly the size of a Game Boy Advance cartridge. It is encased in machined aluminum which [Chris] anodized purple as a nod to the official Game Boy color affectionately known as Grape. All the buttons were CNC&#8217;d from black poly carbonate plastic and have matching diminutive silicone button membranes. It features a 1.54 inch square LCD to mimic the aspect ratio of a Game Boy, though with a resolution of 320 x 320 pixels it bests the original spec. Crammed inside this handheld is a 200 mAh lithium battery that can provide at least a couple hours of playtime on the backlit screen. Even the original system&#8217;s mono audio is retained in the design behind that impossibly tiny speaker grill.</p>
 <p>It should be noted that the Egg Boy Color does not rely on modern chips to emulate the Nintendo console. The multi-layer custom PCB features the CPU and RAM salvaged from a Game Boy Color motherboard. Driving the LCD&#8217;s video is the familiar RP2040 microcontroller that handles the conversion from the Game Boy Color video signal to SPI. On top of that process [Chris] was able to build in a multi-function button that controls both the LCD brightness and speaker volume. Since an OEM cartridge slot would not fit in the mini design, [Chris] utilized an m.2 connector. Games are then loaded onto what he refers to as a &#8220;poor man&#8217;s FPGA&#8221; so that they run just like an authentic cartridge would (albeit at a fraction of the size). You can see the final product in the video below.</p>
 <p>If this project is making you wonder if you could build a functional Game Boy Color into a watch, <a href="https://hackaday.com/2026/04/25/time-frog-color-is-a-game-boy-color-on-your-wrist/">[Chris] has already answered that for you</a>.</p>
 <p><span id="more-1460023"></span></p>
-<p><iframe title="Cracking some Egg(Boy Color) -- 2026 BitBuilt Contest" width="800" height="450" src="https://www.youtube.com/embed/XqF4FMMofHI?start=6&amp;feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<p><iframe loading="lazy" title="Cracking some Egg(Boy Color) -- 2026 BitBuilt Contest" width="800" height="450" src="https://www.youtube.com/embed/XqF4FMMofHI?start=6&amp;feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>4</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460023</post-id>
@@ -79,7 +152,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again/feed/</wfw:commentRss>
-			<slash:comments>9</slash:comments>
+			<slash:comments>10</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1459825</post-id>
@@ -143,7 +216,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
+			<slash:comments>4</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460126</post-id>
@@ -181,77 +254,13 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/24/extracting-time-from-broadcast-tv/feed/</wfw:commentRss>
-			<slash:comments>15</slash:comments>
+			<slash:comments>20</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460103</post-id>
 		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/tv-wall-featured.jpg" />
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/tv-wall-featured.jpg" medium="image">
 			<media:title type="html">tv-wall-featured</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>C-Portify: USB-B Replacement That Fits</title>
-		<link>https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/</link>
-					<comments>https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/#comments</comments>
-		
-		<dc:creator><![CDATA[Matt Varian]]></dc:creator>
-		<pubDate>Fri, 25 Dec 2026 00:00:03 +0000</pubDate>
-				<category><![CDATA[hardware]]></category>
-		<category><![CDATA[retrofit]]></category>
-		<category><![CDATA[USB C]]></category>
-		<category><![CDATA[usb-b]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1459995</guid>
-
-					<description><![CDATA[<div><img width="692" height="389" src="https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png?w=692" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png 692w, https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png?resize=400,225 400w" sizes="auto, (max-width: 692px) 100vw, 692px" data-attachment-id="1459999" data-permalink="https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/montage_800x-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png" data-orig-size="692,389" data-comments-opened="1" data-image-title="montage_800x-banner" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png?w=692" /></div>We probably all have a handful of devices sitting around with that old USB-B port on them. For a good while it was the de facto way to connect to <a href="https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="692" height="389" src="https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png?w=692" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png 692w, https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png?resize=400,225 400w" sizes="auto, (max-width: 692px) 100vw, 692px" data-attachment-id="1459999" data-permalink="https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/montage_800x-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png" data-orig-size="692,389" data-comments-opened="1" data-image-title="montage_800x-banner" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png?w=692" /></div><p dir="auto">We probably all have a handful of devices sitting around with that old USB-B port on them. For a good while it was the de facto way to connect to your printer, and it used to even be found on the Arduino development boards. No doubt you’ve been in a situation where you were hunting for that one old USB-B cable to get something up and running again. [1c3d1v3r] took on this problem with <a href="https://github.com/1c3d1v3r/C-Portify" target="_blank" rel="noopener noreferrer nofollow" target="_blank">C-Portify</a>, a custom PCB that brings that connector forward in time.</p>
-<p dir="auto">The USB standard has a plethora of different connectors, one of the most common being the USB 2.0 Type B. The C-Portify project is a pair of custom PCBs that emulate the footprint of the USB-B connector but present a USB-C interface. Once you’ve built it, you can one-for-one swap it with almost any USB-B port on any device. The board is made up of just one small surface-mount USB-C port and two SMD resistors that communicate with the USB-C cable so power is supplied just as it was with the USB-B port. The PCB also has four holes that line up with the through-holes on the old USB-B connector; this lets you easily drop in a pin to connect it to the board beneath, or solder directly if you couldn’t fully clear the old pads. A second, thinner PCB forms the front face around the USB-C connector so nothing can sneak inside the device through the space left by the smaller connector.</p>
-<p dir="auto">This is an awesome little project and an easy build that leads to lots of other fun retrofit projects as you update your old devices with the now ubiquitous USB-C port. Thanks [1c3d1v3r] for sharing your cool project. Do be sure to check out the other <a href="https://hackaday.com/blog/?s=retrofit" target="_blank" rel="noopener noreferrer nofollow">retrofit projects</a> we’ve featured here before!</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/feed/</wfw:commentRss>
-			<slash:comments>15</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1459995</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png" medium="image">
-			<media:title type="html">montage_800x-banner</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>One of the Last CRT Televisions, Modded with European SCART Flair</title>
-		<link>https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/</link>
-					<comments>https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/#comments</comments>
-		
-		<dc:creator><![CDATA[Drew Littrell]]></dc:creator>
-		<pubDate>Thu, 24 Dec 2026 21:00:10 +0000</pubDate>
-				<category><![CDATA[Video Hacks]]></category>
-		<category><![CDATA[cathode ray tubes]]></category>
-		<category><![CDATA[crt]]></category>
-		<category><![CDATA[retro console]]></category>
-		<category><![CDATA[scart]]></category>
-		<category><![CDATA[television]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1460015</guid>
-
-					<description><![CDATA[<div><img width="800" height="448" src="https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?w=800" class="attachment-large size-large wp-post-image" alt="Retro Tech YouTube thumbnail of Toshiba CRT TV RGB Mod" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg 2423w, https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?resize=400,224 400w, https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?resize=800,448 800w, https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?resize=1536,860 1536w, https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?resize=2048,1147 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460016" data-permalink="https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/toshiba-crt-rgb-mod-1/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg" data-orig-size="2423,1357" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="Toshiba CRT RGB Mod 1" data-image-description="&lt;p&gt;Man pointing to CRT TV that has been modified for RGB video signals. &lt;/p&gt;
-" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?w=800" /></div>There were a few years there in the mid-2000&#8217;s where display technology straddled a line. Rudimentary LCD televisions were on the same shelf with the tried and true analog CRT. <a href="https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="448" src="https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?w=800" class="attachment-large size-large wp-post-image" alt="Retro Tech YouTube thumbnail of Toshiba CRT TV RGB Mod" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg 2423w, https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?resize=400,224 400w, https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?resize=800,448 800w, https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?resize=1536,860 1536w, https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?resize=2048,1147 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460016" data-permalink="https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/toshiba-crt-rgb-mod-1/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg" data-orig-size="2423,1357" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="Toshiba CRT RGB Mod 1" data-image-description="&lt;p&gt;Man pointing to CRT TV that has been modified for RGB video signals. &lt;/p&gt;
-" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?w=800" /></div><p>There were a few years there in the mid-2000&#8217;s where display technology straddled a line. Rudimentary LCD televisions were on the same shelf with the tried and true analog CRT. The latter offered a robust design with an immense weight that required entire rooms to be designed around them; while the former was light enough for a single person to move around to the relief of older cousins everywhere. One of those late era CRT TV&#8217;s was the Toshiba 24AF45 (weighing in at 73 lbs.), and [Steve] took the time to <a href="https://www.youtube.com/watch?v=I15cmwdJwIU" target="_blank">mod it into an incredible retro game machine</a> complete with a RGB SCART video connection.</p>
-<p>To say this CRT had a &#8220;rough ride&#8221; would be a bit of an understatement. The restoration of this set was an uphill battle, from the cosmetic damage to the corner of the frame to the huge gouge in the power cable. In the video below, [Steve] shows some pictures of what condition the screen was in with color warping due to the deflection yoke being out of alignment. Upon opening up the Toshiba set, it was revealed that it was actually an Orion tube on the inside. Further research would yield that Toshiba had an agreement to outsource the manufacturing of their television business to Orion in 2001, and the company announced they would be <a href="https://en.wikipedia.org/wiki/Toshiba" target="_blank">discontinuing tube televisions altogether in 2004</a>. The fact that this particular TV had a manufacture date of February 2005 likely made it part of one of the last batches to exit the assembly line.</p>
-<p>The Toshiba 24AF45 originally came equipped with multiple composite video inputs in both the front and rear of the set in addition to featuring both a superior S-Video and component video connections. Since this television was designed to be sold in the North American market, only RCA jacks were considered for video sources. So in order to give this television the full range of retro video glory, [Steve] installed a SCART connection via a custom PCB with properly attenuated signaling. The mod involves directly wiring into the television&#8217;s on-screen menu display circuitry as to allow the RGB video to take advantage of the clarity of the component video input. Plus since the TV is over twenty years old, [Steve] went the extra mile to re-flow all the solder joints in addition to replacing all the capacitors. After such a thorough restoration, hopefully this CRT has another twenty years or more of classic gaming ahead of it.<br />
-<span id="more-1460015"></span></p>
-<p><iframe loading="lazy" title="Revisiting the Toshiba 24AF45 CRT -  Now with RGB!" width="800" height="450" src="https://www.youtube.com/embed/I15cmwdJwIU?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1460015</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg" medium="image">
-			<media:title type="html">Toshiba CRT RGB Mod 1</media:title>
 		</media:content>
 	</item>
 	</channel>
