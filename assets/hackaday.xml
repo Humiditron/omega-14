@@ -21,9 +21,73 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>Sunset Vibes with a Camper Van Night Light</title>
+		<link>https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/</link>
+					<comments>https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/#respond</comments>
+		
+		<dc:creator><![CDATA[Jeremy Geppert]]></dc:creator>
+		<pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+				<category><![CDATA[Arduino Hacks]]></category>
+		<category><![CDATA[LED Hacks]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[arduino nano]]></category>
+		<category><![CDATA[camper van]]></category>
+		<category><![CDATA[night light]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1460190</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?w=800" class="attachment-large size-large wp-post-image" alt="sunset backlit camper van" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg 1187w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460202" data-permalink="https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/screenshot-2026-12-24-115557/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg" data-orig-size="1187,667" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="sunsetvanlamp-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?w=800" /></div>We love projects that incorporate 3D printing, addressable LEDs, microcontrollers and are open-source. [Sentouka008] has created a beautiful project that is &#8220;farming aura&#8221; as the cool kids might say. This <a href="https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?w=800" class="attachment-large size-large wp-post-image" alt="sunset backlit camper van" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg 1187w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460202" data-permalink="https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/screenshot-2026-12-24-115557/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg" data-orig-size="1187,667" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="sunsetvanlamp-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?w=800" /></div><p>We love projects that incorporate 3D printing, addressable LEDs, microcontrollers and are open-source. [Sentouka008] has created a <a href="https://sentouka008.github.io/camper-van-sunset-lamp/" target="_blank">beautiful project</a> that is &#8220;farming aura&#8221; as the cool kids might say.</p>
+<p>This custom night light includes 7 &#8220;moods&#8221; to include sunset and northern lights depending on what you feel like. It is based on an Arduino Nano and a ring of 35 WS2813B LEDs and uses the open-source FastLED firmware.  Everything is controlled by one button; one click advances the mode, two clicks changes the brightness, three clicks sets a 30 minute sleep timer and holding the button activates and sun set/sun rise mode.</p>
+<p>It even remembers the last mode it was between power cycles by leveraging the EEPROM on the Arduino Nano. This is a nice touch. The project is very accessible and well <a href="https://github.com/Sentouka008/camper-van-sunset-lamp" target="_blank">documented on github</a> if you want to build it.</p>
+<p>There are no shortage of projects for <a href="https://hackaday.com/2011/06/20/turning-spotlights-into-soft-led-nightlights/">low output night time domestic navigation</a>.</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1460190</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg" medium="image">
+			<media:title type="html">sunsetvanlamp-feature</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>WeAreAllScrewed Is the Fallout Simulator You Wish We Didn&#8217;t Need</title>
+		<link>https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/</link>
+					<comments>https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/#comments</comments>
+		
+		<dc:creator><![CDATA[Tyler August]]></dc:creator>
+		<pubDate>Sat, 26 Dec 2026 03:00:00 +0000</pubDate>
+				<category><![CDATA[Games]]></category>
+		<category><![CDATA[browser game]]></category>
+		<category><![CDATA[global thermonuclear war]]></category>
+		<category><![CDATA[simulation]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1459853</guid>
+
+					<description><![CDATA[<div><img width="800" height="398" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png 1874w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?resize=250,124 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?resize=400,199 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?resize=800,398 800w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?resize=1536,764 1536w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1459861" data-permalink="https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/screenshot-2026-12-23-at-11-21-45-we-are-all-screwed-nuclear-fallout-catastrophe-simulator/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png" data-orig-size="1874,932" data-comments-opened="1" data-image-title="Screenshot 2026-12-23 at 11-21-45 We Are All Screwed – Nuclear Fallout &amp;amp; Catastrophe Simulator" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?w=800" /></div>Have you ever wondered what would happen if a nuke went off near you? The math behind calculating the blast damage and fallout is pretty trivial for modern hardware, to <a href="https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="398" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png 1874w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?resize=250,124 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?resize=400,199 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?resize=800,398 800w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?resize=1536,764 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459861" data-permalink="https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/screenshot-2026-12-23-at-11-21-45-we-are-all-screwed-nuclear-fallout-catastrophe-simulator/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png" data-orig-size="1874,932" data-comments-opened="1" data-image-title="Screenshot 2026-12-23 at 11-21-45 We Are All Screwed – Nuclear Fallout &amp;amp; Catastrophe Simulator" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?w=800" /></div><p>Have you ever wondered what would happen if a nuke went off near you? The math behind calculating the blast damage and fallout is pretty trivial for modern hardware, to the point that [Brian McLoughlin] managed to fit <a href="https://weareallscrewed.com" target="_blank">the local-running browser-based catastrophe simulator WeAreAllScrewed</a> in just 2.4 MB &#8212; plus another 0.8 MB to fetch live winds so you know which way to flee.</p>
+<p>You can set off a nuke from a list of American or Russian nuclear weapons anywhere on the map, or let it geolocate a bomb on your house. Since this application runs locally in-browser, that should be private. Unfortunately the strategic exchange simulation is rather limited, only having a handful of targets in the USA and notably not including the absolute pasting Europe would receive in such a conflict. That&#8217;s more to do with the UI limitations: an actual exchange would include thousands of overlapping blasts and fallout plumes, and it&#8217;d be hard to see much on the small mobile screens most people use these days.</p>
+<p>Still, seeing potential fallout plumes with built-in decay curves to help you know when it might be safe to go outside and what sort of shelter you&#8217;d best hide in does have a certain morbid fascination, and WeAreAllScrewed does not limit itself to human-made catastrophes! If you wanted to see where the dust plume from the Yellowstone Supervolcano&#8211; or other major volcanoes&#8211; might go, you can try that here. If you ever wondered what meteors ranging from Tunguska to the Chixulub impactor would do to London, well, that&#8217;s an option too.</p>
+<p>This one might count as a holiday hack for dedicated fans of Weird Al Yankovic, but nobody else. Meanwhile if you spend nights worrying if a nuke has gone off, <a href="https://hackaday.com/2025/06/22/has-a-nuke-gone-off-indicator/">there was a hack for that</a> a while back. If you&#8217;re that <a href="https://hackaday.com/2023/04/06/if-they-fire-the-nukes-will-they-even-work/">if they fire the nukes, they won&#8217;t even work</a>, we can&#8217;t give you much hope on that front&#8211; even a high failure rate is going to end the world as we know it.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/feed/</wfw:commentRss>
+			<slash:comments>7</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1459853</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png" medium="image">
+			<media:title type="html">Screenshot 2026-12-23 at 11-21-45 We Are All Screwed – Nuclear Fallout &#38; Catastrophe Simulator</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>ESP8266 DNS Blocker Makes a Hash of Ads</title>
 		<link>https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/</link>
-					<comments>https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/#respond</comments>
+					<comments>https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/#comments</comments>
 		
 		<dc:creator><![CDATA[Tyler August]]></dc:creator>
 		<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
@@ -33,15 +97,15 @@
 		<category><![CDATA[ESP8266]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1459925</guid>
 
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?resize=400,225 400w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1082715" data-permalink="https://hackaday.com/2026/05/08/the-esp8266-gets-an-os-and-its-familiar/esp8266-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="esp8266-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?w=800" /></div>There&#8217;s a certain sense that everything we used to do on the original Rasbperry Pi can now be accomplished on modern microcontrollers. That apparently holds true for the pi-Hole style <a href="https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?resize=400,225 400w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1082715" data-permalink="https://hackaday.com/2026/05/08/the-esp8266-gets-an-os-and-its-familiar/esp8266-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="esp8266-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?w=800" /></div><p>There&#8217;s a certain sense that everything we used to do on the original Rasbperry Pi can now be accomplished on modern microcontrollers. That apparently holds true for the pi-Hole style DNS ad-blocker, as [M-Abozaid] put together one for the <a href="https://github.com/M-Abozaid/esp32-c3-adblock" target="_blank">ESP32-C3 a while back</a>, that even runs on ESP8266.</p>
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1082715" data-permalink="https://hackaday.com/2026/05/08/the-esp8266-gets-an-os-and-its-familiar/esp8266-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="esp8266-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?w=800" /></div>There&#8217;s a certain sense that everything we used to do on the original Rasbperry Pi can now be accomplished on modern microcontrollers. That apparently holds true for the pi-Hole style <a href="https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1082715" data-permalink="https://hackaday.com/2026/05/08/the-esp8266-gets-an-os-and-its-familiar/esp8266-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="esp8266-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?w=800" /></div><p>There&#8217;s a certain sense that everything we used to do on the original Rasbperry Pi can now be accomplished on modern microcontrollers. That apparently holds true for the pi-Hole style DNS ad-blocker, as [M-Abozaid] put together one for the <a href="https://github.com/M-Abozaid/esp32-c3-adblock" target="_blank">ESP32-C3 a while back</a>, that even runs on ESP8266.</p>
 <p>You might be wondering how the tiny memory of the ESP32-C3 can hold any appreciable number of addresses to perform the lookup necessary for this kind of network-level ad-block&#8211; to say nothing of the 8266. Sure, with an -S3 and the optional PSRAM you could hold a healthy list of strings, but these cheaper chips don&#8217;t do PSRAM. Instead [M-Abozaid] used a clever trick in which the lookup doesn&#8217;t care about URL strings at all: it cares about hashes.</p>
 <p>Specifically, the block-list is stored as 40-bit hashes on the chip&#8217;s flash memory, all sorted, and the chip does a binary search when called. This lets you cram a decently large blocklist onto a tiny microcontroller: a hundred forty thousand domains take about 0.7 MB of flash, and the matching process only uses about 50 kB of RAM, returning a result in around 10 ms. Obviously you&#8217;re not going to be using this on a big institutional network, but for home use, you&#8217;re not likely to ever notice the delay.</p>
 <p>It should not suprize us that Expressif&#8217;s powerful little MCUs can be used like this&#8211; we featured an<a href="https://hackaday.com/2014/11/15/running-a-web-server-on-the-esp8266/"> ESP8266 web server a dozen years back, </a>and plenty of challenging hacks since then, but its still weird to see an MCU in a role some us still have <a href="https://hackaday.com/2025/06/02/what-use-is-an-original-raspberry-pi/">our original Raspberry Pi</a>&#8216;s still trucking away in.</p>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>9</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1459925</post-id>
@@ -66,7 +130,7 @@
 		<category><![CDATA[ornament]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1460259</guid>
 
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?w=800" class="attachment-large size-large wp-post-image" alt="An e-ink ornament on a Christmas tree, enclosed in an aluminum teardrop shape enclosure" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg 1200w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460267" data-permalink="https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/eink_bauble/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg" data-orig-size="1200,675" data-comments-opened="1" data-image-meta="{&quot;title&quot;:&quot;eink_bauble&quot;}" data-image-title="eink_bauble" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?w=800" /></div>[Carl Bugeja] was on the quest to make a Christmas bauble for his wife, an avid bauble collector. What unfolded next on the journey was nothing short of a series <a href="https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/" class="read-more">&#8230;read more</a>]]></description>
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?w=800" class="attachment-large size-large wp-post-image" alt="An e-ink ornament on a Christmas tree, enclosed in an aluminum teardrop shape enclosure" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg 1200w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460267" data-permalink="https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/eink_bauble/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg" data-orig-size="1200,675" data-comments-opened="1" data-image-meta="{&quot;title&quot;:&quot;eink_bauble&quot;}" data-image-title="eink_bauble" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?w=800" /></div>[Carl Bugeja] was on the quest to make a Christmas bauble for his wife, an avid bauble collector. What unfolded next on the journey was nothing short of a series <a href="https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/" class="read-more">&#8230;read more</a>]]></description>
 										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?w=800" class="attachment-large size-large wp-post-image" alt="An e-ink ornament on a Christmas tree, enclosed in an aluminum teardrop shape enclosure" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg 1200w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460267" data-permalink="https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/eink_bauble/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg" data-orig-size="1200,675" data-comments-opened="1" data-image-meta="{&quot;title&quot;:&quot;eink_bauble&quot;}" data-image-title="eink_bauble" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?w=800" /></div><p>[Carl Bugeja] was <a href="https://www.youtube.com/watch?v=Cv4TAnJEOos" target="_blank" rel="noopener" target="_blank">on the quest to make a Christmas bauble</a> for his wife, an avid bauble collector. What unfolded next on the journey was nothing short of a series of miracles to complete and deliver the gift before Christmas.</p>
 <p>The project started with a few requirements: look cool, display photos, and last the entire holiday on one charge. To accomplish this, [Carl Bugeja] selected a six colour round e-ink display, which can display twelve colours through dithering. A custom circuit board contains the display driver, lithium-polymer battery charger, USB-C, an ESP32-C6-Mini, and a cutout for the battery to sit in.</p>
 <p><img loading="lazy" decoding="async" data-attachment-id="1460268" data-permalink="https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/screenshot-2026-12-24-at-9-59-20-pm/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png" data-orig-size="870,850" data-comments-opened="1" data-image-title="Screenshot 2026-12-24 at 9.59.20 PM" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png?w=640" class="size-medium wp-image-1460268 alignright" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png?w=400" alt="Red circuit board in the shape of a circle with a cutout for the battery" width="400" height="391" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png 870w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png?resize=250,244 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png?resize=400,391 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png?resize=640,625 640w" sizes="auto, (max-width: 400px) 100vw, 400px" />The device uses just 97 µA while in sleep mode, waking up every 30 minutes to change the photo. The low power consumption was achieved using two voltage regulators: one for the display and the other for the MCU, which allowed the display to be turned off while in sleep mode.</p>
@@ -114,7 +178,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
+			<slash:comments>5</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460071</post-id>
@@ -150,7 +214,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size/feed/</wfw:commentRss>
-			<slash:comments>7</slash:comments>
+			<slash:comments>8</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460023</post-id>
@@ -182,7 +246,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again/feed/</wfw:commentRss>
-			<slash:comments>15</slash:comments>
+			<slash:comments>17</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1459825</post-id>
@@ -192,68 +256,6 @@
 		</media:content>
 
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/MASS-sections-real.gif" medium="image" />
-	</item>
-		<item>
-		<title>Experimental Demonstration of Electron–Photon Entanglement</title>
-		<link>https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/</link>
-					<comments>https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/#comments</comments>
-		
-		<dc:creator><![CDATA[Maya Posch]]></dc:creator>
-		<pubDate>Fri, 25 Dec 2026 09:00:01 +0000</pubDate>
-				<category><![CDATA[Science]]></category>
-		<category><![CDATA[quantum entanglement]]></category>
-		<category><![CDATA[transmission electron microscope]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1435596</guid>
-
-					<description><![CDATA[In the world of transmission electron microscopy (TEM) beams of electrons are used to image an ultra-thin sample, which allows said sample&#8217;s structures to be captured in incredible levels of <a href="https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<p>In the world of transmission electron microscopy (TEM) beams of electrons are used to image an ultra-thin sample, which allows said sample&#8217;s structures to be captured in incredible levels of detail. There are however a number of limitations to TEMs, including those caused by shot &#8211; also known as Poisson &#8211; noise when reducing the number of electrons to not damage fragile samples. This shot noise reduces the signal-to-noise ratio and correspondingly limits the level of detail for TEMs.</p>
-<p>Recently [Alexander Preimesberger] et al. claim <a href="https://www.nature.com/articles/s41567-026-03506-x" target="_blank">with an article</a> in <em>Nature Physics</em> to have demonstrated electron-photon entanglement which could conceivably circumvent this limitation by bridging the worlds of electron- and photon-based imaging.</p>
-<p>The primary focus of this article is on establishing, using an entanglement witness, that an electron-photon pair has indeed been formed. Where such a pair can be used is in for example using the photon to actually interact with the sample, while the electron in the pair will interact with the sensor to form the TEM image yet without the same SNR issues as traditional TEMs.</p>
-<p>With these most recent findings it would seem that such a feat might be possible, which would open up TEM imaging to entire new categories of samples.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1435596</post-id>	</item>
-		<item>
-		<title>Clamshell iBook G3 Gets Display Upgrade</title>
-		<link>https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/</link>
-					<comments>https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/#comments</comments>
-		
-		<dc:creator><![CDATA[Bryan Cockfield]]></dc:creator>
-		<pubDate>Fri, 25 Dec 2026 06:00:03 +0000</pubDate>
-				<category><![CDATA[Retrocomputing]]></category>
-		<category><![CDATA[apple]]></category>
-		<category><![CDATA[clamshell]]></category>
-		<category><![CDATA[display]]></category>
-		<category><![CDATA[driver]]></category>
-		<category><![CDATA[g3]]></category>
-		<category><![CDATA[ibook]]></category>
-		<category><![CDATA[power pc]]></category>
-		<category><![CDATA[rom]]></category>
-		<category><![CDATA[upgrade]]></category>
-		<category><![CDATA[video]]></category>
-		<category><![CDATA[xga]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1460126</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/ibook-xga-main.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/ibook-xga-main.png 1066w, https://hackaday.com/wp-content/uploads/2026/12/ibook-xga-main.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/ibook-xga-main.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/ibook-xga-main.png?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460136" data-permalink="https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/ibook-xga-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/ibook-xga-main.png" data-orig-size="1066,600" data-comments-opened="1" data-image-title="ibook-xga-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/ibook-xga-main.png?w=800" /></div>Believe it or not, there was a time when consumer electronics from different brands were distinct in design and capability. Unlike the &#8220;black rectangle&#8221; era we&#8217;re currently in, the 90s <a href="https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/ibook-xga-main.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/ibook-xga-main.png 1066w, https://hackaday.com/wp-content/uploads/2026/12/ibook-xga-main.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/ibook-xga-main.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/ibook-xga-main.png?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460136" data-permalink="https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/ibook-xga-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/ibook-xga-main.png" data-orig-size="1066,600" data-comments-opened="1" data-image-title="ibook-xga-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/ibook-xga-main.png?w=800" /></div><p>Believe it or not, there was a time when consumer electronics from different brands were distinct in design and capability. Unlike the &#8220;black rectangle&#8221; era we&#8217;re currently in, the 90s and early 2000s had a lot more color and flair than we&#8217;re used to from phones to laptops to gaming systems. The classic example would be the Game Boy Color or Nintendo 64 and their clear, tinted plastic cases but also the iBooks and iMacs from the era which also had a wide range of color as well as distinctive and unique case shapes. [David] is a fan of the &#8220;clamshell&#8221; iBook from this era <a href="https://davidigreen.com/blog/adding-an-xga-lcd-to-an-ibook-clamshell" target="_blank">but wanted a more modern display instead of the 800&#215;600 screen it shipped with</a>.</p>
-<p>There&#8217;s a lot of hardware shuffling going on in this build. [David] notes that versions of the G3 iBook with Firewire have been able to do this upgrade before now, but his lacks Firewire. On the flip side, these can accept a processor upgrade while the Firewire versions can&#8217;t. Knowing that there are at least some versions of this laptop that allow for a display upgrade was the key to getting this to work, though. He was able to reverse engineer the ROM from working iBooks and figure out which parts control the graphics card, and then build a new ROM for his laptop that allow for the XGA upgrade.</p>
-<p>Of course the build wasn&#8217;t that straightforward. It took him a number of years and a few false starts, including damaging some delicate wiring and going down some trails that didn&#8217;t pay off immediately. The XGA upgrade once it finally started working still took some fiddling to get it just right. For example, there were some kernel panics because the new driver was allocating 16 MB of VRAM when the computer only has a total of 4 MB, and in another situation he had to give the patched driver a 2026 release date so the computer would use the driver in ROM instead of the one on the disk. But in the end there&#8217;s now a working display upgrade for more of these classic, colorful machines, both for OS9 and OSX.</p>
-<p><a href="https://hackaday.com/2026/06/01/restoring-apples-terrible-but-awesome-ibook-laptop/">Even fixing basic things on these computers can be a pain</a>, though, so make sure you prepare yourself if you happen to find yourself thinking about tackling a restoration.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1460126</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/ibook-xga-main.png" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/ibook-xga-main.png" medium="image">
-			<media:title type="html">ibook-xga-main</media:title>
-		</media:content>
 	</item>
 	</channel>
 </rss>
