@@ -13,7 +13,7 @@
 	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
 	<link>https://hackaday.com</link>
 	<description>Fresh hacks every day</description>
-	<lastBuildDate>Sat, 26 Dec 2026 06:42:07 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 26 Dec 2026 06:48:45 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,84 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>Excuse Me While I Boot My Font</title>
+		<link>https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/</link>
+					<comments>https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/#respond</comments>
+		
+		<dc:creator><![CDATA[Al Williams]]></dc:creator>
+		<pubDate>Sat, 26 Dec 2026 18:00:07 +0000</pubDate>
+				<category><![CDATA[Software Hacks]]></category>
+		<category><![CDATA[TrueType]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1460099</guid>
+
+					<description><![CDATA[<div><img width="800" height="252" src="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png 800w, https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?resize=250,79 250w, https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?resize=400,126 400w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460108" data-permalink="https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/fontsh/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png" data-orig-size="800,252" data-comments-opened="1" data-image-title="fontsh" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?w=800" /></div>Want a portable Unix-like OS? You could download Shellvetica, which, as the name suggests, is only a font. As you might expect, there are some limitations. You can&#8217;t type Enter, <a href="https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="252" src="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png 800w, https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?resize=250,79 250w, https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?resize=400,126 400w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460108" data-permalink="https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/fontsh/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png" data-orig-size="800,252" data-comments-opened="1" data-image-title="fontsh" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?w=800" /></div><p>Want a portable Unix-like OS? You could download <a href="https://eieio.games/shellvetica/" target="_blank">Shellvetica</a>, which, as the name suggests, is only a font. As you might expect, there are some limitations. You can&#8217;t type Enter, but a space and a backslash do the trick. Still, you might not have to, as Shellvetica runs things immediately.</p>
+<p>The command list (using help) sounds impressive:</p>
+<pre>$ help
+Shellvetica is a modern, portable, Unix-like 
+operating system that runs in a font using TrueType shaping.
+
+Type $ followed by a command to execute it. To type
+another command, type a space and then \
+
+Available commands:
+alias bash cat cd chmod chown courier cp cut date df 
+echo ed false grep head hostname id ls mail man mkdir
+mv perl ps pwd python python2.7 python3 rm rmdir seq
+shellvetica sort sudo tail touch tr true unalias uname
+uniq uptime vi wc which whoami
+
+</pre>
+<p><span id="more-1460099"></span></p>
+<p>We did a double take at Python, but don&#8217;t get too excited before you try it. Vi is really ed, and a few of the other commands are somewhat limited, too. On the other hand, it is a font, so you have to make a few allowances.</p>
+<p>You can try it in the browser, or download the font and install it. Then just open up a text editor, select the font, and it&#8217;s ready.</p>
+<p>Practical? Nah. Cool? Undeniably. Before you ask if a font can run <em>DOOM</em>, the answer is yes, <a href="https://hackaday.com/2026/04/10/running-doom-on-a-truetype-font/">yes it can</a> (sort of). Want a deep dive into modern font rendering? See how it&#8217;s <a href="https://hackaday.com/2024/01/07/a-journey-through-font-rendering/">done on a hobby OS</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1460099</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png" medium="image">
+			<media:title type="html">fontsh</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>Hiding DOOM Inside a .GIF of DOOM is Pretty Dope</title>
+		<link>https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/</link>
+					<comments>https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/#comments</comments>
+		
+		<dc:creator><![CDATA[Tyler August]]></dc:creator>
+		<pubDate>Sat, 26 Dec 2026 15:00:40 +0000</pubDate>
+				<category><![CDATA[Software Hacks]]></category>
+		<category><![CDATA[doom]]></category>
+		<category><![CDATA[file formats]]></category>
+		<category><![CDATA[GIF]]></category>
+		<category><![CDATA[hidden]]></category>
+		<category><![CDATA[png]]></category>
+		<category><![CDATA[virtual machine]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1460167</guid>
+
+					<description><![CDATA[<div><img width="800" height="475" src="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png 1400w, https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?resize=250,148 250w, https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?resize=400,237 400w, https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?resize=800,475 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460172" data-permalink="https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/dopeos-doom-running/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png" data-orig-size="1400,831" data-comments-opened="1" data-image-title="DopeOS-doom-running" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?w=800" /></div>Once upon a time, bestselling games fit on a floppy disk or two &#8212; now we regularly share images that&#8217;d need half a box of floppies. [ProgrammingAllar] may have been <a href="https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="475" src="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png 1400w, https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?resize=250,148 250w, https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?resize=400,237 400w, https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?resize=800,475 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460172" data-permalink="https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/dopeos-doom-running/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png" data-orig-size="1400,831" data-comments-opened="1" data-image-title="DopeOS-doom-running" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?w=800" /></div><p>Once upon a time, bestselling games fit on a floppy disk or two &#8212; now we regularly share images that&#8217;d need half a box of floppies. [ProgrammingAllar] may have been thinking something similar when he decided to hide <em>DOOM</em> and an entire Linux VM to run it upon i<a href="https://os.allar.lol/" target="_blank">nside of an image file</a>. Two image files, actually; one .GIF and one .PNG.</p>
+<p>The project was <a href="https://www.reddit.com/r/itrunsdoom/comments/1ypvyxk/this_gif_runs_doom/" target="_blank">announced on a Reddit thread</a>, but there are few details aside from the fact that aside from <em>DOOM</em>, the &#8220;Dope OS&#8221; hidden inside of the image files checks its own SHA256 hash &#8212; which is also printed in the image so you can check you&#8217;re not being spoofed.</p>
+<p>Executing an image file is generally something your operating system tries to avoid, so [ProgrammingAllar] is playing with headers to let you rename DopeOS.GIF or DopeOS.PNG files to DopeOS.HTML so you can run this in your browser. That&#8217;s not the only properly-defined file type: rename it as a .ZIP and you have a valid archive you can unpack, or call it a .DMG to mount it on macOS. There&#8217;s more than just <em>DOOM</em> in there, as you can see if you navigate into /bin with the Dope shell.</p>
+<p>We&#8217;ve seen this sort of trickery t<a href="https://hackaday.com/2025/08/08/one-file-six-formats-just-change-the-extension/">hat lets you have formats in one file before</a>,and hiding <a href="https://hackaday.com/2018/11/07/shakespeare-in-a-zip-in-a-rar-hidden-in-an-image-on-twitter/">payloads inside</a> of images <a href="https://hackaday.com/2013/03/31/images-carrying-an-encrypted-data-payload/">isn&#8217;t new either</a>, but putting them together into a 4 MB distribution of <em>DOOM</em> is pretty impressive.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1460167</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png" medium="image">
+			<media:title type="html">DopeOS-doom-running</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>Improving Atari Video Output By Several Decades</title>
 		<link>https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/</link>
 					<comments>https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/#comments</comments>
@@ -38,17 +116,17 @@
 		<category><![CDATA[video]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1460116</guid>
 
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png 1366w, https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460118" data-permalink="https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/2600-tiara-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png" data-orig-size="1366,768" data-comments-opened="1" data-image-title="2600-tiara-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?w=800" /></div>Due to their popularity there are plenty of Atari 2600 systems still around, but connecting them to a modern television, or even one from this century, can be a challenge. <a href="https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png 1366w, https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460118" data-permalink="https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/2600-tiara-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png" data-orig-size="1366,768" data-comments-opened="1" data-image-title="2600-tiara-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?w=800" /></div><p>Due to their popularity there are plenty of Atari 2600 systems still around, but connecting them to a modern television, or even one from this century, can be a challenge. Original 2600s mixed the video and audio into a radio frequency signal that could be patched into TVs of the era, but that analog technology has long since disappeared from modern displays. There are several options like stringing together several stages of adapters or <a href="https://lectronz.com/products/tiara-atari-2600-s-video-and-composite-mod-v2" target="_blank">installing a custom chip that outputs more modern video signals</a>.</p>
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png 1366w, https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460118" data-permalink="https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/2600-tiara-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png" data-orig-size="1366,768" data-comments-opened="1" data-image-title="2600-tiara-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?w=800" /></div>Due to their popularity there are plenty of Atari 2600 systems still around, but connecting them to a modern television, or even one from this century, can be a challenge. <a href="https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png 1366w, https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460118" data-permalink="https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/2600-tiara-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png" data-orig-size="1366,768" data-comments-opened="1" data-image-title="2600-tiara-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?w=800" /></div><p>Due to their popularity there are plenty of Atari 2600 systems still around, but connecting them to a modern television, or even one from this century, can be a challenge. Original 2600s mixed the video and audio into a radio frequency signal that could be patched into TVs of the era, but that analog technology has long since disappeared from modern displays. There are several options like stringing together several stages of adapters or <a href="https://lectronz.com/products/tiara-atari-2600-s-video-and-composite-mod-v2" target="_blank">installing a custom chip that outputs more modern video signals</a>.</p>
 <p>The chip from [TheRetroChannel] is called the TIARA and solders directly to the TIA chip on most of the 2600 consoles. The TIA chip is responsible for creating the analog video signal an unmodified Atari produces (among other things) so this chip intercepts that video signal at the source. The Atari is still a very analog machine though, so the signals the first version of the TIARA sent out often had tiny timing issues that could cause a slight blur of the pixels. This is actually the second version of the TIARA which replaces the high-speed buffer with an edge-triggered flip-flop, which clears up this issue and helps to account for the variability among the TIA chips from console to console.</p>
 <p>With the mod installed, retro gamers won&#8217;t need to figure out how to connect the RF output to a more modern display anymore. Instead, the TIARA generates an analog S-video or composite video signal that can be routed to new connectors installed on the case. For the authentic 2600 experience we might recommend a similarly-aged TV with the ability to receive RF signals, but even at the time this type of system was fairly limited.</p>
 <p>Instead, we might recommend a more in-depth console mod for these Ataris like <a href="https://hackaday.com/2026/10/07/handheld-atari-2600-packs-a-crt/">this handheld 2600 which uses the original hardware from the console</a> and pairs it with a mini CRT too.</p>
 <p><span id="more-1460116"></span></p>
-<p><iframe title="New and improved Atari 2600 S-Video and composite mod - TIARA V2" width="800" height="450" src="https://www.youtube.com/embed/gL0L0qhdQPA?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<p><iframe loading="lazy" title="New and improved Atari 2600 S-Video and composite mod - TIARA V2" width="800" height="450" src="https://www.youtube.com/embed/gL0L0qhdQPA?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
+			<slash:comments>7</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460116</post-id>
@@ -80,7 +158,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
+			<slash:comments>13</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460320</post-id>
@@ -148,7 +226,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/feed/</wfw:commentRss>
-			<slash:comments>12</slash:comments>
+			<slash:comments>19</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1459853</post-id>
@@ -178,86 +256,13 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/feed/</wfw:commentRss>
-			<slash:comments>13</slash:comments>
+			<slash:comments>15</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1459925</post-id>
 		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg" />
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg" medium="image">
 			<media:title type="html">esp8266-featured</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>It’s a Christmas E-ink Bauble Miracle!</title>
-		<link>https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/</link>
-					<comments>https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/#respond</comments>
-		
-		<dc:creator><![CDATA[Erin Kennedy]]></dc:creator>
-		<pubDate>Fri, 25 Dec 2026 21:00:07 +0000</pubDate>
-				<category><![CDATA[Holiday Hacks]]></category>
-		<category><![CDATA[bauble]]></category>
-		<category><![CDATA[christmas]]></category>
-		<category><![CDATA[Christmas decoration]]></category>
-		<category><![CDATA[e-ink]]></category>
-		<category><![CDATA[ESP32]]></category>
-		<category><![CDATA[ornament]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1460259</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?w=800" class="attachment-large size-large wp-post-image" alt="An e-ink ornament on a Christmas tree, enclosed in an aluminum teardrop shape enclosure" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg 1200w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460267" data-permalink="https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/eink_bauble/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg" data-orig-size="1200,675" data-comments-opened="1" data-image-meta="{&quot;title&quot;:&quot;eink_bauble&quot;}" data-image-title="eink_bauble" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?w=800" /></div>[Carl Bugeja] was on the quest to make a Christmas bauble for his wife, an avid bauble collector. What unfolded next on the journey was nothing short of a series <a href="https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?w=800" class="attachment-large size-large wp-post-image" alt="An e-ink ornament on a Christmas tree, enclosed in an aluminum teardrop shape enclosure" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg 1200w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460267" data-permalink="https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/eink_bauble/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg" data-orig-size="1200,675" data-comments-opened="1" data-image-meta="{&quot;title&quot;:&quot;eink_bauble&quot;}" data-image-title="eink_bauble" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?w=800" /></div><p>[Carl Bugeja] was <a href="https://www.youtube.com/watch?v=Cv4TAnJEOos" target="_blank" rel="noopener" target="_blank">on the quest to make a Christmas bauble</a> for his wife, an avid bauble collector. What unfolded next on the journey was nothing short of a series of miracles to complete and deliver the gift before Christmas.</p>
-<p>The project started with a few requirements: look cool, display photos, and last the entire holiday on one charge. To accomplish this, [Carl Bugeja] selected a six colour round e-ink display, which can display twelve colours through dithering. A custom circuit board contains the display driver, lithium-polymer battery charger, USB-C, an ESP32-C6-Mini, and a cutout for the battery to sit in.</p>
-<p><img loading="lazy" decoding="async" data-attachment-id="1460268" data-permalink="https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/screenshot-2026-12-24-at-9-59-20-pm/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png" data-orig-size="870,850" data-comments-opened="1" data-image-title="Screenshot 2026-12-24 at 9.59.20 PM" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png?w=640" class="size-medium wp-image-1460268 alignright" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png?w=400" alt="Red circuit board in the shape of a circle with a cutout for the battery" width="400" height="391" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png 870w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png?resize=250,244 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png?resize=400,391 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png?resize=640,625 640w" sizes="auto, (max-width: 400px) 100vw, 400px" />The device uses just 97 µA while in sleep mode, waking up every 30 minutes to change the photo. The low power consumption was achieved using two voltage regulators: one for the display and the other for the MCU, which allowed the display to be turned off while in sleep mode.</p>
-<p>A teardrop shaped bezel with a transparent lens forms the enclosure, milled from anodized aluminum (with a holly laser-engraved onto it, too). The tolerances of the milled enclosure were different from the 3D printed prototype, and ended up shattering the display. Thankfully, [Carl] had a spare.</p>
-<p>With only three days remaining, a new revision of the circuit board arrived. Upon enclosing it, the display shattered again, this time due to the small addition of height from the solder on the standoffs.</p>
-<p>Time for a miracle, with only one display left. [Carl] added a 3D printed spacer, and assembled both halves with glue. With much anticipation, it all worked! The gift was delivered with a few hours remaining, and received as one of the best baubles. Mission accomplished!</p>
-<p>In the spirit of down to the wire Christmas ornaments, <a href="https://hackaday.com/2021/12/16/christmas-lithophanes-make-neat-decorations/">you might consider making your own 3D printed lithopanes</a>.</p>
-<p><span id="more-1460259"></span></p>
-<p><iframe loading="lazy" title="I Put a Full-Color E-Ink Screen in a Christmas Bauble" width="800" height="450" src="https://www.youtube.com/embed/Cv4TAnJEOos?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1460259</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg" medium="image">
-			<media:title type="html">eink_bauble</media:title>
-		</media:content>
-
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png?w=400" medium="image">
-			<media:title type="html">Red circuit board in the shape of a circle with a cutout for the battery</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>The Curiosity Rover Becomes Longest Operating Mars Surface Mission</title>
-		<link>https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/</link>
-					<comments>https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/#comments</comments>
-		
-		<dc:creator><![CDATA[Maya Posch]]></dc:creator>
-		<pubDate>Fri, 25 Dec 2026 18:00:25 +0000</pubDate>
-				<category><![CDATA[Space]]></category>
-		<category><![CDATA[Curiosity]]></category>
-		<category><![CDATA[curiosity rover]]></category>
-		<category><![CDATA[mars]]></category>
-		<category><![CDATA[mars rover]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1460071</guid>
-
-					<description><![CDATA[<div><img width="800" height="428" src="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg 1065w, https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?resize=250,134 250w, https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?resize=400,214 400w, https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?resize=800,428 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460090" data-permalink="https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/mars_curiosity_rover_nasa/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg" data-orig-size="1065,570" data-comments-opened="1" data-image-title="mars_curiosity_rover_nasa" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?w=800" /></div>Although the Perseverance rover has stolen much of the limelight the past years as it trundled over the surface of Mars alongside its Ingenuity helicopter buddy, the Curiosity rover is still going strong <a href="https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="428" src="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg 1065w, https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?resize=250,134 250w, https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?resize=400,214 400w, https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?resize=800,428 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460090" data-permalink="https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/mars_curiosity_rover_nasa/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg" data-orig-size="1065,570" data-comments-opened="1" data-image-title="mars_curiosity_rover_nasa" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?w=800" /></div><p>Although the <em>Perseverance</em> rover has stolen much of the limelight the past years as it trundled over the surface of Mars alongside its <em>Ingenuity</em> helicopter buddy, the <em>Curiosity</em> rover is still going strong since it landed on Aeolis Palus inside the Gale crater on August 6 of 2012. The car-sized rover is still going strong today, which allowed it to break the record for longest operating surface mission on Mars, an event <a href="https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/" target="_blank">marked by NASA with a <em>Curiosity</em> rover selfie</a>.</p>
-<p>The previous record was held by <em>Opportunity</em>, a much smaller (185 kg vs 899 kg) and solar-powered rover that used to scurry around on Mars along with its sibling <em>Spirit</em> until <a href="https://hackaday.com/2018/08/28/martian-dust-storm-may-spell-doom-for-rover/">increasing dust cover</a> on the solar panels along with potential other issues led to us saying farewell to <em>Opportunity</em> in early 2019 when it ceased to respond, an incredible 5,111 sols into its 90 sols mission.</p>
-<p>With <em>Curiosity</em> now well past this count, and powered by a <a href="https://hackaday.com/2023/05/03/nasas-voyager-space-probes-reserve-power-and-the-intricacies-of-rtg-based-power-systems/">radio-isotope generator</a> (RTG) that also keeps its electronics toasty warm during the cold Martian nights, it would seem that this rover is well-equipped as it heads into new territory. Without solar panels to get covered, its lifespan is mostly limited by its multi-mission RTG (MMRTG), which still produces about 100 Watt of the original 110 Watt after passing its minimum rated lifespan at 14 years.</p>
-<p>So far the biggest problem that the rover had to struggle with was a rapid degradation of its wheels, which was addressed by a <a href="https://hackaday.com/2023/05/02/nasas-curiosity-mars-rover-gets-a-major-software-upgrade/">major 2023 firmware update</a> that reduces the amount of steering that the rover has to perform. Overall we&#8217;re fortunate to have <em>Curiosity</em> and its sibling <em>Perseverance</em> on Mars to do not just scientific exploration, but also to <a href="https://hackaday.com/2024/12/02/exploring-the-sounds-and-sights-of-alien-worlds/">record the sounds of Mars</a> in lieu of us Earth-bound humans.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/feed/</wfw:commentRss>
-			<slash:comments>6</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1460071</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg" medium="image">
-			<media:title type="html">mars_curiosity_rover_nasa</media:title>
 		</media:content>
 	</item>
 	</channel>
