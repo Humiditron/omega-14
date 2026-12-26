@@ -13,7 +13,7 @@
 	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
 	<link>https://hackaday.com</link>
 	<description>Fresh hacks every day</description>
-	<lastBuildDate>Sat, 26 Dec 2026 06:48:45 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 26 Dec 2026 14:51:33 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,9 +21,44 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>Open Source, Modern Vehicle Tracking</title>
+		<link>https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/</link>
+					<comments>https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/#comments</comments>
+		
+		<dc:creator><![CDATA[Bryan Cockfield]]></dc:creator>
+		<pubDate>Sat, 26 Dec 2026 21:00:22 +0000</pubDate>
+				<category><![CDATA[Radio Hacks]]></category>
+		<category><![CDATA[cell]]></category>
+		<category><![CDATA[gnss]]></category>
+		<category><![CDATA[gps]]></category>
+		<category><![CDATA[LTE]]></category>
+		<category><![CDATA[nordic]]></category>
+		<category><![CDATA[nrf9151]]></category>
+		<category><![CDATA[SoC]]></category>
+		<category><![CDATA[tracker]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1460140</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png 1422w, https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460164" data-permalink="https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/lodestar-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png" data-orig-size="1422,800" data-comments-opened="1" data-image-title="lodestar-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png?w=800" /></div>The ESP32 first released around a decade ago, unleashing an avalanche of low-power, wireless-enabled hacks and projects that would have been expensive, complicated, or impractical without such a microcontroller. But, <a href="https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png 1422w, https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460164" data-permalink="https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/lodestar-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png" data-orig-size="1422,800" data-comments-opened="1" data-image-title="lodestar-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png?w=800" /></div><p>The ESP32 first released around a decade ago, unleashing an avalanche of low-power, wireless-enabled hacks and projects that would have been expensive, complicated, or impractical without such a microcontroller. But, as we&#8217;ve noted, that chip is a decade old now and while it still has its uses, there are plenty of ways to improve with modern technology. Nordic has produced a number of very low-power RF systems-on-chip lately that has taken over especially in things like LoRa or Meshtastic, <a href="https://l0destar.com/" target="_blank">and the l0destar project brings this technology to vehicle trackers</a>.</p>
+<p>The creators of this system had two main goals in mind for this project. The first was to have it use as little power as possible, and the second was to make it relatively easy to build at home for most of the people out there who would attempt to build something like this on their own in the first place. On the first point, the use of Nordic nRF9151 modules means that the system uses less than 0.2 milliwatts when sleeping. It uses a GNSS for resolving its position and also includes an LTE radio to send that information to the user.</p>
+<p>For those looking to build one or to get inspiration for builds with similar capabilities, the source code for it is also available on the <a href="https://github.com/m4rkw/l0destar" target="_blank">project&#8217;s GitHub page</a>. There&#8217;s also a <a href="https://www.youtube.com/@l0destar-uk" target="_blank">YouTube channel</a> showing some of the assembly and troubleshooting. For someone looking to do something like remotely monitor an RV or trailer this could be very useful since the power draw is so low. For context, <a href="https://hackaday.com/2017/05/19/a-simple-diy-gps-tracker/">this project would have been the low-power standard from about a decade ago</a> and, as is noted in that article, a decade before that a GPS tracker with these capabilities would cost an arm and a leg.</p>
+<p>Thanks to [David] for the tip!</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1460140</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png" medium="image">
+			<media:title type="html">lodestar-main</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>Excuse Me While I Boot My Font</title>
 		<link>https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/</link>
-					<comments>https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/#respond</comments>
+					<comments>https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/#comments</comments>
 		
 		<dc:creator><![CDATA[Al Williams]]></dc:creator>
 		<pubDate>Sat, 26 Dec 2026 18:00:07 +0000</pubDate>
@@ -31,8 +66,8 @@
 		<category><![CDATA[TrueType]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1460099</guid>
 
-					<description><![CDATA[<div><img width="800" height="252" src="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png 800w, https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?resize=250,79 250w, https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?resize=400,126 400w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460108" data-permalink="https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/fontsh/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png" data-orig-size="800,252" data-comments-opened="1" data-image-title="fontsh" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?w=800" /></div>Want a portable Unix-like OS? You could download Shellvetica, which, as the name suggests, is only a font. As you might expect, there are some limitations. You can&#8217;t type Enter, <a href="https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="252" src="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png 800w, https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?resize=250,79 250w, https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?resize=400,126 400w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460108" data-permalink="https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/fontsh/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png" data-orig-size="800,252" data-comments-opened="1" data-image-title="fontsh" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?w=800" /></div><p>Want a portable Unix-like OS? You could download <a href="https://eieio.games/shellvetica/" target="_blank">Shellvetica</a>, which, as the name suggests, is only a font. As you might expect, there are some limitations. You can&#8217;t type Enter, but a space and a backslash do the trick. Still, you might not have to, as Shellvetica runs things immediately.</p>
+					<description><![CDATA[<div><img width="800" height="252" src="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png 800w, https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?resize=250,79 250w, https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?resize=400,126 400w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460108" data-permalink="https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/fontsh/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png" data-orig-size="800,252" data-comments-opened="1" data-image-title="fontsh" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?w=800" /></div>Want a portable Unix-like OS? You could download Shellvetica, which, as the name suggests, is only a font. As you might expect, there are some limitations. You can&#8217;t type Enter, <a href="https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="252" src="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png 800w, https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?resize=250,79 250w, https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?resize=400,126 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460108" data-permalink="https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/fontsh/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png" data-orig-size="800,252" data-comments-opened="1" data-image-title="fontsh" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?w=800" /></div><p>Want a portable Unix-like OS? You could download <a href="https://eieio.games/shellvetica/" target="_blank">Shellvetica</a>, which, as the name suggests, is only a font. As you might expect, there are some limitations. You can&#8217;t type Enter, but a space and a backslash do the trick. Still, you might not have to, as Shellvetica runs things immediately.</p>
 <p>The command list (using help) sounds impressive:</p>
 <pre>$ help
 Shellvetica is a modern, portable, Unix-like 
@@ -56,7 +91,7 @@ uniq uptime vi wc which whoami
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460099</post-id>
@@ -81,7 +116,7 @@ uniq uptime vi wc which whoami
 		<category><![CDATA[virtual machine]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1460167</guid>
 
-					<description><![CDATA[<div><img width="800" height="475" src="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png 1400w, https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?resize=250,148 250w, https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?resize=400,237 400w, https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?resize=800,475 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460172" data-permalink="https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/dopeos-doom-running/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png" data-orig-size="1400,831" data-comments-opened="1" data-image-title="DopeOS-doom-running" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?w=800" /></div>Once upon a time, bestselling games fit on a floppy disk or two &#8212; now we regularly share images that&#8217;d need half a box of floppies. [ProgrammingAllar] may have been <a href="https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/" class="read-more">&#8230;read more</a>]]></description>
+					<description><![CDATA[<div><img width="800" height="475" src="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png 1400w, https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?resize=250,148 250w, https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?resize=400,237 400w, https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?resize=800,475 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460172" data-permalink="https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/dopeos-doom-running/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png" data-orig-size="1400,831" data-comments-opened="1" data-image-title="DopeOS-doom-running" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?w=800" /></div>Once upon a time, bestselling games fit on a floppy disk or two &#8212; now we regularly share images that&#8217;d need half a box of floppies. [ProgrammingAllar] may have been <a href="https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/" class="read-more">&#8230;read more</a>]]></description>
 										<content:encoded><![CDATA[<div><img width="800" height="475" src="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png 1400w, https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?resize=250,148 250w, https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?resize=400,237 400w, https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?resize=800,475 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460172" data-permalink="https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/dopeos-doom-running/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png" data-orig-size="1400,831" data-comments-opened="1" data-image-title="DopeOS-doom-running" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?w=800" /></div><p>Once upon a time, bestselling games fit on a floppy disk or two &#8212; now we regularly share images that&#8217;d need half a box of floppies. [ProgrammingAllar] may have been thinking something similar when he decided to hide <em>DOOM</em> and an entire Linux VM to run it upon i<a href="https://os.allar.lol/" target="_blank">nside of an image file</a>. Two image files, actually; one .GIF and one .PNG.</p>
 <p>The project was <a href="https://www.reddit.com/r/itrunsdoom/comments/1ypvyxk/this_gif_runs_doom/" target="_blank">announced on a Reddit thread</a>, but there are few details aside from the fact that aside from <em>DOOM</em>, the &#8220;Dope OS&#8221; hidden inside of the image files checks its own SHA256 hash &#8212; which is also printed in the image so you can check you&#8217;re not being spoofed.</p>
 <p>Executing an image file is generally something your operating system tries to avoid, so [ProgrammingAllar] is playing with headers to let you rename DopeOS.GIF or DopeOS.PNG files to DopeOS.HTML so you can run this in your browser. That&#8217;s not the only properly-defined file type: rename it as a .ZIP and you have a valid archive you can unpack, or call it a .DMG to mount it on macOS. There&#8217;s more than just <em>DOOM</em> in there, as you can see if you navigate into /bin with the Dope shell.</p>
@@ -126,7 +161,7 @@ uniq uptime vi wc which whoami
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/feed/</wfw:commentRss>
-			<slash:comments>7</slash:comments>
+			<slash:comments>8</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460116</post-id>
@@ -158,7 +193,7 @@ uniq uptime vi wc which whoami
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/feed/</wfw:commentRss>
-			<slash:comments>13</slash:comments>
+			<slash:comments>18</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460320</post-id>
@@ -226,43 +261,13 @@ uniq uptime vi wc which whoami
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/feed/</wfw:commentRss>
-			<slash:comments>19</slash:comments>
+			<slash:comments>20</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1459853</post-id>
 		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png" />
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png" medium="image">
 			<media:title type="html">Screenshot 2026-12-23 at 11-21-45 We Are All Screwed – Nuclear Fallout &#38; Catastrophe Simulator</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>ESP8266 DNS Blocker Makes a Hash of Ads</title>
-		<link>https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/</link>
-					<comments>https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/#comments</comments>
-		
-		<dc:creator><![CDATA[Tyler August]]></dc:creator>
-		<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-				<category><![CDATA[Network Hacks]]></category>
-		<category><![CDATA[ad blocking]]></category>
-		<category><![CDATA[esp32-C3]]></category>
-		<category><![CDATA[ESP8266]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1459925</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1082715" data-permalink="https://hackaday.com/2026/05/08/the-esp8266-gets-an-os-and-its-familiar/esp8266-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="esp8266-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?w=800" /></div>There&#8217;s a certain sense that everything we used to do on the original Rasbperry Pi can now be accomplished on modern microcontrollers. That apparently holds true for the pi-Hole style <a href="https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1082715" data-permalink="https://hackaday.com/2026/05/08/the-esp8266-gets-an-os-and-its-familiar/esp8266-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="esp8266-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?w=800" /></div><p>There&#8217;s a certain sense that everything we used to do on the original Rasbperry Pi can now be accomplished on modern microcontrollers. That apparently holds true for the pi-Hole style DNS ad-blocker, as [M-Abozaid] put together one for the <a href="https://github.com/M-Abozaid/esp32-c3-adblock" target="_blank">ESP32-C3 a while back</a>, that even runs on ESP8266.</p>
-<p>You might be wondering how the tiny memory of the ESP32-C3 can hold any appreciable number of addresses to perform the lookup necessary for this kind of network-level ad-block&#8211; to say nothing of the 8266. Sure, with an -S3 and the optional PSRAM you could hold a healthy list of strings, but these cheaper chips don&#8217;t do PSRAM. Instead [M-Abozaid] used a clever trick in which the lookup doesn&#8217;t care about URL strings at all: it cares about hashes.</p>
-<p>Specifically, the block-list is stored as 40-bit hashes on the chip&#8217;s flash memory, all sorted, and the chip does a binary search when called. This lets you cram a decently large blocklist onto a tiny microcontroller: a hundred forty thousand domains take about 0.7 MB of flash, and the matching process only uses about 50 kB of RAM, returning a result in around 10 ms. Obviously you&#8217;re not going to be using this on a big institutional network, but for home use, you&#8217;re not likely to ever notice the delay.</p>
-<p>It should not suprize us that Expressif&#8217;s powerful little MCUs can be used like this&#8211; we featured an<a href="https://hackaday.com/2014/11/15/running-a-web-server-on-the-esp8266/"> ESP8266 web server a dozen years back, </a>and plenty of challenging hacks since then, but its still weird to see an MCU in a role some us still have <a href="https://hackaday.com/2025/06/02/what-use-is-an-original-raspberry-pi/">our original Raspberry Pi</a>&#8216;s still trucking away in.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/feed/</wfw:commentRss>
-			<slash:comments>15</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1459925</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg" medium="image">
-			<media:title type="html">esp8266-featured</media:title>
 		</media:content>
 	</item>
 	</channel>
