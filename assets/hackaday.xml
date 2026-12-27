@@ -21,6 +21,37 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>How Computers Align 3D Scans With Iterative Closest Point</title>
+		<link>https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/</link>
+					<comments>https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/#respond</comments>
+		
+		<dc:creator><![CDATA[Maya Posch]]></dc:creator>
+		<pubDate>Sun, 27 Dec 2026 18:00:20 +0000</pubDate>
+				<category><![CDATA[Science]]></category>
+		<category><![CDATA[3d scanning]]></category>
+		<category><![CDATA[iterative closest point]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1435863</guid>
+
+					<description><![CDATA[<div><img width="800" height="423" src="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg 1233w, https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?resize=250,132 250w, https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?resize=400,212 400w, https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?resize=800,423 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460339" data-permalink="https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/iterative_closest_point_the_synthetic_mind_youtube/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg" data-orig-size="1233,652" data-comments-opened="1" data-image-title="iterative_closest_point_the_synthetic_mind_youtube" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?w=800" /></div>When you have multiple scans that you wish to stitch together into a single 2D or 3D scan you have to somehow align these scans with each other. A common <a href="https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="423" src="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg 1233w, https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?resize=250,132 250w, https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?resize=400,212 400w, https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?resize=800,423 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460339" data-permalink="https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/iterative_closest_point_the_synthetic_mind_youtube/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg" data-orig-size="1233,652" data-comments-opened="1" data-image-title="iterative_closest_point_the_synthetic_mind_youtube" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?w=800" /></div><p>When you have multiple scans that you wish to stitch together into a single 2D or 3D scan you have to somehow align these scans with each other. A common algorithm here is the iterative closest point (ICP) algorithm, which can align two point clouds by making one into a reference that the second point cloud is then matched to. This algorithm is detailed in <a href="https://www.youtube.com/watch?v=ErvWXg_UowU" target="_blank">a recent video</a> on the [The Synthetic Mind] channel.</p>
+<p>For 3D scans this matching process involves figuring out what rotations and translations are required to achieve this match, working from a limited number of points until all points in the point cloud have been matched, which is a rather arduous process in which there are many ways to get lost in the weeds, or points.</p>
+<p>In addition to making the creation of a functional mesh from multiple 3D scans work, <a href="https://en.wikipedia.org/wiki/Iterative_closest_point" target="_blank">ICP</a> also sees use with computer vision as in e.g. self-driving vehicles when it scans its environment, as well as surgical applications. What&#8217;s essential here is to have a solid reference point to start from, as blindly trying to match points in the two clouds would be a very tedious operation. Additional data such as motion vectors can also be used here.</p>
+<p>The need to associate cloud points is a big part of why even <a href="https://hackaday.com/2026/12/21/hobbyist-level-3d-scanning-and-the-curse-of-learning-curves/">hobbyist-level 3D scanning</a> often requires markers as a way to associate different point clouds, as well as significant overlap between each scan. Even when you&#8217;re not using a laser but photogrammetry, the resulting point cloud still has be matched with the other scans, or photos.</p>
+<p><span id="more-1435863"></span></p>
+<p><iframe title="How Computers Actually Align 3D Scans" width="800" height="450" src="https://www.youtube.com/embed/ErvWXg_UowU?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1435863</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg" medium="image">
+			<media:title type="html">iterative_closest_point_the_synthetic_mind_youtube</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>Building a Rover to Explore a Collapsed Tunnel</title>
 		<link>https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/</link>
 					<comments>https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/#comments</comments>
@@ -33,16 +64,16 @@
 		<category><![CDATA[tunnel]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1460131</guid>
 
-					<description><![CDATA[<div><img width="800" height="332" src="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?w=800" class="attachment-large size-large wp-post-image" alt="tunnel entrances in the forest" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg 3372w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=250,104 250w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=400,166 400w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=800,332 800w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=1536,638 1536w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=2048,850 2048w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460150" data-permalink="https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/krakowtunnel/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg" data-orig-size="3372,1400" data-comments-opened="1" data-image-title="krakowtunnel-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?w=800" /></div>Frank Borman, Commander of the Apollo 8 Mission, is quoted as saying, &#8220;Exploration is really the essence of the human spirit&#8220;. There are plenty of exploration opportunities in your own <a href="https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="332" src="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?w=800" class="attachment-large size-large wp-post-image" alt="tunnel entrances in the forest" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg 3372w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=250,104 250w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=400,166 400w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=800,332 800w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=1536,638 1536w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=2048,850 2048w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460150" data-permalink="https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/krakowtunnel/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg" data-orig-size="3372,1400" data-comments-opened="1" data-image-title="krakowtunnel-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?w=800" /></div><p>Frank Borman, Commander of the Apollo 8 Mission, is quoted as saying, &#8220;<em>Exploration is really the essence of the human spirit</em>&#8220;. There are plenty of exploration opportunities in your own &#8220;backyard&#8221;, and [CptYaszczur] proved this with his son in a forest near the Kraków Fortress in Poland.</p>
+					<description><![CDATA[<div><img width="800" height="332" src="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?w=800" class="attachment-large size-large wp-post-image" alt="tunnel entrances in the forest" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg 3372w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=250,104 250w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=400,166 400w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=800,332 800w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=1536,638 1536w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=2048,850 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460150" data-permalink="https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/krakowtunnel/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg" data-orig-size="3372,1400" data-comments-opened="1" data-image-title="krakowtunnel-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?w=800" /></div>Frank Borman, Commander of the Apollo 8 Mission, is quoted as saying, &#8220;Exploration is really the essence of the human spirit&#8220;. There are plenty of exploration opportunities in your own <a href="https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="332" src="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?w=800" class="attachment-large size-large wp-post-image" alt="tunnel entrances in the forest" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg 3372w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=250,104 250w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=400,166 400w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=800,332 800w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=1536,638 1536w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=2048,850 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460150" data-permalink="https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/krakowtunnel/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg" data-orig-size="3372,1400" data-comments-opened="1" data-image-title="krakowtunnel-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?w=800" /></div><p>Frank Borman, Commander of the Apollo 8 Mission, is quoted as saying, &#8220;<em>Exploration is really the essence of the human spirit</em>&#8220;. There are plenty of exploration opportunities in your own &#8220;backyard&#8221;, and [CptYaszczur] proved this with his son in a forest near the Kraków Fortress in Poland.</p>
 <p>They <a href="https://hackaday.io/project/207877" target="_blank">built a rover to explore an unsafe partially collapsed tunnel</a> likely over 100 years old. Rather than building from scratch, they started with a 3D printed tracked robot platform and customized it to their mission. The project justified the purchase of a 3D printer and utilized components from his growing junk pile. For the command and control signal path an Ethernet cable was used. This proved handy during the recovery part of the mission. As a bonus they even created a photogrammetry reconstruction of the tunnel.</p>
 <p>Do you have some exploring to do? Maybe it&#8217;s time to <a href="https://hackaday.com/2023/09/16/open-source-rover-gets-an-update-for-easier-building/">grab an open source rover design</a> and get out there!</p>
 <p><span id="more-1460131"></span></p>
-<p><iframe title="I built a rover to find out what&amp;apos;s inside a 100-year-old tunnel" width="800" height="450" src="https://www.youtube.com/embed/5FAF1ir7-8M?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<p><iframe loading="lazy" title="I built a rover to find out what&amp;apos;s inside a 100-year-old tunnel" width="800" height="450" src="https://www.youtube.com/embed/5FAF1ir7-8M?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
+			<slash:comments>9</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460131</post-id>
@@ -76,7 +107,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/27/overbuilding-a-tape-dispenser-with-hand-tools/feed/</wfw:commentRss>
-			<slash:comments>6</slash:comments>
+			<slash:comments>9</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460240</post-id>
@@ -106,7 +137,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
+			<slash:comments>4</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460716</post-id>
@@ -139,7 +170,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/feed/</wfw:commentRss>
-			<slash:comments>7</slash:comments>
+			<slash:comments>11</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460485</post-id>
@@ -179,7 +210,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/feed/</wfw:commentRss>
-			<slash:comments>7</slash:comments>
+			<slash:comments>9</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460653</post-id>
@@ -224,41 +255,6 @@
 		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg" />
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg" medium="image">
 			<media:title type="html">vapemetronome-feature</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Open Source, Modern Vehicle Tracking</title>
-		<link>https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/</link>
-					<comments>https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/#comments</comments>
-		
-		<dc:creator><![CDATA[Bryan Cockfield]]></dc:creator>
-		<pubDate>Sat, 26 Dec 2026 21:00:22 +0000</pubDate>
-				<category><![CDATA[Radio Hacks]]></category>
-		<category><![CDATA[cell]]></category>
-		<category><![CDATA[gnss]]></category>
-		<category><![CDATA[gps]]></category>
-		<category><![CDATA[LTE]]></category>
-		<category><![CDATA[nordic]]></category>
-		<category><![CDATA[nrf9151]]></category>
-		<category><![CDATA[SoC]]></category>
-		<category><![CDATA[tracker]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1460140</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png 1422w, https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460164" data-permalink="https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/lodestar-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png" data-orig-size="1422,800" data-comments-opened="1" data-image-title="lodestar-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png?w=800" /></div>The ESP32 first released around a decade ago, unleashing an avalanche of low-power, wireless-enabled hacks and projects that would have been expensive, complicated, or impractical without such a microcontroller. But, <a href="https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png 1422w, https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460164" data-permalink="https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/lodestar-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png" data-orig-size="1422,800" data-comments-opened="1" data-image-title="lodestar-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png?w=800" /></div><p>The ESP32 first released around a decade ago, unleashing an avalanche of low-power, wireless-enabled hacks and projects that would have been expensive, complicated, or impractical without such a microcontroller. But, as we&#8217;ve noted, that chip is a decade old now and while it still has its uses, there are plenty of ways to improve with modern technology. Nordic has produced a number of very low-power RF systems-on-chip lately that has taken over especially in things like LoRa or Meshtastic, <a href="https://l0destar.com/" target="_blank">and the l0destar project brings this technology to vehicle trackers</a>.</p>
-<p>The creators of this system had two main goals in mind for this project. The first was to have it use as little power as possible, and the second was to make it relatively easy to build at home for most of the people out there who would attempt to build something like this on their own in the first place. On the first point, the use of Nordic nRF9151 modules means that the system uses less than 0.2 milliwatts when sleeping. It uses a GNSS for resolving its position and also includes an LTE radio to send that information to the user.</p>
-<p>For those looking to build one or to get inspiration for builds with similar capabilities, the source code for it is also available on the <a href="https://github.com/m4rkw/l0destar" target="_blank">project&#8217;s GitHub page</a>. There&#8217;s also a <a href="https://www.youtube.com/@l0destar-uk" target="_blank">YouTube channel</a> showing some of the assembly and troubleshooting. For someone looking to do something like remotely monitor an RV or trailer this could be very useful since the power draw is so low. For context, <a href="https://hackaday.com/2017/05/19/a-simple-diy-gps-tracker/">this project would have been the low-power standard from about a decade ago</a> and, as is noted in that article, a decade before that a GPS tracker with these capabilities would cost an arm and a leg.</p>
-<p>Thanks to [David] for the tip!</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/feed/</wfw:commentRss>
-			<slash:comments>57</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1460140</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png" medium="image">
-			<media:title type="html">lodestar-main</media:title>
 		</media:content>
 	</item>
 	</channel>
