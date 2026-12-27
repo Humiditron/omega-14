@@ -13,7 +13,7 @@
 	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
 	<link>https://hackaday.com</link>
 	<description>Fresh hacks every day</description>
-	<lastBuildDate>Sat, 26 Dec 2026 15:44:04 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 26 Dec 2026 16:28:19 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,81 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>Portable 64 is Getting Real Hardware</title>
+		<link>https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/</link>
+					<comments>https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/#comments</comments>
+		
+		<dc:creator><![CDATA[Jeremy Geppert]]></dc:creator>
+		<pubDate>Sun, 27 Dec 2026 06:00:29 +0000</pubDate>
+				<category><![CDATA[computer hacks]]></category>
+		<category><![CDATA[laptops hacks]]></category>
+		<category><![CDATA[Retrocomputing]]></category>
+		<category><![CDATA[c64 laptop]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1460485</guid>
+
+					<description><![CDATA[<div><img width="625" height="625" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?w=625" class="attachment-large size-large wp-post-image" alt="person carrying a portable c64" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg 680w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?resize=250,250 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?resize=400,400 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?resize=625,625 625w" sizes="(max-width: 625px) 100vw, 625px" data-attachment-id="1460499" data-permalink="https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/screenshot-2026-12-25-151847-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg" data-orig-size="680,680" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="portable64-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?w=625" /></div>About a year ago [Kevin Noki] built what he envisioned a laptop version of a Commodore 64 (Portable 64) might have looked like back in the 1980s. Since it needed <a href="https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="625" height="625" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?w=625" class="attachment-large size-large wp-post-image" alt="person carrying a portable c64" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg 680w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?resize=250,250 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?resize=400,400 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?resize=625,625 625w" sizes="(max-width: 625px) 100vw, 625px" data-attachment-id="1460499" data-permalink="https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/screenshot-2026-12-25-151847-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg" data-orig-size="680,680" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="portable64-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?w=625" /></div><p>About a year ago [Kevin Noki] built what he envisioned a laptop version of a Commodore 64 (Portable 64) might have looked like back in the 1980s. Since it needed to run on portable power, using a Raspberry Pi made a lot of sense and of course emulation of the Commodore 64. He received a ton of positive feedback on the original design and it is on display in the Computer Museum Cologne. He is now <a href="https://www.youtube.com/watch?v=aD8qVpBIjtw" target="_blank">revisiting the project</a> to build it around real vintage Commodore 64 hardware.</p>
+<p>He first procures and restores a C64 mainboard and keyboard. Then he starts tackling the multiple voltage appetite that makes powering it from a portable power bank a challenge. Spoiler Alert: There was smoke. At least he won&#8217;t need to build the keyboard and keys from scratch this time. He hints at this being a design the rest of us will be able to build ourselves. We will be following this project closely and can&#8217;t wait to see the final result.</p>
+<p>If you missed this <a href="https://hackaday.com/2025/12/15/building-a-commodore-64-laptop/">first version of the project</a> it is worth checking out the full build process.</p>
+<p><span id="more-1460485"></span></p>
+<p><iframe title="The Portable 64 Is Getting REAL Hardware! – Part 1" width="800" height="450" src="https://www.youtube.com/embed/aD8qVpBIjtw?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1460485</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg" medium="image">
+			<media:title type="html">portable64-feature</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>Almighty Magnet Leads The Field</title>
+		<link>https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/</link>
+					<comments>https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/#comments</comments>
+		
+		<dc:creator><![CDATA[Vik Olliver]]></dc:creator>
+		<pubDate>Sun, 27 Dec 2026 03:00:41 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Science]]></category>
+		<category><![CDATA[Space]]></category>
+		<category><![CDATA[electromagnetic]]></category>
+		<category><![CDATA[Magnetorquer]]></category>
+		<category><![CDATA[radiation shield]]></category>
+		<category><![CDATA[satellite]]></category>
+		<category><![CDATA[space propulsion]]></category>
+		<category><![CDATA[superconducting wire]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1460653</guid>
+
+					<description><![CDATA[<div><img width="800" height="516" src="https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?w=800" class="attachment-large size-large wp-post-image" alt="Satellite with single solar panel wing above the Earth" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg 1080w, https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?resize=250,161 250w, https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?resize=400,258 400w, https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?resize=800,516 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460691" data-permalink="https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/starburst-1-p-1080/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg" data-orig-size="1080,697" data-comments-opened="1" data-image-title="Starburst-1" data-image-description="" data-image-caption="&lt;p&gt;Artist&amp;#8217;s impression of Starburst-1 Credit: Portal Space Systems&lt;/p&gt;
+" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?w=800" /></div>Zenno Astronautics are putting a new spin on satellite attitude control systems with their Almighty Magnet, the latest in their series of orbital superconducting testbeds [via IEEE Spectrum]. We&#8217;ve seen <a href="https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="516" src="https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?w=800" class="attachment-large size-large wp-post-image" alt="Satellite with single solar panel wing above the Earth" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg 1080w, https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?resize=250,161 250w, https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?resize=400,258 400w, https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?resize=800,516 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460691" data-permalink="https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/starburst-1-p-1080/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg" data-orig-size="1080,697" data-comments-opened="1" data-image-title="Starburst-1" data-image-description="" data-image-caption="&lt;p&gt;Artist&amp;#8217;s impression of Starburst-1 Credit: Portal Space Systems&lt;/p&gt;
+" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?w=800" /></div><p>Zenno Astronautics are putting a new spin on satellite attitude control systems with their <a href="https://www.zennoastronautics.com/almighty-magnet" target="_blank">Almighty Magnet</a>, the latest in their series of orbital superconducting testbeds [via <a href="https://spectrum.ieee.org/zenno-astronautics-magnet-radiation-shielding" target="_blank">IEEE Spectrum</a>].</p>
+<p>We&#8217;ve seen magnetorquers rotating satellites by pushing against the Earth&#8217;s magnetic field for decades. The venerable Hubble Space Telescope has <a href="https://science.nasa.gov/mission/hubble/observatory/design/pointing-control/" target="_blank">four magnetic torquers</a> on it, used to &#8220;unwind&#8221; the excess torque that builds up in the <a href="https://hackaday.com/2024/06/20/first-hubble-image-taken-in-new-single-gyro-pointing-mode/">reaction wheels</a>. Thus Hubble &#8211; and other satellites running on the same principle &#8211; can run largely without fuel or thrusters. But there&#8217;s a slight issue in that Hubble&#8217;s magnetic system is 2.5 metres long and masses 180kg.</p>
+<figure id="attachment_1460693" aria-describedby="caption-attachment-1460693" style="width: 400px" class="wp-caption alignright"><img loading="lazy" decoding="async" data-attachment-id="1460693" data-permalink="https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/starburst_1_payload/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/starburst_1_payload.jpg" data-orig-size="1997,1981" data-comments-opened="1" data-image-title="starburst-1 payload" data-image-description="" data-image-caption="&lt;p&gt;Starburst-1 in the Falcon 9 Bandwagon-⁠5 fairing&lt;/p&gt;
+" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/starburst_1_payload.jpg?w=630" class="size-medium wp-image-1460693" src="https://hackaday.com/wp-content/uploads/2026/12/starburst_1_payload.jpg?w=400" alt="Falcon payload fairing packed with satellites, one ringed in red" width="400" height="397" srcset="https://hackaday.com/wp-content/uploads/2026/12/starburst_1_payload.jpg 1997w, https://hackaday.com/wp-content/uploads/2026/12/starburst_1_payload.jpg?resize=250,248 250w, https://hackaday.com/wp-content/uploads/2026/12/starburst_1_payload.jpg?resize=400,397 400w, https://hackaday.com/wp-content/uploads/2026/12/starburst_1_payload.jpg?resize=630,625 630w, https://hackaday.com/wp-content/uploads/2026/12/starburst_1_payload.jpg?resize=1536,1524 1536w" sizes="auto, (max-width: 400px) 100vw, 400px" /><figcaption id="caption-attachment-1460693" class="wp-caption-text">Starburst-1 in the Falcon 9 Bandwagon-⁠5 fairing</figcaption></figure>
+<p>The Almighty Magnet provides much the same effect, and is just one of the payloads carried on <a href="https://www.portalsystems.space/news/portal-unveils-starburst-an-espa-class-rapid-maneuverability-spacecraft-and-announces-starburst-1-mission-on-spacex-in-q4-2026" target="_blank">Portal Space Systems</a>&#8216; desk-sized Starburst-1. As the idea is to not use consumables, the magnet&#8217;s superconducting wires have to be cooled to around -200 °C by a combination of passive heat management and a miniature Stirling <a href="https://en.wikipedia.org/wiki/Cryocooler" target="_blank">cryocooler</a> running off solar power.</p>
+<p>Hubble runs in a low orbit, where Earth&#8217;s magnetic field is relatively strong. Starburst-1 is investigating how to use this trick in high orbits where we need much more powerful magnets, and how the magnetic field affects radiation. Gamma radiation and neutrons are unaffected by magnetic fields, but other radiation and cosmic rays could theoretically be deflected much as they are by Earth&#8217;s field.</p>
+<p>Starburst-1 has completed its <a href="https://payloadspace.com/exclusive-portals-starburst-1-conducts-first-maneuver/" target="_blank">initial manoeuvring</a> and will hopefully provide some long-term data on superconducting magnet performance and its resistance to space radiation. As for Zenno, they&#8217;re building on <a href="https://spectrum.ieee.org/electric-propulsion-thruster" target="_blank">earlier research in New Zealand</a> and have their eye on creating magnets powerful enough to generate thrust against the tenuous plasma of interplanetary space.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/feed/</wfw:commentRss>
+			<slash:comments>7</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1460653</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg" medium="image">
+			<media:title type="html">Starburst-1</media:title>
+		</media:content>
+
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/starburst_1_payload.jpg?w=400" medium="image">
+			<media:title type="html">Falcon payload fairing packed with satellites, one ringed in red</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>Vape breathes New Life as Metronome</title>
 		<link>https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/</link>
 					<comments>https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/#respond</comments>
@@ -35,13 +110,13 @@
 		<category><![CDATA[vape pen]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1460622</guid>
 
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?w=800" class="attachment-large size-large wp-post-image" alt="vape display, battery and encoder" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg 1205w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460661" data-permalink="https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/screenshot-2026-12-25-222130/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg" data-orig-size="1205,678" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="vapemetronome-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?w=800" /></div>To a hardware hackers delight, microcontrollers, displays and batteries are available for free if you look in the right places. For [fernangus], a vapes board, display, battery and USB-C charging <a href="https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?w=800" class="attachment-large size-large wp-post-image" alt="vape display, battery and encoder" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg 1205w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460661" data-permalink="https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/screenshot-2026-12-25-222130/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg" data-orig-size="1205,678" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="vapemetronome-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?w=800" /></div><p>To a hardware hackers delight, microcontrollers, displays and batteries are available for free if you look in the right places. For [fernangus], a vapes board, display, battery and USB-C charging circuit were <a href="https://github.com/fernangus/metronomo-vaper" target="_blank">repurposed into a pocket metronome</a>.</p>
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?w=800" class="attachment-large size-large wp-post-image" alt="vape display, battery and encoder" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg 1205w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460661" data-permalink="https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/screenshot-2026-12-25-222130/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg" data-orig-size="1205,678" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="vapemetronome-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?w=800" /></div>To a hardware hackers delight, microcontrollers, displays and batteries are available for free if you look in the right places. For [fernangus], a vapes board, display, battery and USB-C charging <a href="https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?w=800" class="attachment-large size-large wp-post-image" alt="vape display, battery and encoder" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg 1205w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460661" data-permalink="https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/screenshot-2026-12-25-222130/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg" data-orig-size="1205,678" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="vapemetronome-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?w=800" /></div><p>To a hardware hackers delight, microcontrollers, displays and batteries are available for free if you look in the right places. For [fernangus], a vapes board, display, battery and USB-C charging circuit were <a href="https://github.com/fernangus/metronomo-vaper" target="_blank">repurposed into a pocket metronome</a>.</p>
 <p>The first step was identifying the chip used was a PUYA brand ARM Cortex-M0+ at 24 MHz with 24 KB of program memory and 2 KB of RAM. Next came flashing it with clever firmware using a Raspberry Pi Pico. [fernangus] then added a rotary encoder and a magnetic buzzer. The end result is a full featured digital metronome with all the features we could think you&#8217;d ever need for setting your beat. A slow turn of the rotary encoder lets you choose from 30-199 bpm while a fast turn increments it by four. A press and turn lets you set the time signature. Finally, a battery remaining percentage is shown on start up so you will never be short on beats.</p>
 <p>The whole project is well <a href="https://github.com/fernangus/metronomo-vaper" target="_blank">documented on github</a> complete with parts list, wiring diagrams and new firmware. We are hoping that a custom 3d printed case will be next.</p>
 <p><a href="https://hackaday.com/2022/05/05/2022-hackaday-prize-disposable-vape-pens-turned-project-parts/">Reusing parts from vapes</a> isn&#8217;t a new topic here but the creativity doesn&#8217;t stop and neither do the beats apparently.</p>
 <p><span id="more-1460622"></span></p>
-<p><iframe title="De vaper desechable a metrónomo" width="800" height="450" src="https://www.youtube.com/embed/IzV3OrHwKGQ?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<p><iframe loading="lazy" title="De vaper desechable a metrónomo" width="800" height="450" src="https://www.youtube.com/embed/IzV3OrHwKGQ?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/feed/</wfw:commentRss>
@@ -80,7 +155,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/feed/</wfw:commentRss>
-			<slash:comments>24</slash:comments>
+			<slash:comments>31</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460140</post-id>
@@ -125,7 +200,7 @@ uniq uptime vi wc which whoami
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
+			<slash:comments>2</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460099</post-id>
@@ -158,7 +233,7 @@ uniq uptime vi wc which whoami
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
+			<slash:comments>5</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460167</post-id>
@@ -202,76 +277,6 @@ uniq uptime vi wc which whoami
 		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png" />
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png" medium="image">
 			<media:title type="html">2600-tiara-main</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Investigating the Purpose of Vertical Pupils in Nocturnal Mammals</title>
-		<link>https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/</link>
-					<comments>https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/#comments</comments>
-		
-		<dc:creator><![CDATA[Maya Posch]]></dc:creator>
-		<pubDate>Sat, 26 Dec 2026 09:00:32 +0000</pubDate>
-				<category><![CDATA[Science]]></category>
-		<category><![CDATA[eye]]></category>
-		<category><![CDATA[mammalian]]></category>
-		<category><![CDATA[pupil]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1460320</guid>
-
-					<description><![CDATA[<div><img width="800" height="421" src="https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png 1866w, https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?resize=250,131 250w, https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?resize=400,210 400w, https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?resize=800,421 800w, https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?resize=1536,808 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460331" data-permalink="https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png" data-orig-size="1866,981" data-comments-opened="1" data-image-title="pupil_shapes_mammals_parsons_et_al_proceedings_b_2026" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?w=800" /></div>Although the pupil is often glossed over when considering eyes in animal species, it forms a crucial aspect of its functioning. In particular its shape would seem to be an <a href="https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="421" src="https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png 1866w, https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?resize=250,131 250w, https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?resize=400,210 400w, https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?resize=800,421 800w, https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?resize=1536,808 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460331" data-permalink="https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png" data-orig-size="1866,981" data-comments-opened="1" data-image-title="pupil_shapes_mammals_parsons_et_al_proceedings_b_2026" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?w=800" /></div><p>Although the pupil is often glossed over when considering eyes in animal species, it forms a crucial aspect of its functioning. In particular its shape would seem to be an important optimization that determines not only how much light hits the retina, but also which parts of the retina. In the case of vertical pupils as seen with nocturnal mammals &#8211; including our domestic <em>Felis catus</em> house tiger &#8211; the theory was often that this would protect their retinas against bright light, but as <a href="https://royalsocietypublishing.org/rspb/article/293/2085/20260990/484710/Orbit-verticality-and-body-size-as-predictors-of" target="_blank">a study</a> by [Jesse J. Parsons] et al. shows it&#8217;s more likely to optimize the light amount reaching its peripheral areas.</p>
-<figure id="attachment_1460330" aria-describedby="caption-attachment-1460330" style="width: 300px" class="wp-caption alignright"><img loading="lazy" decoding="async" data-attachment-id="1460330" data-permalink="https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/cat_pupil_miskatonic_wikimedia_cropped/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/cat_pupil_miskatonic_wikimedia_cropped.jpg" data-orig-size="245,245" data-comments-opened="1" data-image-title="cat_pupil_miskatonic_wikimedia_cropped" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/cat_pupil_miskatonic_wikimedia_cropped.jpg?w=245" class="wp-image-1460330 " src="https://hackaday.com/wp-content/uploads/2026/12/cat_pupil_miskatonic_wikimedia_cropped.jpg?w=245" alt="Cat pupil close-up. (Credit: Miskatonic, Wikimedia)" width="300" height="300" /><figcaption id="caption-attachment-1460330" class="wp-caption-text">Cat pupil close-up. (Credit: <a href="https://commons.wikimedia.org/wiki/File:Catpupil03042006.jpg" target="_blank">Miskatonic</a>, Wikimedia)</figcaption></figure>
-<p>Unlike a digital camera sensor where each element is functionality identical, a mammalian retina has distinct areas, with the <a href="https://en.wikipedia.org/wiki/Fovea_centralis" target="_blank">fovea centralis</a> being the sole area where sharp (color) vision is possible, while the peripheral retina is optimized for highly sensitive but monochrome vision. Correspondingly how much light reaches the retina is less important in especially dim light adapted animals than which parts of the retina are illuminated.</p>
-<p>What [Parsons] et al. found was that a simulated <em>F. catus</em> eye model showed an 11% increase in light received by these peripheral regions compared to a round retina. This would seem to be the primary evolutionary impetus for having a vertical pupil, much like how horizontal pupils in prey animals improves the detection of potential predators along the horizontal axis, while also conferring similar peripheral illumination benefits.</p>
-<p>These findings are interesting in the context of e.g. crepuscular hunters like the many fox species in the clade <a href="https://en.wikipedia.org/wiki/Caninae" target="_blank">caninae</a>, who have round pupils even though they usually hunt in dim light. While for red foxes the argument can be made that they use their excellent sense of hearing and smell more than their vision, the rather similar coyotes tend to more often hunt in groups, something which confers its own benefits. The nocturnally hunting grey wolves have taken this to the extreme with large packs of individuals, capable of overwhelming large prey animals.</p>
-<p>Although associated with solitary nocturnal hunters like the various feline species who&#8217;d benefit from having more optimized visual acuity to stalk their prey with, various non-carnivorous mammals also have vertical slit pupils, including herbivores like koalas. From the pupil shape distribution across the species investigated in the paper it&#8217;s clear that it&#8217;s a property that appears to have evolved separately across different families due to different evolutionary pressures, rather than something as simplistic as being a prey or predatory animal.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/feed/</wfw:commentRss>
-			<slash:comments>28</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1460320</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png" medium="image">
-			<media:title type="html">pupil_shapes_mammals_parsons_et_al_proceedings_b_2026</media:title>
-		</media:content>
-
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/cat_pupil_miskatonic_wikimedia_cropped.jpg?w=245" medium="image">
-			<media:title type="html">Cat pupil close-up. (Credit: Miskatonic, Wikimedia)</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Sunset Vibes with a Camper Van Night Light</title>
-		<link>https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/</link>
-					<comments>https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/#respond</comments>
-		
-		<dc:creator><![CDATA[Jeremy Geppert]]></dc:creator>
-		<pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
-				<category><![CDATA[Arduino Hacks]]></category>
-		<category><![CDATA[LED Hacks]]></category>
-		<category><![CDATA[News]]></category>
-		<category><![CDATA[arduino nano]]></category>
-		<category><![CDATA[camper van]]></category>
-		<category><![CDATA[night light]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1460190</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?w=800" class="attachment-large size-large wp-post-image" alt="sunset backlit camper van" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg 1187w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460202" data-permalink="https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/screenshot-2026-12-24-115557/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg" data-orig-size="1187,667" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="sunsetvanlamp-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?w=800" /></div>We love projects that incorporate 3D printing, addressable LEDs, microcontrollers and are open-source. [Sentouka008] has created a beautiful project that is &#8220;farming aura&#8221; as the cool kids might say. This <a href="https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?w=800" class="attachment-large size-large wp-post-image" alt="sunset backlit camper van" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg 1187w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460202" data-permalink="https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/screenshot-2026-12-24-115557/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg" data-orig-size="1187,667" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="sunsetvanlamp-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?w=800" /></div><p>We love projects that incorporate 3D printing, addressable LEDs, microcontrollers and are open-source. [Sentouka008] has created a <a href="https://sentouka008.github.io/camper-van-sunset-lamp/" target="_blank">beautiful project</a> that is &#8220;farming aura&#8221; as the cool kids might say.</p>
-<p>This custom night light includes 7 &#8220;moods&#8221; to include sunset and northern lights depending on what you feel like. It is based on an Arduino Nano and a ring of 35 WS2813B LEDs and uses the open-source FastLED firmware.  Everything is controlled by one button; one click advances the mode, two clicks changes the brightness, three clicks sets a 30 minute sleep timer and holding the button activates and sun set/sun rise mode.</p>
-<p>It even remembers the last mode it was between power cycles by leveraging the EEPROM on the Arduino Nano. This is a nice touch. The project is very accessible and well <a href="https://github.com/Sentouka008/camper-van-sunset-lamp" target="_blank">documented on github</a> if you want to build it.</p>
-<p>There are no shortage of projects for <a href="https://hackaday.com/2011/06/20/turning-spotlights-into-soft-led-nightlights/">low output night time domestic navigation</a>.</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1460190</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg" medium="image">
-			<media:title type="html">sunsetvanlamp-feature</media:title>
 		</media:content>
 	</item>
 	</channel>
