@@ -13,7 +13,7 @@
 	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
 	<link>https://hackaday.com</link>
 	<description>Fresh hacks every day</description>
-	<lastBuildDate>Sat, 26 Dec 2026 16:28:19 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 27 Dec 2026 03:15:14 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,103 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>Building a Rover to Explore a Collapsed Tunnel</title>
+		<link>https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/</link>
+					<comments>https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/#comments</comments>
+		
+		<dc:creator><![CDATA[Jeremy Geppert]]></dc:creator>
+		<pubDate>Sun, 27 Dec 2026 15:00:19 +0000</pubDate>
+				<category><![CDATA[Robots Hacks]]></category>
+		<category><![CDATA[cave mapping]]></category>
+		<category><![CDATA[rover]]></category>
+		<category><![CDATA[tunnel]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1460131</guid>
+
+					<description><![CDATA[<div><img width="800" height="332" src="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?w=800" class="attachment-large size-large wp-post-image" alt="tunnel entrances in the forest" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg 3372w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=250,104 250w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=400,166 400w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=800,332 800w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=1536,638 1536w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=2048,850 2048w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460150" data-permalink="https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/krakowtunnel/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg" data-orig-size="3372,1400" data-comments-opened="1" data-image-title="krakowtunnel-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?w=800" /></div>Frank Borman, Commander of the Apollo 8 Mission, is quoted as saying, &#8220;Exploration is really the essence of the human spirit&#8220;. There are plenty of exploration opportunities in your own <a href="https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="332" src="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?w=800" class="attachment-large size-large wp-post-image" alt="tunnel entrances in the forest" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg 3372w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=250,104 250w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=400,166 400w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=800,332 800w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=1536,638 1536w, https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?resize=2048,850 2048w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460150" data-permalink="https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/krakowtunnel/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg" data-orig-size="3372,1400" data-comments-opened="1" data-image-title="krakowtunnel-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?w=800" /></div><p>Frank Borman, Commander of the Apollo 8 Mission, is quoted as saying, &#8220;<em>Exploration is really the essence of the human spirit</em>&#8220;. There are plenty of exploration opportunities in your own &#8220;backyard&#8221;, and [CptYaszczur] proved this with his son in a forest near the Kraków Fortress in Poland.</p>
+<p>They <a href="https://hackaday.io/project/207877" target="_blank">built a rover to explore an unsafe partially collapsed tunnel</a> likely over 100 years old. Rather than building from scratch, they started with a 3D printed tracked robot platform and customized it to their mission. The project justified the purchase of a 3D printer and utilized components from his growing junk pile. For the command and control signal path an Ethernet cable was used. This proved handy during the recovery part of the mission. As a bonus they even created a photogrammetry reconstruction of the tunnel.</p>
+<p>Do you have some exploring to do? Maybe it&#8217;s time to <a href="https://hackaday.com/2023/09/16/open-source-rover-gets-an-update-for-easier-building/">grab an open source rover design</a> and get out there!</p>
+<p><span id="more-1460131"></span></p>
+<p><iframe title="I built a rover to find out what&amp;apos;s inside a 100-year-old tunnel" width="800" height="450" src="https://www.youtube.com/embed/5FAF1ir7-8M?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1460131</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg" medium="image">
+			<media:title type="html">krakowtunnel-feature</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>Overbuilding a Tape Dispenser with Hand Tools</title>
+		<link>https://hackaday.com/2026/12/27/overbuilding-a-tape-dispenser-with-hand-tools/</link>
+					<comments>https://hackaday.com/2026/12/27/overbuilding-a-tape-dispenser-with-hand-tools/#comments</comments>
+		
+		<dc:creator><![CDATA[Fenix Guthrie]]></dc:creator>
+		<pubDate>Sun, 27 Dec 2026 12:00:20 +0000</pubDate>
+				<category><![CDATA[classic hacks]]></category>
+		<category><![CDATA[adhesive tape]]></category>
+		<category><![CDATA[hand tools]]></category>
+		<category><![CDATA[metal working]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1460240</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/tapeDespensorFeat.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/tapeDespensorFeat.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/tapeDespensorFeat.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/tapeDespensorFeat.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/tapeDespensorFeat.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/tapeDespensorFeat.jpg?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460244" data-permalink="https://hackaday.com/2026/12/27/overbuilding-a-tape-dispenser-with-hand-tools/tapedespensorfeat/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/tapeDespensorFeat.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="tapeDespensorFeat" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/tapeDespensorFeat.jpg?w=800" /></div>Of all the many kinds of tape in a hacker&#8217;s tool bag, duck tape remains the most versatile. We all have a repair or two bodged together with duck tape <a href="https://hackaday.com/2026/12/27/overbuilding-a-tape-dispenser-with-hand-tools/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/tapeDespensorFeat.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/tapeDespensorFeat.jpg 1920w, https://hackaday.com/wp-content/uploads/2026/12/tapeDespensorFeat.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/tapeDespensorFeat.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/tapeDespensorFeat.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/tapeDespensorFeat.jpg?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460244" data-permalink="https://hackaday.com/2026/12/27/overbuilding-a-tape-dispenser-with-hand-tools/tapedespensorfeat/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/tapeDespensorFeat.jpg" data-orig-size="1920,1080" data-comments-opened="1" data-image-title="tapeDespensorFeat" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/tapeDespensorFeat.jpg?w=800" /></div><p>Of all the many kinds of tape in a hacker&#8217;s tool bag, duck tape remains the most versatile. We all have a repair or two bodged together with duck tape that somehow is still kicking. But it&#8217;s certainly not the most pleasant of materials to work with. Inspired by a Ponco Leader tape dispenser sized for smaller rolls, [i made this] <a href="https://www.youtube.com/watch?v=chrIEPG0_1s" target="_blank">built a tape dispenser fit for the heaviest of duck tape rolls!</a></p>
+<p>The tape dispenser housing is cut from a rectangular mild steel pipe, cut in twain. The classic tape-dispenser profile is cut from the larger of the two halves by means of a hand-crank drill pres followed by a hacksaw. The cuts are finished with files proving a very clean hand-bevel.</p>
+<p>Similarly, the crossbar to hold the cutting teeth is cut from a smaller piece of square steel rod. After facing on sandpaper glued to granite, it&#8217;s temporarily CA glued into its final location in the frame. This trick ensures the two pieces have perfect bolt alignment when drilling. Annealed spring steel is used for the cutting blade. After etching in teeth with a file, it&#8217;s glued onto the cross bar. Once more, this ensures alignment for the mounting bolts. Finally, it&#8217;s tempered and sharpened on a diamond whetstone. Everything bolts onto the housing with countersunk bolts and, as promised, perfect alignment.</p>
+<p><span id="more-1460240"></span></p>
+<p>However, the frame is not much use without a spindle to hold the tape. This is made largely of aluminum sheet metal, cut into two three armed spindle sections and three connecting pieces. The core of the spindle is made by simple bending in the arms on a vice. A central axle is cut from a piece of aluminum rod, and drilled through on the hand drill press. It&#8217;s tapped and placed on the drill side of the press as a makeshift hand-lathe to face the ends. This axle is bolted onto the spindle sections to align them with the connecting sections. The whole assembly is held together with some rivets and mounts in the frame with a couple partially threaded bolts.</p>
+<p>Once painted, polished and assembled, the tape dispenser becomes a rather stunning work of craftsmanship! If you have the patience, <a href="https://hackaday.com/2019/02/09/simple-hand-tools-turn-brass-and-steel-into-an-amazing-astrolabe/">you can make nearly anything with hand tools.</a></p>
+<p>Thanks [DjBiohazard] for the tip!</p>
+<p><iframe loading="lazy" title="I made this needlessly overbuilt tape dispenser" width="800" height="450" src="https://www.youtube.com/embed/chrIEPG0_1s?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/27/overbuilding-a-tape-dispenser-with-hand-tools/feed/</wfw:commentRss>
+			<slash:comments>6</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1460240</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/tapeDespensorFeat.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/tapeDespensorFeat.jpg" medium="image">
+			<media:title type="html">tapeDespensorFeat</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>Emulating the Fairchild F8 processor with an AVR</title>
+		<link>https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/</link>
+					<comments>https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/#comments</comments>
+		
+		<dc:creator><![CDATA[Maya Posch]]></dc:creator>
+		<pubDate>Sun, 27 Dec 2026 09:10:16 +0000</pubDate>
+				<category><![CDATA[Repair Hacks]]></category>
+		<category><![CDATA[Reverse Engineering]]></category>
+		<category><![CDATA[fairchild]]></category>
+		<category><![CDATA[racal]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1460716</guid>
+
+					<description><![CDATA[<div><img width="800" height="247" src="https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg 1049w, https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg?resize=250,77 250w, https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg?resize=400,124 400w, https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg?resize=800,247 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460742" data-permalink="https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/racal_ra_1792_front/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg" data-orig-size="1049,324" data-comments-opened="1" data-image-meta="{&quot;aperture&quot;:&quot;1.8&quot;,&quot;camera&quot;:&quot;Galaxy A14&quot;,&quot;created_timestamp&quot;:&quot;1797706018&quot;,&quot;focal_length&quot;:&quot;3.98&quot;,&quot;iso&quot;:&quot;800&quot;,&quot;shutter_speed&quot;:&quot;0.049998&quot;}" data-image-title="racal_ra_1792_Front" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg?w=800" /></div>After recently pulling a Racal RA1792 HF Receiver out of storage, [Andrew Holme] was dismayed to discover that the memory backup battery had done what those batteries tend to do, <a href="https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="247" src="https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg 1049w, https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg?resize=250,77 250w, https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg?resize=400,124 400w, https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg?resize=800,247 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460742" data-permalink="https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/racal_ra_1792_front/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg" data-orig-size="1049,324" data-comments-opened="1" data-image-meta="{&quot;aperture&quot;:&quot;1.8&quot;,&quot;camera&quot;:&quot;Galaxy A14&quot;,&quot;created_timestamp&quot;:&quot;1797706018&quot;,&quot;focal_length&quot;:&quot;3.98&quot;,&quot;iso&quot;:&quot;800&quot;,&quot;shutter_speed&quot;:&quot;0.049998&quot;}" data-image-title="racal_ra_1792_Front" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg?w=800" /></div><p><img loading="lazy" decoding="async" data-attachment-id="1460743" data-permalink="https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/andrew_holme_fairchild_f8_avr_fitted_thumb/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/andrew_holme_fairchild_f8_avr_Fitted_thumb.jpg" data-orig-size="404,404" data-comments-opened="1" data-image-meta="{&quot;aperture&quot;:&quot;2.8&quot;,&quot;camera&quot;:&quot;Galaxy A14&quot;,&quot;created_timestamp&quot;:&quot;1797428975&quot;,&quot;focal_length&quot;:&quot;3.38&quot;,&quot;iso&quot;:&quot;400&quot;,&quot;shutter_speed&quot;:&quot;0.039995&quot;}" data-image-title="andrew_holme_fairchild_f8_avr_Fitted_thumb" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/andrew_holme_fairchild_f8_avr_Fitted_thumb.jpg?w=404" class="size-medium wp-image-1460743 alignright" src="https://hackaday.com/wp-content/uploads/2026/12/andrew_holme_fairchild_f8_avr_Fitted_thumb.jpg?w=400" alt="" width="400" height="400" srcset="https://hackaday.com/wp-content/uploads/2026/12/andrew_holme_fairchild_f8_avr_Fitted_thumb.jpg 404w, https://hackaday.com/wp-content/uploads/2026/12/andrew_holme_fairchild_f8_avr_Fitted_thumb.jpg?resize=250,250 250w, https://hackaday.com/wp-content/uploads/2026/12/andrew_holme_fairchild_f8_avr_Fitted_thumb.jpg?resize=400,400 400w" sizes="auto, (max-width: 400px) 100vw, 400px" />After recently pulling a Racal RA1792 HF Receiver out of storage, [Andrew Holme] was dismayed to discover that the memory backup battery had done what those batteries tend to do, which is to leak their corrosive electrolyte all over the processor PCB. After cleaning up the mess and repairing traces the receiver briefly worked, before requiring more new parts. This led [Andrew] to wonder whether the 1975-era Fairchild F8 processor and its peripheral ICs could <a href="http://www.aholme.co.uk/RA1792/Main.htm" target="_blank">perhaps be replaced by a humble AVR MCU</a>.</p>
+<p>At face value this seems like a reasonable proposition, as the <a href="https://en.wikipedia.org/wiki/Fairchild_F8" target="_blank">Fairchild F8</a> is quite barebones even by 8-bit MCU standards, with e.g. stacks implemented in software and no program counter. On the original processor board it used the original &#8211; Mostek-produced &#8211; 3850 CPU and 3853 static memory interface chips, along with a 3851 PIO chip on the SCORE interface card.</p>
+<p>Here the choice for an AVR MCU rather than another modern MCU makes sense, as many of the AVR MCUs are native 5V designs that will happily work in a system like this without the need for logic level shifters and additional voltage regulators. Thus [Andrew] set out to design a custom board based around the well-known Atmel ATMega328P MCU, along with an <a href="https://www.nisshinbo-microdevices.co.jp/en/products/reset-voltage-detector/spec/?product=nju2103a" target="_blank">NJU2103A</a> reset supervisor IC to be on the safe side.</p>
+<p>The full ASM listing for the F8 emulator as well as PCB files and more can be found on the project page. Of note is that the F8 emulator is cycle-accurate, which mostly means that the AVR is left executing NOP instructions most of the time as the F8 3850 at 2 MHz with 4+ cycles per clock is really that slow.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1460716</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg" medium="image">
+			<media:title type="html">racal_ra_1792_Front</media:title>
+		</media:content>
+
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/andrew_holme_fairchild_f8_avr_Fitted_thumb.jpg?w=400" medium="image" />
+	</item>
+		<item>
 		<title>Portable 64 is Getting Real Hardware</title>
 		<link>https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/</link>
 					<comments>https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/#comments</comments>
@@ -33,16 +130,16 @@
 		<category><![CDATA[c64 laptop]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1460485</guid>
 
-					<description><![CDATA[<div><img width="625" height="625" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?w=625" class="attachment-large size-large wp-post-image" alt="person carrying a portable c64" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg 680w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?resize=250,250 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?resize=400,400 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?resize=625,625 625w" sizes="(max-width: 625px) 100vw, 625px" data-attachment-id="1460499" data-permalink="https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/screenshot-2026-12-25-151847-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg" data-orig-size="680,680" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="portable64-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?w=625" /></div>About a year ago [Kevin Noki] built what he envisioned a laptop version of a Commodore 64 (Portable 64) might have looked like back in the 1980s. Since it needed <a href="https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="625" height="625" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?w=625" class="attachment-large size-large wp-post-image" alt="person carrying a portable c64" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg 680w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?resize=250,250 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?resize=400,400 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?resize=625,625 625w" sizes="(max-width: 625px) 100vw, 625px" data-attachment-id="1460499" data-permalink="https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/screenshot-2026-12-25-151847-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg" data-orig-size="680,680" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="portable64-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?w=625" /></div><p>About a year ago [Kevin Noki] built what he envisioned a laptop version of a Commodore 64 (Portable 64) might have looked like back in the 1980s. Since it needed to run on portable power, using a Raspberry Pi made a lot of sense and of course emulation of the Commodore 64. He received a ton of positive feedback on the original design and it is on display in the Computer Museum Cologne. He is now <a href="https://www.youtube.com/watch?v=aD8qVpBIjtw" target="_blank">revisiting the project</a> to build it around real vintage Commodore 64 hardware.</p>
+					<description><![CDATA[<div><img width="625" height="625" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?w=625" class="attachment-large size-large wp-post-image" alt="person carrying a portable c64" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg 680w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?resize=250,250 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?resize=400,400 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?resize=625,625 625w" sizes="auto, (max-width: 625px) 100vw, 625px" data-attachment-id="1460499" data-permalink="https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/screenshot-2026-12-25-151847-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg" data-orig-size="680,680" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="portable64-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?w=625" /></div>About a year ago [Kevin Noki] built what he envisioned a laptop version of a Commodore 64 (Portable 64) might have looked like back in the 1980s. Since it needed <a href="https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="625" height="625" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?w=625" class="attachment-large size-large wp-post-image" alt="person carrying a portable c64" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg 680w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?resize=250,250 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?resize=400,400 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?resize=625,625 625w" sizes="auto, (max-width: 625px) 100vw, 625px" data-attachment-id="1460499" data-permalink="https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/screenshot-2026-12-25-151847-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg" data-orig-size="680,680" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="portable64-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?w=625" /></div><p>About a year ago [Kevin Noki] built what he envisioned a laptop version of a Commodore 64 (Portable 64) might have looked like back in the 1980s. Since it needed to run on portable power, using a Raspberry Pi made a lot of sense and of course emulation of the Commodore 64. He received a ton of positive feedback on the original design and it is on display in the Computer Museum Cologne. He is now <a href="https://www.youtube.com/watch?v=aD8qVpBIjtw" target="_blank">revisiting the project</a> to build it around real vintage Commodore 64 hardware.</p>
 <p>He first procures and restores a C64 mainboard and keyboard. Then he starts tackling the multiple voltage appetite that makes powering it from a portable power bank a challenge. Spoiler Alert: There was smoke. At least he won&#8217;t need to build the keyboard and keys from scratch this time. He hints at this being a design the rest of us will be able to build ourselves. We will be following this project closely and can&#8217;t wait to see the final result.</p>
 <p>If you missed this <a href="https://hackaday.com/2025/12/15/building-a-commodore-64-laptop/">first version of the project</a> it is worth checking out the full build process.</p>
 <p><span id="more-1460485"></span></p>
-<p><iframe title="The Portable 64 Is Getting REAL Hardware! – Part 1" width="800" height="450" src="https://www.youtube.com/embed/aD8qVpBIjtw?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<p><iframe loading="lazy" title="The Portable 64 Is Getting REAL Hardware! – Part 1" width="800" height="450" src="https://www.youtube.com/embed/aD8qVpBIjtw?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
+			<slash:comments>7</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460485</post-id>
@@ -155,128 +252,13 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/feed/</wfw:commentRss>
-			<slash:comments>31</slash:comments>
+			<slash:comments>57</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460140</post-id>
 		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png" />
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png" medium="image">
 			<media:title type="html">lodestar-main</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Excuse Me While I Boot My Font</title>
-		<link>https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/</link>
-					<comments>https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/#comments</comments>
-		
-		<dc:creator><![CDATA[Al Williams]]></dc:creator>
-		<pubDate>Sat, 26 Dec 2026 18:00:07 +0000</pubDate>
-				<category><![CDATA[Software Hacks]]></category>
-		<category><![CDATA[TrueType]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1460099</guid>
-
-					<description><![CDATA[<div><img width="800" height="252" src="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png 800w, https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?resize=250,79 250w, https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?resize=400,126 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460108" data-permalink="https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/fontsh/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png" data-orig-size="800,252" data-comments-opened="1" data-image-title="fontsh" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?w=800" /></div>Want a portable Unix-like OS? You could download Shellvetica, which, as the name suggests, is only a font. As you might expect, there are some limitations. You can&#8217;t type Enter, <a href="https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="252" src="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png 800w, https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?resize=250,79 250w, https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?resize=400,126 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460108" data-permalink="https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/fontsh/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png" data-orig-size="800,252" data-comments-opened="1" data-image-title="fontsh" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?w=800" /></div><p>Want a portable Unix-like OS? You could download <a href="https://eieio.games/shellvetica/" target="_blank">Shellvetica</a>, which, as the name suggests, is only a font. As you might expect, there are some limitations. You can&#8217;t type Enter, but a space and a backslash do the trick. Still, you might not have to, as Shellvetica runs things immediately.</p>
-<p>The command list (using help) sounds impressive:</p>
-<pre>$ help
-Shellvetica is a modern, portable, Unix-like 
-operating system that runs in a font using TrueType shaping.
-
-Type $ followed by a command to execute it. To type
-another command, type a space and then \
-
-Available commands:
-alias bash cat cd chmod chown courier cp cut date df 
-echo ed false grep head hostname id ls mail man mkdir
-mv perl ps pwd python python2.7 python3 rm rmdir seq
-shellvetica sort sudo tail touch tr true unalias uname
-uniq uptime vi wc which whoami
-
-</pre>
-<p><span id="more-1460099"></span></p>
-<p>We did a double take at Python, but don&#8217;t get too excited before you try it. Vi is really ed, and a few of the other commands are somewhat limited, too. On the other hand, it is a font, so you have to make a few allowances.</p>
-<p>You can try it in the browser, or download the font and install it. Then just open up a text editor, select the font, and it&#8217;s ready.</p>
-<p>Practical? Nah. Cool? Undeniably. Before you ask if a font can run <em>DOOM</em>, the answer is yes, <a href="https://hackaday.com/2026/04/10/running-doom-on-a-truetype-font/">yes it can</a> (sort of). Want a deep dive into modern font rendering? See how it&#8217;s <a href="https://hackaday.com/2024/01/07/a-journey-through-font-rendering/">done on a hobby OS</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1460099</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/fontsh.png" medium="image">
-			<media:title type="html">fontsh</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Hiding DOOM Inside a .GIF of DOOM is Pretty Dope</title>
-		<link>https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/</link>
-					<comments>https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/#comments</comments>
-		
-		<dc:creator><![CDATA[Tyler August]]></dc:creator>
-		<pubDate>Sat, 26 Dec 2026 15:00:40 +0000</pubDate>
-				<category><![CDATA[Software Hacks]]></category>
-		<category><![CDATA[doom]]></category>
-		<category><![CDATA[file formats]]></category>
-		<category><![CDATA[GIF]]></category>
-		<category><![CDATA[hidden]]></category>
-		<category><![CDATA[png]]></category>
-		<category><![CDATA[virtual machine]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1460167</guid>
-
-					<description><![CDATA[<div><img width="800" height="475" src="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png 1400w, https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?resize=250,148 250w, https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?resize=400,237 400w, https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?resize=800,475 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460172" data-permalink="https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/dopeos-doom-running/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png" data-orig-size="1400,831" data-comments-opened="1" data-image-title="DopeOS-doom-running" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?w=800" /></div>Once upon a time, bestselling games fit on a floppy disk or two &#8212; now we regularly share images that&#8217;d need half a box of floppies. [ProgrammingAllar] may have been <a href="https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="475" src="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png 1400w, https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?resize=250,148 250w, https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?resize=400,237 400w, https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?resize=800,475 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460172" data-permalink="https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/dopeos-doom-running/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png" data-orig-size="1400,831" data-comments-opened="1" data-image-title="DopeOS-doom-running" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?w=800" /></div><p>Once upon a time, bestselling games fit on a floppy disk or two &#8212; now we regularly share images that&#8217;d need half a box of floppies. [ProgrammingAllar] may have been thinking something similar when he decided to hide <em>DOOM</em> and an entire Linux VM to run it upon i<a href="https://os.allar.lol/" target="_blank">nside of an image file</a>. Two image files, actually; one .GIF and one .PNG.</p>
-<p>The project was <a href="https://www.reddit.com/r/itrunsdoom/comments/1ypvyxk/this_gif_runs_doom/" target="_blank">announced on a Reddit thread</a>, but there are few details aside from the fact that aside from <em>DOOM</em>, the &#8220;Dope OS&#8221; hidden inside of the image files checks its own SHA256 hash &#8212; which is also printed in the image so you can check you&#8217;re not being spoofed.</p>
-<p>Executing an image file is generally something your operating system tries to avoid, so [ProgrammingAllar] is playing with headers to let you rename DopeOS.GIF or DopeOS.PNG files to DopeOS.HTML so you can run this in your browser. That&#8217;s not the only properly-defined file type: rename it as a .ZIP and you have a valid archive you can unpack, or call it a .DMG to mount it on macOS. There&#8217;s more than just <em>DOOM</em> in there, as you can see if you navigate into /bin with the Dope shell.</p>
-<p>We&#8217;ve seen this sort of trickery t<a href="https://hackaday.com/2025/08/08/one-file-six-formats-just-change-the-extension/">hat lets you have formats in one file before</a>,and hiding <a href="https://hackaday.com/2018/11/07/shakespeare-in-a-zip-in-a-rar-hidden-in-an-image-on-twitter/">payloads inside</a> of images <a href="https://hackaday.com/2013/03/31/images-carrying-an-encrypted-data-payload/">isn&#8217;t new either</a>, but putting them together into a 4 MB distribution of <em>DOOM</em> is pretty impressive.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1460167</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png" medium="image">
-			<media:title type="html">DopeOS-doom-running</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Improving Atari Video Output By Several Decades</title>
-		<link>https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/</link>
-					<comments>https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/#comments</comments>
-		
-		<dc:creator><![CDATA[Bryan Cockfield]]></dc:creator>
-		<pubDate>Sat, 26 Dec 2026 12:00:07 +0000</pubDate>
-				<category><![CDATA[Games]]></category>
-		<category><![CDATA[Retrocomputing]]></category>
-		<category><![CDATA[analog]]></category>
-		<category><![CDATA[atari]]></category>
-		<category><![CDATA[atari 2600]]></category>
-		<category><![CDATA[console mod]]></category>
-		<category><![CDATA[RF]]></category>
-		<category><![CDATA[s-video]]></category>
-		<category><![CDATA[video]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1460116</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png 1366w, https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460118" data-permalink="https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/2600-tiara-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png" data-orig-size="1366,768" data-comments-opened="1" data-image-title="2600-tiara-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?w=800" /></div>Due to their popularity there are plenty of Atari 2600 systems still around, but connecting them to a modern television, or even one from this century, can be a challenge. <a href="https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png 1366w, https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460118" data-permalink="https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/2600-tiara-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png" data-orig-size="1366,768" data-comments-opened="1" data-image-title="2600-tiara-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?w=800" /></div><p>Due to their popularity there are plenty of Atari 2600 systems still around, but connecting them to a modern television, or even one from this century, can be a challenge. Original 2600s mixed the video and audio into a radio frequency signal that could be patched into TVs of the era, but that analog technology has long since disappeared from modern displays. There are several options like stringing together several stages of adapters or <a href="https://lectronz.com/products/tiara-atari-2600-s-video-and-composite-mod-v2" target="_blank">installing a custom chip that outputs more modern video signals</a>.</p>
-<p>The chip from [TheRetroChannel] is called the TIARA and solders directly to the TIA chip on most of the 2600 consoles. The TIA chip is responsible for creating the analog video signal an unmodified Atari produces (among other things) so this chip intercepts that video signal at the source. The Atari is still a very analog machine though, so the signals the first version of the TIARA sent out often had tiny timing issues that could cause a slight blur of the pixels. This is actually the second version of the TIARA which replaces the high-speed buffer with an edge-triggered flip-flop, which clears up this issue and helps to account for the variability among the TIA chips from console to console.</p>
-<p>With the mod installed, retro gamers won&#8217;t need to figure out how to connect the RF output to a more modern display anymore. Instead, the TIARA generates an analog S-video or composite video signal that can be routed to new connectors installed on the case. For the authentic 2600 experience we might recommend a similarly-aged TV with the ability to receive RF signals, but even at the time this type of system was fairly limited.</p>
-<p>Instead, we might recommend a more in-depth console mod for these Ataris like <a href="https://hackaday.com/2026/10/07/handheld-atari-2600-packs-a-crt/">this handheld 2600 which uses the original hardware from the console</a> and pairs it with a mini CRT too.</p>
-<p><span id="more-1460116"></span></p>
-<p><iframe loading="lazy" title="New and improved Atari 2600 S-Video and composite mod - TIARA V2" width="800" height="450" src="https://www.youtube.com/embed/gL0L0qhdQPA?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1460116</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png" medium="image">
-			<media:title type="html">2600-tiara-main</media:title>
 		</media:content>
 	</item>
 	</channel>
