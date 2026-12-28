@@ -13,7 +13,7 @@
 	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
 	<link>https://hackaday.com</link>
 	<description>Fresh hacks every day</description>
-	<lastBuildDate>Sun, 27 Dec 2026 03:15:14 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 27 Dec 2026 17:15:39 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,75 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>Watching the Geminids By Radio</title>
+		<link>https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/</link>
+					<comments>https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/#respond</comments>
+		
+		<dc:creator><![CDATA[Bryan Cockfield]]></dc:creator>
+		<pubDate>Mon, 28 Dec 2026 00:00:11 +0000</pubDate>
+				<category><![CDATA[Radio Hacks]]></category>
+		<category><![CDATA[antenna]]></category>
+		<category><![CDATA[bounce]]></category>
+		<category><![CDATA[geminids]]></category>
+		<category><![CDATA[graves]]></category>
+		<category><![CDATA[meteor]]></category>
+		<category><![CDATA[meteor scatter]]></category>
+		<category><![CDATA[radar]]></category>
+		<category><![CDATA[radio]]></category>
+		<category><![CDATA[raspberry pi]]></category>
+		<category><![CDATA[RTL-SDR]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1460876</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg 1500w, https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460880" data-permalink="https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/meteor-bounce-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg" data-orig-size="1500,844" data-comments-opened="1" data-image-title="meteor-bounce-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?w=800" /></div>Radio waves reflect off of a lot of things. Sometimes that&#8217;s to our detriment, like trying to get good WiFi coverage in a big house or receive accurate GPS signals <a href="https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg 1500w, https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460880" data-permalink="https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/meteor-bounce-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg" data-orig-size="1500,844" data-comments-opened="1" data-image-title="meteor-bounce-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?w=800" /></div><p>Radio waves reflect off of a lot of things. Sometimes that&#8217;s to our detriment, like trying to get good WiFi coverage in a big house or receive accurate GPS signals in a city with a lot of tall buildings. But this behavior can be used to one&#8217;s advantage as well, like when ham radio operators bounce signals off of the ionosphere to communicate over incredibly long distances. In fact, many radio operators will bounce signals off of whatever objects they can find from the moon, the auroras, and even passing aircraft. So it might be no surprise that radio signals can be bounced off of incoming meteors as well, <a href="https://www.rtl-sdr.com/detecting-the-geminids-meteor-shower-with-an-indoor-dipole-rtl-sdr-and-the-graves-radar/" target="_blank">and this project used that feature of radio to monitor the recent Geminid meteor shower</a>.</p>
+<p>The project comes to us from [Nicolas] who lives in Bordeaux, a little ways over the horizon from a <a href="https://en.wikipedia.org/wiki/GRAVES_(system)" target="_blank">GRAVES</a> radar station. He can&#8217;t hear this station without something at high altitude to bounce its signal off of, so with that in mind he built a 1.4m dipole antenna and attached it to a software-defined radio to monitor for signals coming from the radar station. The theory here is that any meteor burning up in the atmosphere would reflect the radar signals for just long enough to be detectable and noted in the software. So, monitoring for the Geminid meteor showers the concept was proven when it detected 75 meteor candidates, compared to single-digit numbers on reference nights without a higher-than-expected number of meteors.</p>
+<p>[Nicolas] goes into a lot more detail <a href="https://eirvane.com/meteores/en/" target="_blank">on his own blog</a>, documenting the details of the antenna, its placement, and the analysis of the radio signals it receives. Radio astronomy like this can have <a href="https://hackaday.com/2024/04/17/getting-started-with-radio-astronomy/">a surprisingly low barrier of entry too</a>, with this specific project consisting of just a small antenna, an RTL-SDR dongle, and a Raspberry Pi. <a href="https://hackaday.com/2021/02/12/your-own-11-2-ghz-radio-telescope/">Of course when it comes to radio or astronomy you can always go bigger</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1460876</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg" medium="image">
+			<media:title type="html">meteor-bounce-main</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>Hidden in the Noise: DIY Motorcycle IMU Learnings</title>
+		<link>https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/</link>
+					<comments>https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/#respond</comments>
+		
+		<dc:creator><![CDATA[Jeremy Geppert]]></dc:creator>
+		<pubDate>Sun, 27 Dec 2026 21:00:17 +0000</pubDate>
+				<category><![CDATA[Engine Hacks]]></category>
+		<category><![CDATA[Transportation Hacks]]></category>
+		<category><![CDATA[DataLogging]]></category>
+		<category><![CDATA[intertial measurement]]></category>
+		<category><![CDATA[motorcycle]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1459923</guid>
+
+					<description><![CDATA[<div><img width="800" height="327" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?w=800" class="attachment-large size-large wp-post-image" alt="Motorcycle with yaw, pitch, roll, up-down, left-right, forward-backward visually explained" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png 975w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?resize=250,102 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?resize=400,163 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?resize=800,327 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1459939" data-permalink="https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/screenshot-2026-12-23-144539/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png" data-orig-size="975,398" data-comments-opened="1" data-image-title="Motorcycle IMU Senses" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?w=800" /></div>It&#8217;s well known that modern cars and motorcycles incorporate inertial measurement units (IMUs) &#8212; these precise near real-time measurements allow the vehicles computer to assist with traction control, braking, power <a href="https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="327" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?w=800" class="attachment-large size-large wp-post-image" alt="Motorcycle with yaw, pitch, roll, up-down, left-right, forward-backward visually explained" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png 975w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?resize=250,102 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?resize=400,163 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?resize=800,327 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459939" data-permalink="https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/screenshot-2026-12-23-144539/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png" data-orig-size="975,398" data-comments-opened="1" data-image-title="Motorcycle IMU Senses" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?w=800" /></div><p>It&#8217;s well known that modern cars and motorcycles incorporate inertial measurement units (IMUs) &#8212; these precise near real-time measurements allow the vehicles computer to assist with traction control, braking, power distribution and other important features. In theory this makes modern vehicles safer and easier to drive, but what if your vintage street bike doesn&#8217;t have this sort of technology onboard and you are a curious individual?</p>
+<p><a href="https://hackaday.com/wp-content/uploads/2026/12/gxxr_detail.jpg" target="_blank"><img loading="lazy" decoding="async" data-attachment-id="1460291" data-permalink="https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/gxxr_detail/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/gxxr_detail.jpg" data-orig-size="768,511" data-comments-opened="1" data-image-title="gxxr_detail" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/gxxr_detail.jpg?w=768" class="alignright size-medium wp-image-1460291" src="https://hackaday.com/wp-content/uploads/2026/12/gxxr_detail.jpg?w=400" alt="" width="400" height="266" srcset="https://hackaday.com/wp-content/uploads/2026/12/gxxr_detail.jpg 768w, https://hackaday.com/wp-content/uploads/2026/12/gxxr_detail.jpg?resize=250,166 250w, https://hackaday.com/wp-content/uploads/2026/12/gxxr_detail.jpg?resize=400,266 400w" sizes="auto, (max-width: 400px) 100vw, 400px" /></a>In [Tendai Bhebhe]&#8217;s case, you grab some off-the-shelf MPU6050 IMU modules, connect them to a datalogger, and hack the whole thing into your 2003 Suzuki GSX-R1000! [Tendai] digs into all the <a href="https://projectgxxr.com/imus-and-motion-limits-and-challenges/" target="_blank">limits and challenges in his first post.</a> Where this gets even more interesting is a recent second look at the collected data and <a href="https://projectgxxr.com/sensor-data-logs-part-2/" target="_blank">making sense of it</a>.</p>
+<p>Admittedly, a bit of AI was used to help analyze what was thought to be just noise. This second look uncovered some interesting REVelations to include being able to derive engine RPM and that the stock rear sprocket had been changed from factory specs.</p>
+<p>This project makes us wonder just how much collected data out there is hiding secrets we haven&#8217;t discovered yet. We probably should all be <a href="https://hackaday.com/2016/06/09/data-logging-everyones-doing-it-why-arent-you/">logging more data in our projects</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1459923</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png" medium="image">
+			<media:title type="html">Motorcycle IMU Senses</media:title>
+		</media:content>
+
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/gxxr_detail.jpg?w=400" medium="image" />
+	</item>
+		<item>
 		<title>How Computers Align 3D Scans With Iterative Closest Point</title>
 		<link>https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/</link>
 					<comments>https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/#respond</comments>
@@ -32,13 +101,13 @@
 		<category><![CDATA[iterative closest point]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1435863</guid>
 
-					<description><![CDATA[<div><img width="800" height="423" src="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg 1233w, https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?resize=250,132 250w, https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?resize=400,212 400w, https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?resize=800,423 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460339" data-permalink="https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/iterative_closest_point_the_synthetic_mind_youtube/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg" data-orig-size="1233,652" data-comments-opened="1" data-image-title="iterative_closest_point_the_synthetic_mind_youtube" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?w=800" /></div>When you have multiple scans that you wish to stitch together into a single 2D or 3D scan you have to somehow align these scans with each other. A common <a href="https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="423" src="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg 1233w, https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?resize=250,132 250w, https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?resize=400,212 400w, https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?resize=800,423 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460339" data-permalink="https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/iterative_closest_point_the_synthetic_mind_youtube/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg" data-orig-size="1233,652" data-comments-opened="1" data-image-title="iterative_closest_point_the_synthetic_mind_youtube" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?w=800" /></div><p>When you have multiple scans that you wish to stitch together into a single 2D or 3D scan you have to somehow align these scans with each other. A common algorithm here is the iterative closest point (ICP) algorithm, which can align two point clouds by making one into a reference that the second point cloud is then matched to. This algorithm is detailed in <a href="https://www.youtube.com/watch?v=ErvWXg_UowU" target="_blank">a recent video</a> on the [The Synthetic Mind] channel.</p>
+					<description><![CDATA[<div><img width="800" height="423" src="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg 1233w, https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?resize=250,132 250w, https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?resize=400,212 400w, https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?resize=800,423 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460339" data-permalink="https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/iterative_closest_point_the_synthetic_mind_youtube/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg" data-orig-size="1233,652" data-comments-opened="1" data-image-title="iterative_closest_point_the_synthetic_mind_youtube" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?w=800" /></div>When you have multiple scans that you wish to stitch together into a single 2D or 3D scan you have to somehow align these scans with each other. A common <a href="https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="423" src="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg 1233w, https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?resize=250,132 250w, https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?resize=400,212 400w, https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?resize=800,423 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460339" data-permalink="https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/iterative_closest_point_the_synthetic_mind_youtube/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg" data-orig-size="1233,652" data-comments-opened="1" data-image-title="iterative_closest_point_the_synthetic_mind_youtube" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?w=800" /></div><p>When you have multiple scans that you wish to stitch together into a single 2D or 3D scan you have to somehow align these scans with each other. A common algorithm here is the iterative closest point (ICP) algorithm, which can align two point clouds by making one into a reference that the second point cloud is then matched to. This algorithm is detailed in <a href="https://www.youtube.com/watch?v=ErvWXg_UowU" target="_blank">a recent video</a> on the [The Synthetic Mind] channel.</p>
 <p>For 3D scans this matching process involves figuring out what rotations and translations are required to achieve this match, working from a limited number of points until all points in the point cloud have been matched, which is a rather arduous process in which there are many ways to get lost in the weeds, or points.</p>
 <p>In addition to making the creation of a functional mesh from multiple 3D scans work, <a href="https://en.wikipedia.org/wiki/Iterative_closest_point" target="_blank">ICP</a> also sees use with computer vision as in e.g. self-driving vehicles when it scans its environment, as well as surgical applications. What&#8217;s essential here is to have a solid reference point to start from, as blindly trying to match points in the two clouds would be a very tedious operation. Additional data such as motion vectors can also be used here.</p>
 <p>The need to associate cloud points is a big part of why even <a href="https://hackaday.com/2026/12/21/hobbyist-level-3d-scanning-and-the-curse-of-learning-curves/">hobbyist-level 3D scanning</a> often requires markers as a way to associate different point clouds, as well as significant overlap between each scan. Even when you&#8217;re not using a laser but photogrammetry, the resulting point cloud still has be matched with the other scans, or photos.</p>
 <p><span id="more-1435863"></span></p>
-<p><iframe title="How Computers Actually Align 3D Scans" width="800" height="450" src="https://www.youtube.com/embed/ErvWXg_UowU?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<p><iframe loading="lazy" title="How Computers Actually Align 3D Scans" width="800" height="450" src="https://www.youtube.com/embed/ErvWXg_UowU?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/feed/</wfw:commentRss>
@@ -107,7 +176,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/27/overbuilding-a-tape-dispenser-with-hand-tools/feed/</wfw:commentRss>
-			<slash:comments>9</slash:comments>
+			<slash:comments>12</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460240</post-id>
@@ -137,7 +206,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
+			<slash:comments>5</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460716</post-id>
@@ -170,91 +239,13 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/feed/</wfw:commentRss>
-			<slash:comments>11</slash:comments>
+			<slash:comments>13</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460485</post-id>
 		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg" />
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg" medium="image">
 			<media:title type="html">portable64-feature</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Almighty Magnet Leads The Field</title>
-		<link>https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/</link>
-					<comments>https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/#comments</comments>
-		
-		<dc:creator><![CDATA[Vik Olliver]]></dc:creator>
-		<pubDate>Sun, 27 Dec 2026 03:00:41 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Science]]></category>
-		<category><![CDATA[Space]]></category>
-		<category><![CDATA[electromagnetic]]></category>
-		<category><![CDATA[Magnetorquer]]></category>
-		<category><![CDATA[radiation shield]]></category>
-		<category><![CDATA[satellite]]></category>
-		<category><![CDATA[space propulsion]]></category>
-		<category><![CDATA[superconducting wire]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1460653</guid>
-
-					<description><![CDATA[<div><img width="800" height="516" src="https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?w=800" class="attachment-large size-large wp-post-image" alt="Satellite with single solar panel wing above the Earth" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg 1080w, https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?resize=250,161 250w, https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?resize=400,258 400w, https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?resize=800,516 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460691" data-permalink="https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/starburst-1-p-1080/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg" data-orig-size="1080,697" data-comments-opened="1" data-image-title="Starburst-1" data-image-description="" data-image-caption="&lt;p&gt;Artist&amp;#8217;s impression of Starburst-1 Credit: Portal Space Systems&lt;/p&gt;
-" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?w=800" /></div>Zenno Astronautics are putting a new spin on satellite attitude control systems with their Almighty Magnet, the latest in their series of orbital superconducting testbeds [via IEEE Spectrum]. We&#8217;ve seen <a href="https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="516" src="https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?w=800" class="attachment-large size-large wp-post-image" alt="Satellite with single solar panel wing above the Earth" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg 1080w, https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?resize=250,161 250w, https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?resize=400,258 400w, https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?resize=800,516 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460691" data-permalink="https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/starburst-1-p-1080/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg" data-orig-size="1080,697" data-comments-opened="1" data-image-title="Starburst-1" data-image-description="" data-image-caption="&lt;p&gt;Artist&amp;#8217;s impression of Starburst-1 Credit: Portal Space Systems&lt;/p&gt;
-" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?w=800" /></div><p>Zenno Astronautics are putting a new spin on satellite attitude control systems with their <a href="https://www.zennoastronautics.com/almighty-magnet" target="_blank">Almighty Magnet</a>, the latest in their series of orbital superconducting testbeds [via <a href="https://spectrum.ieee.org/zenno-astronautics-magnet-radiation-shielding" target="_blank">IEEE Spectrum</a>].</p>
-<p>We&#8217;ve seen magnetorquers rotating satellites by pushing against the Earth&#8217;s magnetic field for decades. The venerable Hubble Space Telescope has <a href="https://science.nasa.gov/mission/hubble/observatory/design/pointing-control/" target="_blank">four magnetic torquers</a> on it, used to &#8220;unwind&#8221; the excess torque that builds up in the <a href="https://hackaday.com/2024/06/20/first-hubble-image-taken-in-new-single-gyro-pointing-mode/">reaction wheels</a>. Thus Hubble &#8211; and other satellites running on the same principle &#8211; can run largely without fuel or thrusters. But there&#8217;s a slight issue in that Hubble&#8217;s magnetic system is 2.5 metres long and masses 180kg.</p>
-<figure id="attachment_1460693" aria-describedby="caption-attachment-1460693" style="width: 400px" class="wp-caption alignright"><img loading="lazy" decoding="async" data-attachment-id="1460693" data-permalink="https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/starburst_1_payload/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/starburst_1_payload.jpg" data-orig-size="1997,1981" data-comments-opened="1" data-image-title="starburst-1 payload" data-image-description="" data-image-caption="&lt;p&gt;Starburst-1 in the Falcon 9 Bandwagon-⁠5 fairing&lt;/p&gt;
-" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/starburst_1_payload.jpg?w=630" class="size-medium wp-image-1460693" src="https://hackaday.com/wp-content/uploads/2026/12/starburst_1_payload.jpg?w=400" alt="Falcon payload fairing packed with satellites, one ringed in red" width="400" height="397" srcset="https://hackaday.com/wp-content/uploads/2026/12/starburst_1_payload.jpg 1997w, https://hackaday.com/wp-content/uploads/2026/12/starburst_1_payload.jpg?resize=250,248 250w, https://hackaday.com/wp-content/uploads/2026/12/starburst_1_payload.jpg?resize=400,397 400w, https://hackaday.com/wp-content/uploads/2026/12/starburst_1_payload.jpg?resize=630,625 630w, https://hackaday.com/wp-content/uploads/2026/12/starburst_1_payload.jpg?resize=1536,1524 1536w" sizes="auto, (max-width: 400px) 100vw, 400px" /><figcaption id="caption-attachment-1460693" class="wp-caption-text">Starburst-1 in the Falcon 9 Bandwagon-⁠5 fairing</figcaption></figure>
-<p>The Almighty Magnet provides much the same effect, and is just one of the payloads carried on <a href="https://www.portalsystems.space/news/portal-unveils-starburst-an-espa-class-rapid-maneuverability-spacecraft-and-announces-starburst-1-mission-on-spacex-in-q4-2026" target="_blank">Portal Space Systems</a>&#8216; desk-sized Starburst-1. As the idea is to not use consumables, the magnet&#8217;s superconducting wires have to be cooled to around -200 °C by a combination of passive heat management and a miniature Stirling <a href="https://en.wikipedia.org/wiki/Cryocooler" target="_blank">cryocooler</a> running off solar power.</p>
-<p>Hubble runs in a low orbit, where Earth&#8217;s magnetic field is relatively strong. Starburst-1 is investigating how to use this trick in high orbits where we need much more powerful magnets, and how the magnetic field affects radiation. Gamma radiation and neutrons are unaffected by magnetic fields, but other radiation and cosmic rays could theoretically be deflected much as they are by Earth&#8217;s field.</p>
-<p>Starburst-1 has completed its <a href="https://payloadspace.com/exclusive-portals-starburst-1-conducts-first-maneuver/" target="_blank">initial manoeuvring</a> and will hopefully provide some long-term data on superconducting magnet performance and its resistance to space radiation. As for Zenno, they&#8217;re building on <a href="https://spectrum.ieee.org/electric-propulsion-thruster" target="_blank">earlier research in New Zealand</a> and have their eye on creating magnets powerful enough to generate thrust against the tenuous plasma of interplanetary space.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/feed/</wfw:commentRss>
-			<slash:comments>9</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1460653</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg" medium="image">
-			<media:title type="html">Starburst-1</media:title>
-		</media:content>
-
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/starburst_1_payload.jpg?w=400" medium="image">
-			<media:title type="html">Falcon payload fairing packed with satellites, one ringed in red</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Vape breathes New Life as Metronome</title>
-		<link>https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/</link>
-					<comments>https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/#respond</comments>
-		
-		<dc:creator><![CDATA[Jeremy Geppert]]></dc:creator>
-		<pubDate>Sun, 27 Dec 2026 00:00:23 +0000</pubDate>
-				<category><![CDATA[ARM]]></category>
-		<category><![CDATA[hardware]]></category>
-		<category><![CDATA[Raspberry Pi]]></category>
-		<category><![CDATA[reuse]]></category>
-		<category><![CDATA[vape]]></category>
-		<category><![CDATA[vape pen]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1460622</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?w=800" class="attachment-large size-large wp-post-image" alt="vape display, battery and encoder" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg 1205w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460661" data-permalink="https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/screenshot-2026-12-25-222130/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg" data-orig-size="1205,678" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="vapemetronome-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?w=800" /></div>To a hardware hackers delight, microcontrollers, displays and batteries are available for free if you look in the right places. For [fernangus], a vapes board, display, battery and USB-C charging <a href="https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?w=800" class="attachment-large size-large wp-post-image" alt="vape display, battery and encoder" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg 1205w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460661" data-permalink="https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/screenshot-2026-12-25-222130/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg" data-orig-size="1205,678" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="vapemetronome-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?w=800" /></div><p>To a hardware hackers delight, microcontrollers, displays and batteries are available for free if you look in the right places. For [fernangus], a vapes board, display, battery and USB-C charging circuit were <a href="https://github.com/fernangus/metronomo-vaper" target="_blank">repurposed into a pocket metronome</a>.</p>
-<p>The first step was identifying the chip used was a PUYA brand ARM Cortex-M0+ at 24 MHz with 24 KB of program memory and 2 KB of RAM. Next came flashing it with clever firmware using a Raspberry Pi Pico. [fernangus] then added a rotary encoder and a magnetic buzzer. The end result is a full featured digital metronome with all the features we could think you&#8217;d ever need for setting your beat. A slow turn of the rotary encoder lets you choose from 30-199 bpm while a fast turn increments it by four. A press and turn lets you set the time signature. Finally, a battery remaining percentage is shown on start up so you will never be short on beats.</p>
-<p>The whole project is well <a href="https://github.com/fernangus/metronomo-vaper" target="_blank">documented on github</a> complete with parts list, wiring diagrams and new firmware. We are hoping that a custom 3d printed case will be next.</p>
-<p><a href="https://hackaday.com/2022/05/05/2022-hackaday-prize-disposable-vape-pens-turned-project-parts/">Reusing parts from vapes</a> isn&#8217;t a new topic here but the creativity doesn&#8217;t stop and neither do the beats apparently.</p>
-<p><span id="more-1460622"></span></p>
-<p><iframe loading="lazy" title="De vaper desechable a metrónomo" width="800" height="450" src="https://www.youtube.com/embed/IzV3OrHwKGQ?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1460622</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg" medium="image">
-			<media:title type="html">vapemetronome-feature</media:title>
 		</media:content>
 	</item>
 	</channel>
