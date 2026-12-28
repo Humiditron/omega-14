@@ -13,7 +13,7 @@
 	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
 	<link>https://hackaday.com</link>
 	<description>Fresh hacks every day</description>
-	<lastBuildDate>Sun, 27 Dec 2026 17:15:39 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 28 Dec 2026 03:24:23 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,9 +21,82 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>Floptini: USB Floppy Controller on a Pico 2</title>
+		<link>https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/</link>
+					<comments>https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/#comments</comments>
+		
+		<dc:creator><![CDATA[Maya Posch]]></dc:creator>
+		<pubDate>Mon, 28 Dec 2026 06:00:33 +0000</pubDate>
+				<category><![CDATA[Microcontrollers]]></category>
+		<category><![CDATA[floppy]]></category>
+		<category><![CDATA[Paspberry Pi Pico]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1460713</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/floptini.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/floptini.png 1073w, https://hackaday.com/wp-content/uploads/2026/12/floptini.png?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2026/12/floptini.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/floptini.png?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460865" data-permalink="https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/floptini/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/floptini.png" data-orig-size="1073,603" data-comments-opened="1" data-image-title="floptini" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/floptini.png?w=800" /></div>The Floptini project by [Andrew Lynch] promises to be not just a way to connect typical 34-pin Shugart floppy disk drives via USB to PCs as a mass-storage device, but <a href="https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/floptini.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/floptini.png 1073w, https://hackaday.com/wp-content/uploads/2026/12/floptini.png?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2026/12/floptini.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/floptini.png?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460865" data-permalink="https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/floptini/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/floptini.png" data-orig-size="1073,603" data-comments-opened="1" data-image-title="floptini" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/floptini.png?w=800" /></div><p>The <a href="https://github.com/lynchaj/floptini" target="_blank">Floptini project</a> by [Andrew Lynch] promises to be not just a way to connect typical 34-pin Shugart floppy disk drives via USB to PCs as a mass-storage device, but also to provide access to the raw magnetic flux data of the floppy disk.</p>
+<p>For the brains on the custom PCB we find an RP2350-based Pico 2 board, which uses the PIO peripheral to handle the MFM-related timing for the on-disk data encoding and decoding. There&#8217;s also the option to drop in the pin-compatible Pimoroni Pico Plus 2 to use its onboard QSPI PSRAM for whole-disk caching.</p>
+<p>According to [Andrew] the project is currently in a prototyping phase, with the through-hole component-based PCB making expected modifications and tweaks that much easier. A finalized version of the PCB could use all SMD components and soldered-down RP2350 to make it much smaller, if that&#8217;s your thing.</p>
+<p>Projects like this are sorely needed, after all, <a href="https://hackaday.com/2026/07/07/its-now-imperative-that-you-copy-that-floppy/">it&#8217;s now imperative that you copy that floppy</a>!</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1460713</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/floptini.png" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/floptini.png" medium="image">
+			<media:title type="html">floptini</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>Hackaday Links: December 27, 2026</title>
+		<link>https://hackaday.com/2026/12/27/hackaday-links-december-27-2026/</link>
+					<comments>https://hackaday.com/2026/12/27/hackaday-links-december-27-2026/#respond</comments>
+		
+		<dc:creator><![CDATA[Tom Nardi]]></dc:creator>
+		<pubDate>Mon, 28 Dec 2026 03:00:31 +0000</pubDate>
+				<category><![CDATA[Hackaday Columns]]></category>
+		<category><![CDATA[Hackaday links]]></category>
+		<category><![CDATA[anthropic]]></category>
+		<category><![CDATA[Apollo 8]]></category>
+		<category><![CDATA[Bambu lab]]></category>
+		<category><![CDATA[china]]></category>
+		<category><![CDATA[hackaday links]]></category>
+		<category><![CDATA[heist]]></category>
+		<category><![CDATA[memory]]></category>
+		<category><![CDATA[steam deck]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1460982&#038;preview=true&#038;preview_id=1460982</guid>
+
+					<description><![CDATA[<div><img width="800" height="430" src="https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg?w=800" class="attachment-large size-large wp-post-image" alt="Hackaday Links Column Banner" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg 800w, https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg?resize=250,134 250w, https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg?resize=400,215 400w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="137037" data-permalink="https://hackaday.com/2014/11/09/hackaday-links-november-9-2014/had-links-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg" data-orig-size="800,430" data-comments-opened="1" data-image-title="Hackaday Links" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg?w=800" /></div>If you&#8217;ve found yourself thinking that what they&#8217;re charging for storage these days is highway robbery, you may be more right than you realized: A group of well-organized thieves has <a href="https://hackaday.com/2026/12/27/hackaday-links-december-27-2026/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="430" src="https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg?w=800" class="attachment-large size-large wp-post-image" alt="Hackaday Links Column Banner" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg 800w, https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg?resize=250,134 250w, https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg?resize=400,215 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="137037" data-permalink="https://hackaday.com/2014/11/09/hackaday-links-november-9-2014/had-links-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg" data-orig-size="800,430" data-comments-opened="1" data-image-title="Hackaday Links" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg?w=800" /></div><p>If you&#8217;ve found yourself thinking that what they&#8217;re charging for storage these days is highway robbery, you may be more right than you realized: <a href="https://www.msn.com/en-us/news/other/bay-area-heists-of-computer-chips-and-equipment-by-roving-crew-of-thieves-recalls-theft-fest-from-silicon-valley-s-first-chip-boom/ar-AA2kgBIB" target="_blank">A group of well-organized thieves</a> has been targeting shipments of SD cards and other tech hardware.</p>
+<p>The U.S. Department of Justice reports that the accused surveilled warehouses to see when trucks loaded with valuable hardware were leaving, and then, once they were on the move, ambushed them with crews of up to 20 people. While this particular group may have been the best organized, they are far from the only ones out there looking to hijack computer hardware. The report notes that the skyrocketing cost of memory and GPUs has triggered a surge in these sorts of crimes, and since prices aren&#8217;t expected to drop anytime soon, these robberies will likely become more common.</p>
+<p>Speaking of which, the high cost and low availability of memory are likely among the reasons <a href="https://boilingsteam.com/steam-deck-sales-have-collapsed-4-fold-in-2026-what-happened/" target="_blank">sales of the Steam Deck apparently collapsed in 2026</a>. By analyzing game sales and reviews, <em>Boiling Steam</em> has developed a method they believe gives them a fairly solid estimate of how many handhelds are being sold each week. If their numbers are even close to accurate, things look quite grim. Their data shows that demand absolutely cratered after the handheld&#8217;s price increased over the summer, with year-to-date sales dropping nearly 80% compared to 2025.</p>
+<p>Under normal circumstances, this wouldn&#8217;t interest us much, but we&#8217;ve noted that the Steam Deck has enjoyed a considerable following in the hacker community. Each year we see more and more Linux-powered handhelds used at Supercon, not for gaming, but as <a href="https://hackaday.com/2026/01/12/a-linux-power-user-puts-steamos-to-work/">powerful portable computers</a>. Indeed, a good chunk of the firmware for this year&#8217;s badge was developed on one of them. It&#8217;s also true that the overall state of gaming on Linux has been greatly improved thanks to the work Steam has put into getting as much of their library as possible running on the Steam Deck. Here&#8217;s hoping the real sales numbers are better than the estimates.</p>
+<p><span id="more-1460982"></span></p>
+<p>On the subject of faltering sales, a <a href="https://www.acq.osd.mil/dpap/policy/policyvault/USA003415-26-DPCAP.pdf" target="_blank">memo released by the U.S. Department of War</a> has put a ban on procuring 3D printers made in China for military use. Technically, printers made in Russia, Iran, or North Korea are also off-limits, but in practice the directive is clearly targeting companies like Bambu Lab and Creality. The US isn&#8217;t alone in this concern, as earlier in the year <a href="https://www.dailymail.com/news/article-15745305/Investigation-British-Armys-Chinese-3D-printers-weapons.html" target="_blank">Britain&#8217;s Ministry of Defence launched an investigation</a> into the use of Chinese 3D printers by their armed forces after it was revealed drone parts had been produced in the field by Bambu machines during a military exercise.</p>
+<p><a href="https://hackaday.com/wp-content/uploads/2026/12/links_122726_apollo.png" target="_blank"><img loading="lazy" decoding="async" data-attachment-id="1460991" data-permalink="https://hackaday.com/2026/12/27/hackaday-links-december-27-2026/links_122726_apollo/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/links_122726_apollo.png" data-orig-size="588,523" data-comments-opened="1" data-image-title="links_122726_apollo" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/links_122726_apollo.png?w=588" class="alignright wp-image-1460991" src="https://hackaday.com/wp-content/uploads/2026/12/links_122726_apollo.png?w=588" alt="" width="413" height="367" srcset="https://hackaday.com/wp-content/uploads/2026/12/links_122726_apollo.png 588w, https://hackaday.com/wp-content/uploads/2026/12/links_122726_apollo.png?resize=250,222 250w, https://hackaday.com/wp-content/uploads/2026/12/links_122726_apollo.png?resize=400,356 400w" sizes="auto, (max-width: 413px) 100vw, 413px" /></a>Finally, we wanted to call attention to a <a href="https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729" target="_blank">particularly well-done piece from <em>Gizmodo</em></a> that investigates a claim that the Apollo 8 mission inadvertently photographed a Chinese nuclear test in 1968. The story goes that a <a href="https://x.com/nitarshan/status/2135440252584055211" target="_blank">researcher at Anthropic</a> directed the company&#8217;s latest AI model to search NASA&#8217;s image archives and that it found a picture of Earth showing a tiny fireball at the approximate time and location of China&#8217;s test. If legitimate, it would be the only known image &#8212; publicly, anyway &#8212; of a nuclear detonation taken from space.</p>
+<p>In the tradition of true journalism, author Jody Serrano went back to <a href="https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=AS08&amp;roll=16&amp;frame=2650" target="_blank">the original NASA image</a> to see if all the facts lined up or if it was just AI hallucinations. Sure enough, the tiny orange bloom in the sky does show up where the AI said it would be. She also noted that it&#8217;s not hard to see why the image had gone unnoticed for so long, as even when she knew where it was supposed to be, she had to zoom in and tweak the image contrast before it became apparent.</p>
+<hr />
+<p>See something interesting that you think would be a good fit for our weekly Links column? <a href="https://hackaday.com/submit-a-tip/">Drop us a line</a>; we&#8217;d love to hear about it.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/27/hackaday-links-december-27-2026/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1460982</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg" medium="image">
+			<media:title type="html">Hackaday Links</media:title>
+		</media:content>
+
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/links_122726_apollo.png?w=588" medium="image" />
+	</item>
+		<item>
 		<title>Watching the Geminids By Radio</title>
 		<link>https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/</link>
-					<comments>https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/#respond</comments>
+					<comments>https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/#comments</comments>
 		
 		<dc:creator><![CDATA[Bryan Cockfield]]></dc:creator>
 		<pubDate>Mon, 28 Dec 2026 00:00:11 +0000</pubDate>
@@ -40,14 +113,14 @@
 		<category><![CDATA[RTL-SDR]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1460876</guid>
 
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg 1500w, https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460880" data-permalink="https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/meteor-bounce-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg" data-orig-size="1500,844" data-comments-opened="1" data-image-title="meteor-bounce-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?w=800" /></div>Radio waves reflect off of a lot of things. Sometimes that&#8217;s to our detriment, like trying to get good WiFi coverage in a big house or receive accurate GPS signals <a href="https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg 1500w, https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460880" data-permalink="https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/meteor-bounce-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg" data-orig-size="1500,844" data-comments-opened="1" data-image-title="meteor-bounce-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?w=800" /></div><p>Radio waves reflect off of a lot of things. Sometimes that&#8217;s to our detriment, like trying to get good WiFi coverage in a big house or receive accurate GPS signals in a city with a lot of tall buildings. But this behavior can be used to one&#8217;s advantage as well, like when ham radio operators bounce signals off of the ionosphere to communicate over incredibly long distances. In fact, many radio operators will bounce signals off of whatever objects they can find from the moon, the auroras, and even passing aircraft. So it might be no surprise that radio signals can be bounced off of incoming meteors as well, <a href="https://www.rtl-sdr.com/detecting-the-geminids-meteor-shower-with-an-indoor-dipole-rtl-sdr-and-the-graves-radar/" target="_blank">and this project used that feature of radio to monitor the recent Geminid meteor shower</a>.</p>
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg 1500w, https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460880" data-permalink="https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/meteor-bounce-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg" data-orig-size="1500,844" data-comments-opened="1" data-image-title="meteor-bounce-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?w=800" /></div>Radio waves reflect off of a lot of things. Sometimes that&#8217;s to our detriment, like trying to get good WiFi coverage in a big house or receive accurate GPS signals <a href="https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg 1500w, https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460880" data-permalink="https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/meteor-bounce-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg" data-orig-size="1500,844" data-comments-opened="1" data-image-title="meteor-bounce-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?w=800" /></div><p>Radio waves reflect off of a lot of things. Sometimes that&#8217;s to our detriment, like trying to get good WiFi coverage in a big house or receive accurate GPS signals in a city with a lot of tall buildings. But this behavior can be used to one&#8217;s advantage as well, like when ham radio operators bounce signals off of the ionosphere to communicate over incredibly long distances. In fact, many radio operators will bounce signals off of whatever objects they can find from the moon, the auroras, and even passing aircraft. So it might be no surprise that radio signals can be bounced off of incoming meteors as well, <a href="https://www.rtl-sdr.com/detecting-the-geminids-meteor-shower-with-an-indoor-dipole-rtl-sdr-and-the-graves-radar/" target="_blank">and this project used that feature of radio to monitor the recent Geminid meteor shower</a>.</p>
 <p>The project comes to us from [Nicolas] who lives in Bordeaux, a little ways over the horizon from a <a href="https://en.wikipedia.org/wiki/GRAVES_(system)" target="_blank">GRAVES</a> radar station. He can&#8217;t hear this station without something at high altitude to bounce its signal off of, so with that in mind he built a 1.4m dipole antenna and attached it to a software-defined radio to monitor for signals coming from the radar station. The theory here is that any meteor burning up in the atmosphere would reflect the radar signals for just long enough to be detectable and noted in the software. So, monitoring for the Geminid meteor showers the concept was proven when it detected 75 meteor candidates, compared to single-digit numbers on reference nights without a higher-than-expected number of meteors.</p>
 <p>[Nicolas] goes into a lot more detail <a href="https://eirvane.com/meteores/en/" target="_blank">on his own blog</a>, documenting the details of the antenna, its placement, and the analysis of the radio signals it receives. Radio astronomy like this can have <a href="https://hackaday.com/2024/04/17/getting-started-with-radio-astronomy/">a surprisingly low barrier of entry too</a>, with this specific project consisting of just a small antenna, an RTL-SDR dongle, and a Raspberry Pi. <a href="https://hackaday.com/2021/02/12/your-own-11-2-ghz-radio-telescope/">Of course when it comes to radio or astronomy you can always go bigger</a>.</p>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>4</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460876</post-id>
@@ -59,7 +132,7 @@
 		<item>
 		<title>Hidden in the Noise: DIY Motorcycle IMU Learnings</title>
 		<link>https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/</link>
-					<comments>https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/#respond</comments>
+					<comments>https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/#comments</comments>
 		
 		<dc:creator><![CDATA[Jeremy Geppert]]></dc:creator>
 		<pubDate>Sun, 27 Dec 2026 21:00:17 +0000</pubDate>
@@ -70,7 +143,7 @@
 		<category><![CDATA[motorcycle]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1459923</guid>
 
-					<description><![CDATA[<div><img width="800" height="327" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?w=800" class="attachment-large size-large wp-post-image" alt="Motorcycle with yaw, pitch, roll, up-down, left-right, forward-backward visually explained" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png 975w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?resize=250,102 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?resize=400,163 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?resize=800,327 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1459939" data-permalink="https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/screenshot-2026-12-23-144539/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png" data-orig-size="975,398" data-comments-opened="1" data-image-title="Motorcycle IMU Senses" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?w=800" /></div>It&#8217;s well known that modern cars and motorcycles incorporate inertial measurement units (IMUs) &#8212; these precise near real-time measurements allow the vehicles computer to assist with traction control, braking, power <a href="https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/" class="read-more">&#8230;read more</a>]]></description>
+					<description><![CDATA[<div><img width="800" height="327" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?w=800" class="attachment-large size-large wp-post-image" alt="Motorcycle with yaw, pitch, roll, up-down, left-right, forward-backward visually explained" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png 975w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?resize=250,102 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?resize=400,163 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?resize=800,327 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459939" data-permalink="https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/screenshot-2026-12-23-144539/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png" data-orig-size="975,398" data-comments-opened="1" data-image-title="Motorcycle IMU Senses" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?w=800" /></div>It&#8217;s well known that modern cars and motorcycles incorporate inertial measurement units (IMUs) &#8212; these precise near real-time measurements allow the vehicles computer to assist with traction control, braking, power <a href="https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/" class="read-more">&#8230;read more</a>]]></description>
 										<content:encoded><![CDATA[<div><img width="800" height="327" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?w=800" class="attachment-large size-large wp-post-image" alt="Motorcycle with yaw, pitch, roll, up-down, left-right, forward-backward visually explained" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png 975w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?resize=250,102 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?resize=400,163 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?resize=800,327 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459939" data-permalink="https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/screenshot-2026-12-23-144539/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png" data-orig-size="975,398" data-comments-opened="1" data-image-title="Motorcycle IMU Senses" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?w=800" /></div><p>It&#8217;s well known that modern cars and motorcycles incorporate inertial measurement units (IMUs) &#8212; these precise near real-time measurements allow the vehicles computer to assist with traction control, braking, power distribution and other important features. In theory this makes modern vehicles safer and easier to drive, but what if your vintage street bike doesn&#8217;t have this sort of technology onboard and you are a curious individual?</p>
 <p><a href="https://hackaday.com/wp-content/uploads/2026/12/gxxr_detail.jpg" target="_blank"><img loading="lazy" decoding="async" data-attachment-id="1460291" data-permalink="https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/gxxr_detail/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/gxxr_detail.jpg" data-orig-size="768,511" data-comments-opened="1" data-image-title="gxxr_detail" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/gxxr_detail.jpg?w=768" class="alignright size-medium wp-image-1460291" src="https://hackaday.com/wp-content/uploads/2026/12/gxxr_detail.jpg?w=400" alt="" width="400" height="266" srcset="https://hackaday.com/wp-content/uploads/2026/12/gxxr_detail.jpg 768w, https://hackaday.com/wp-content/uploads/2026/12/gxxr_detail.jpg?resize=250,166 250w, https://hackaday.com/wp-content/uploads/2026/12/gxxr_detail.jpg?resize=400,266 400w" sizes="auto, (max-width: 400px) 100vw, 400px" /></a>In [Tendai Bhebhe]&#8217;s case, you grab some off-the-shelf MPU6050 IMU modules, connect them to a datalogger, and hack the whole thing into your 2003 Suzuki GSX-R1000! [Tendai] digs into all the <a href="https://projectgxxr.com/imus-and-motion-limits-and-challenges/" target="_blank">limits and challenges in his first post.</a> Where this gets even more interesting is a recent second look at the collected data and <a href="https://projectgxxr.com/sensor-data-logs-part-2/" target="_blank">making sense of it</a>.</p>
 <p>Admittedly, a bit of AI was used to help analyze what was thought to be just noise. This second look uncovered some interesting REVelations to include being able to derive engine RPM and that the stock rear sprocket had been changed from factory specs.</p>
@@ -78,7 +151,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1459923</post-id>
@@ -92,7 +165,7 @@
 		<item>
 		<title>How Computers Align 3D Scans With Iterative Closest Point</title>
 		<link>https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/</link>
-					<comments>https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/#respond</comments>
+					<comments>https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/#comments</comments>
 		
 		<dc:creator><![CDATA[Maya Posch]]></dc:creator>
 		<pubDate>Sun, 27 Dec 2026 18:00:20 +0000</pubDate>
@@ -111,7 +184,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>2</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1435863</post-id>
@@ -142,7 +215,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/feed/</wfw:commentRss>
-			<slash:comments>9</slash:comments>
+			<slash:comments>15</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460131</post-id>
@@ -176,76 +249,13 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/27/overbuilding-a-tape-dispenser-with-hand-tools/feed/</wfw:commentRss>
-			<slash:comments>12</slash:comments>
+			<slash:comments>13</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460240</post-id>
 		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/tapeDespensorFeat.jpg" />
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/tapeDespensorFeat.jpg" medium="image">
 			<media:title type="html">tapeDespensorFeat</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Emulating the Fairchild F8 processor with an AVR</title>
-		<link>https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/</link>
-					<comments>https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/#comments</comments>
-		
-		<dc:creator><![CDATA[Maya Posch]]></dc:creator>
-		<pubDate>Sun, 27 Dec 2026 09:10:16 +0000</pubDate>
-				<category><![CDATA[Repair Hacks]]></category>
-		<category><![CDATA[Reverse Engineering]]></category>
-		<category><![CDATA[fairchild]]></category>
-		<category><![CDATA[racal]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1460716</guid>
-
-					<description><![CDATA[<div><img width="800" height="247" src="https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg 1049w, https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg?resize=250,77 250w, https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg?resize=400,124 400w, https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg?resize=800,247 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460742" data-permalink="https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/racal_ra_1792_front/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg" data-orig-size="1049,324" data-comments-opened="1" data-image-meta="{&quot;aperture&quot;:&quot;1.8&quot;,&quot;camera&quot;:&quot;Galaxy A14&quot;,&quot;created_timestamp&quot;:&quot;1797706018&quot;,&quot;focal_length&quot;:&quot;3.98&quot;,&quot;iso&quot;:&quot;800&quot;,&quot;shutter_speed&quot;:&quot;0.049998&quot;}" data-image-title="racal_ra_1792_Front" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg?w=800" /></div>After recently pulling a Racal RA1792 HF Receiver out of storage, [Andrew Holme] was dismayed to discover that the memory backup battery had done what those batteries tend to do, <a href="https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="247" src="https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg 1049w, https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg?resize=250,77 250w, https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg?resize=400,124 400w, https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg?resize=800,247 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460742" data-permalink="https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/racal_ra_1792_front/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg" data-orig-size="1049,324" data-comments-opened="1" data-image-meta="{&quot;aperture&quot;:&quot;1.8&quot;,&quot;camera&quot;:&quot;Galaxy A14&quot;,&quot;created_timestamp&quot;:&quot;1797706018&quot;,&quot;focal_length&quot;:&quot;3.98&quot;,&quot;iso&quot;:&quot;800&quot;,&quot;shutter_speed&quot;:&quot;0.049998&quot;}" data-image-title="racal_ra_1792_Front" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg?w=800" /></div><p><img loading="lazy" decoding="async" data-attachment-id="1460743" data-permalink="https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/andrew_holme_fairchild_f8_avr_fitted_thumb/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/andrew_holme_fairchild_f8_avr_Fitted_thumb.jpg" data-orig-size="404,404" data-comments-opened="1" data-image-meta="{&quot;aperture&quot;:&quot;2.8&quot;,&quot;camera&quot;:&quot;Galaxy A14&quot;,&quot;created_timestamp&quot;:&quot;1797428975&quot;,&quot;focal_length&quot;:&quot;3.38&quot;,&quot;iso&quot;:&quot;400&quot;,&quot;shutter_speed&quot;:&quot;0.039995&quot;}" data-image-title="andrew_holme_fairchild_f8_avr_Fitted_thumb" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/andrew_holme_fairchild_f8_avr_Fitted_thumb.jpg?w=404" class="size-medium wp-image-1460743 alignright" src="https://hackaday.com/wp-content/uploads/2026/12/andrew_holme_fairchild_f8_avr_Fitted_thumb.jpg?w=400" alt="" width="400" height="400" srcset="https://hackaday.com/wp-content/uploads/2026/12/andrew_holme_fairchild_f8_avr_Fitted_thumb.jpg 404w, https://hackaday.com/wp-content/uploads/2026/12/andrew_holme_fairchild_f8_avr_Fitted_thumb.jpg?resize=250,250 250w, https://hackaday.com/wp-content/uploads/2026/12/andrew_holme_fairchild_f8_avr_Fitted_thumb.jpg?resize=400,400 400w" sizes="auto, (max-width: 400px) 100vw, 400px" />After recently pulling a Racal RA1792 HF Receiver out of storage, [Andrew Holme] was dismayed to discover that the memory backup battery had done what those batteries tend to do, which is to leak their corrosive electrolyte all over the processor PCB. After cleaning up the mess and repairing traces the receiver briefly worked, before requiring more new parts. This led [Andrew] to wonder whether the 1975-era Fairchild F8 processor and its peripheral ICs could <a href="http://www.aholme.co.uk/RA1792/Main.htm" target="_blank">perhaps be replaced by a humble AVR MCU</a>.</p>
-<p>At face value this seems like a reasonable proposition, as the <a href="https://en.wikipedia.org/wiki/Fairchild_F8" target="_blank">Fairchild F8</a> is quite barebones even by 8-bit MCU standards, with e.g. stacks implemented in software and no program counter. On the original processor board it used the original &#8211; Mostek-produced &#8211; 3850 CPU and 3853 static memory interface chips, along with a 3851 PIO chip on the SCORE interface card.</p>
-<p>Here the choice for an AVR MCU rather than another modern MCU makes sense, as many of the AVR MCUs are native 5V designs that will happily work in a system like this without the need for logic level shifters and additional voltage regulators. Thus [Andrew] set out to design a custom board based around the well-known Atmel ATMega328P MCU, along with an <a href="https://www.nisshinbo-microdevices.co.jp/en/products/reset-voltage-detector/spec/?product=nju2103a" target="_blank">NJU2103A</a> reset supervisor IC to be on the safe side.</p>
-<p>The full ASM listing for the F8 emulator as well as PCB files and more can be found on the project page. Of note is that the F8 emulator is cycle-accurate, which mostly means that the AVR is left executing NOP instructions most of the time as the F8 3850 at 2 MHz with 4+ cycles per clock is really that slow.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1460716</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg" medium="image">
-			<media:title type="html">racal_ra_1792_Front</media:title>
-		</media:content>
-
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/andrew_holme_fairchild_f8_avr_Fitted_thumb.jpg?w=400" medium="image" />
-	</item>
-		<item>
-		<title>Portable 64 is Getting Real Hardware</title>
-		<link>https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/</link>
-					<comments>https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/#comments</comments>
-		
-		<dc:creator><![CDATA[Jeremy Geppert]]></dc:creator>
-		<pubDate>Sun, 27 Dec 2026 06:00:29 +0000</pubDate>
-				<category><![CDATA[computer hacks]]></category>
-		<category><![CDATA[laptops hacks]]></category>
-		<category><![CDATA[Retrocomputing]]></category>
-		<category><![CDATA[c64 laptop]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1460485</guid>
-
-					<description><![CDATA[<div><img width="625" height="625" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?w=625" class="attachment-large size-large wp-post-image" alt="person carrying a portable c64" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg 680w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?resize=250,250 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?resize=400,400 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?resize=625,625 625w" sizes="auto, (max-width: 625px) 100vw, 625px" data-attachment-id="1460499" data-permalink="https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/screenshot-2026-12-25-151847-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg" data-orig-size="680,680" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="portable64-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?w=625" /></div>About a year ago [Kevin Noki] built what he envisioned a laptop version of a Commodore 64 (Portable 64) might have looked like back in the 1980s. Since it needed <a href="https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="625" height="625" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?w=625" class="attachment-large size-large wp-post-image" alt="person carrying a portable c64" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg 680w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?resize=250,250 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?resize=400,400 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?resize=625,625 625w" sizes="auto, (max-width: 625px) 100vw, 625px" data-attachment-id="1460499" data-permalink="https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/screenshot-2026-12-25-151847-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg" data-orig-size="680,680" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="portable64-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?w=625" /></div><p>About a year ago [Kevin Noki] built what he envisioned a laptop version of a Commodore 64 (Portable 64) might have looked like back in the 1980s. Since it needed to run on portable power, using a Raspberry Pi made a lot of sense and of course emulation of the Commodore 64. He received a ton of positive feedback on the original design and it is on display in the Computer Museum Cologne. He is now <a href="https://www.youtube.com/watch?v=aD8qVpBIjtw" target="_blank">revisiting the project</a> to build it around real vintage Commodore 64 hardware.</p>
-<p>He first procures and restores a C64 mainboard and keyboard. Then he starts tackling the multiple voltage appetite that makes powering it from a portable power bank a challenge. Spoiler Alert: There was smoke. At least he won&#8217;t need to build the keyboard and keys from scratch this time. He hints at this being a design the rest of us will be able to build ourselves. We will be following this project closely and can&#8217;t wait to see the final result.</p>
-<p>If you missed this <a href="https://hackaday.com/2025/12/15/building-a-commodore-64-laptop/">first version of the project</a> it is worth checking out the full build process.</p>
-<p><span id="more-1460485"></span></p>
-<p><iframe loading="lazy" title="The Portable 64 Is Getting REAL Hardware! – Part 1" width="800" height="450" src="https://www.youtube.com/embed/aD8qVpBIjtw?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/feed/</wfw:commentRss>
-			<slash:comments>13</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1460485</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg" medium="image">
-			<media:title type="html">portable64-feature</media:title>
 		</media:content>
 	</item>
 	</channel>
