@@ -13,7 +13,7 @@
 	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
 	<link>https://hackaday.com</link>
 	<description>Fresh hacks every day</description>
-	<lastBuildDate>Tue, 29 Dec 2026 20:41:14 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 29 Dec 2026 21:04:22 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,72 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>Analog Robot Tracks, Gathers Light</title>
+		<link>https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light/</link>
+					<comments>https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light/#respond</comments>
+		
+		<dc:creator><![CDATA[Bryan Cockfield]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 03:00:12 +0000</pubDate>
+				<category><![CDATA[Robots Hacks]]></category>
+		<category><![CDATA[74AC240]]></category>
+		<category><![CDATA[analog]]></category>
+		<category><![CDATA[art]]></category>
+		<category><![CDATA[beam robot]]></category>
+		<category><![CDATA[motor]]></category>
+		<category><![CDATA[robot]]></category>
+		<category><![CDATA[solar tracker]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1461075</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg 1422w, https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1461084" data-permalink="https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light/beam-robot-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg" data-orig-size="1422,800" data-comments-opened="1" data-image-title="beam-robot-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg?w=800" /></div>Microcontrollers have gotten extremely easy to program in use over the past few decades. What once took specialized equipment and knowledge in the past is now generally just a few <a href="https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg 1422w, https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1461084" data-permalink="https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light/beam-robot-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg" data-orig-size="1422,800" data-comments-opened="1" data-image-title="beam-robot-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg?w=800" /></div><p>Microcontrollers have gotten extremely easy to program in use over the past few decades. What once took specialized equipment and knowledge in the past is now generally just a few clicks away from blinking lights or doing any other task a computer can work on. But their digital nature often abstracts away some of the artistry and creativity of building an analog circuit that can do similar tasks. BEAM robots exist to help fill that void, <a href="https://www.squareorbits.com/robots/bare-bones-head/" target="_blank">and this one does light tracking and LED flashing, all automatically</a>.</p>
+<p>To track the brightest light source, the tiny robot uses a 74AC240 chip which is a package with a set of inverters. In this machine they are configured as a bicore, with some of the inverter outputs driving the motor that rotates the head and another set of inverters driving the &#8220;pummer&#8221; circuit. This is an LED driver circuit somewhat unique to BEAM projects that runs when the lights are out, with harvested energy stored in a capacitor in this case. Most of the rest of the robot is built with various pieces of scrap, adding to its steam- or solarpunk aesthetic.</p>
+<p>With the robot online, its circuitry acts as an oscillator that automatically points it to the closest source of light. Unlike other light-tracking robots this one is always tracking, so designs like this can have a bit of wobble or oscillation once they home in on the light source. But with a project like this that isn&#8217;t focused on efficiency as its main goal, this can largely be ignored in favor of a simpler circuit. In fact, <a href="https://hackaday.com/2021/07/25/a-simple-sun-tracker-with-very-few-parts/">some of the simplest circuits make for the best solar trackers</a> that can be used for things like larger photovoltaic arrays.</p>
+<p><span id="more-1461075"></span></p>
+<p><iframe title="BEAM Bot - Light-Seeking Head &amp; Pummer" width="800" height="450" src="https://www.youtube.com/embed/PGgIogqiA00?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1461075</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg" medium="image">
+			<media:title type="html">beam-robot-main</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>40c3: Key Knowledge in Lockpicking</title>
+		<link>https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/</link>
+					<comments>https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/#comments</comments>
+		
+		<dc:creator><![CDATA[Elliot Williams]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 00:00:03 +0000</pubDate>
+				<category><![CDATA[classic hacks]]></category>
+		<category><![CDATA[cons]]></category>
+		<category><![CDATA[lockpicking hacks]]></category>
+		<category><![CDATA[40c3]]></category>
+		<category><![CDATA[lockpicking]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1461321</guid>
+
+					<description><![CDATA[<div><img width="800" height="533" src="https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png 1200w, https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png?resize=250,167 250w, https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png?resize=400,267 400w, https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png?resize=800,533 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461322" data-permalink="https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png" data-orig-size="1200,800" data-comments-opened="1" data-image-title="40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png?w=800" /></div>[Cameron], [mh], and [Ray] took us on a three-stop tour of the current state of the art in lockpicking, and if you&#8217;re pick-curious, you should absolutely give this talk a <a href="https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="533" src="https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png 1200w, https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png?resize=250,167 250w, https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png?resize=400,267 400w, https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png?resize=800,533 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461322" data-permalink="https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png" data-orig-size="1200,800" data-comments-opened="1" data-image-title="40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png?w=800" /></div><p>[Cameron], [mh], and [Ray] took us on a <a href="https://media.ccc.de/v/40c3-3381-key-knowledge-for-model-citizens-lockpicking" target="_blank">three-stop tour of the current state of the art in lockpicking</a>, and if you&#8217;re pick-curious, you should absolutely give this talk a watch. From padlocks to high-security locks, all the way up to ultrawideband remote car keys, it&#8217;s all here.</p>
+<p>[Ray] starts off with &#8220;traditional&#8221; lockpicking, but moves pretty quickly beyond picks and tension wrenches to bump keys and electronic vibrating pick tools. [Cameron] takes over with some interesting lock forensics, demonstrating how you can see the traces of everything [Ray] just did literally scratched into the metal that the lock is made of. But then he also shows some interesting examples of how 3D printing can be used in lockpicking, including demonstrating how the combo of 3D printing and lock imprinting can defeat a four-axis super-secure ball lock, and make an &#8220;unduplicatable&#8221; spare key to boot.</p>
+<p>Finally [mh] demonstrates a couple attacks against electronic locks, and funnily enough, the first is almost comically physical. Because a motor needs to turn the cylinder from the inside, and because physical tolerances are a thing, there are springs between a turning plate and the fingers that grip to open the lock. He presses down on the doorknob with a hammer drill, and it pops open in a second. But of course, electronic locks also add computers into the mix, and he demonstrates an instance where bad cryptography opens sesame. The talk ends with ultrawideband remote car locks, and how all of the modern network hacking tooling comes into play.</p>
+<p>Locksport is basically applied curiosity, and if you&#8217;re looking for a bird&#8217;s-eye overview of what all the possibilities are, this talk has you covered.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1461321</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png" medium="image">
+			<media:title type="html">40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>How To Detect Microwave Popcorn Pops Reliably</title>
 		<link>https://hackaday.com/2026/12/29/how-to-detect-microwave-popcorn-pops-reliably/</link>
 					<comments>https://hackaday.com/2026/12/29/how-to-detect-microwave-popcorn-pops-reliably/#comments</comments>
@@ -36,8 +102,8 @@
 		<category><![CDATA[popcorn]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1461173</guid>
 
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png 1455w, https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1171532" data-permalink="https://hackaday.com/2026/10/10/why-every-microwave-has-a-popcorn-button-but-every-bag-warns-you-not-to-use-it/popcorn-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png" data-orig-size="1455,818" data-comments-opened="1" data-image-title="popcorn-banner" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png?w=800" /></div>The key to an ideal batch of microwave popcorn is knowing when to stop; the idea is to get the process as complete as possible without a risk of overheating. <a href="https://hackaday.com/2026/12/29/how-to-detect-microwave-popcorn-pops-reliably/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png 1455w, https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1171532" data-permalink="https://hackaday.com/2026/10/10/why-every-microwave-has-a-popcorn-button-but-every-bag-warns-you-not-to-use-it/popcorn-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png" data-orig-size="1455,818" data-comments-opened="1" data-image-title="popcorn-banner" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png?w=800" /></div><p>The key to an ideal batch of microwave popcorn is knowing when to stop; the idea is to get the process as complete as possible without a risk of overheating. Some fancy microwaves use a microphone to automate this process, but most do not. This led [Amarendra] to wonder <a href="https://abadugu.com/posts/popcorn_popping_detection_nov2025/" target="_blank">how hard it would be to use a microphone to detect pops</a>?</p>
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png 1455w, https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1171532" data-permalink="https://hackaday.com/2026/10/10/why-every-microwave-has-a-popcorn-button-but-every-bag-warns-you-not-to-use-it/popcorn-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png" data-orig-size="1455,818" data-comments-opened="1" data-image-title="popcorn-banner" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png?w=800" /></div>The key to an ideal batch of microwave popcorn is knowing when to stop; the idea is to get the process as complete as possible without a risk of overheating. <a href="https://hackaday.com/2026/12/29/how-to-detect-microwave-popcorn-pops-reliably/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png 1455w, https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1171532" data-permalink="https://hackaday.com/2026/10/10/why-every-microwave-has-a-popcorn-button-but-every-bag-warns-you-not-to-use-it/popcorn-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png" data-orig-size="1455,818" data-comments-opened="1" data-image-title="popcorn-banner" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png?w=800" /></div><p>The key to an ideal batch of microwave popcorn is knowing when to stop; the idea is to get the process as complete as possible without a risk of overheating. Some fancy microwaves use a microphone to automate this process, but most do not. This led [Amarendra] to wonder <a href="https://abadugu.com/posts/popcorn_popping_detection_nov2025/" target="_blank">how hard it would be to use a microphone to detect pops</a>?</p>
 <p>Happily, [Amarendra] found it&#8217;s not too hard to detect the rate of popcorn pops with relatively straightforward sound processing. When heating a bag of popcorn there are two main sounds happening: the background noise from the machine itself, and the pops from kernels. These are two very different sounds; the machine noise is a low-frequency constant hum, and the pops are sharp transient spikes. Picking out those fast spikes gets even easier and more reliable with a little bit of audio work.</p>
 <p>[Amarendra] made a recording and created a noise profile from the machine hum before any popping happens. Subtract that from the rest of the audio, and pops stand out very clearly. A simple threshold is all it takes to pick out individual pops, and more importantly, how rapidly they occur.</p>
 <p>There are some shortcomings to this system &#8212; one detected &#8220;pop&#8221; often masks multiple kernels popping at once, for example &#8212; but that&#8217;s not a dealbreaker. [Amarendra] learned that the average bag of popcorn contains between 400 and 600 kernels, but there is really no need to account for each one in order to track the process.</p>
@@ -45,7 +111,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/29/how-to-detect-microwave-popcorn-pops-reliably/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
+			<slash:comments>4</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1461173</post-id>
@@ -57,7 +123,7 @@
 		<item>
 		<title>Software Upgrades for DIY GOES Stations</title>
 		<link>https://hackaday.com/2026/12/29/software-upgrades-for-diy-goes-stations/</link>
-					<comments>https://hackaday.com/2026/12/29/software-upgrades-for-diy-goes-stations/#respond</comments>
+					<comments>https://hackaday.com/2026/12/29/software-upgrades-for-diy-goes-stations/#comments</comments>
 		
 		<dc:creator><![CDATA[Bryan Cockfield]]></dc:creator>
 		<pubDate>Tue, 29 Dec 2026 19:30:51 +0000</pubDate>
@@ -75,7 +141,7 @@
 		<category><![CDATA[weather]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1461061</guid>
 
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg 1422w, https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1461069" data-permalink="https://hackaday.com/2026/12/29/software-upgrades-for-diy-goes-stations/goes-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg" data-orig-size="1422,800" data-comments-opened="1" data-image-title="goes-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg?w=800" /></div>The GOES satellites sit in geostationary orbits and continuously send weather imagery down to anyone with an antenna that can listen to it, without complicated tracking or specialized and expensive <a href="https://hackaday.com/2026/12/29/software-upgrades-for-diy-goes-stations/" class="read-more">&#8230;read more</a>]]></description>
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg 1422w, https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461069" data-permalink="https://hackaday.com/2026/12/29/software-upgrades-for-diy-goes-stations/goes-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg" data-orig-size="1422,800" data-comments-opened="1" data-image-title="goes-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg?w=800" /></div>The GOES satellites sit in geostationary orbits and continuously send weather imagery down to anyone with an antenna that can listen to it, without complicated tracking or specialized and expensive <a href="https://hackaday.com/2026/12/29/software-upgrades-for-diy-goes-stations/" class="read-more">&#8230;read more</a>]]></description>
 										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg 1422w, https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461069" data-permalink="https://hackaday.com/2026/12/29/software-upgrades-for-diy-goes-stations/goes-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg" data-orig-size="1422,800" data-comments-opened="1" data-image-title="goes-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg?w=800" /></div><p>The GOES satellites sit in geostationary orbits and continuously send weather imagery down to anyone with an antenna that can listen to it, without complicated tracking or specialized and expensive equipment. That generally means a dish of some sort to get a high enough gain for the relatively weak signals, and some off-the-shelf hardware. You&#8217;ll need some software as well, and <a href="https://hamradio.my/goes-satellite-ground-station-raspberry-pi-usradioguy/" target="_blank">this suite from [USRadioguy] simplifies this process and also adds a few useful tools for setting up weather satellite monitoring station</a>.</p>
 <p>Assuming that the minimum hardware needs are met, the software runs a simple installer script that sets up everything on the computer that will be hooked up to the software-defined radio pointed at the GOES satellite. After the script runs, you&#8217;ll have an Apache server to offer up a web page of the received images, a freshly-compiled version of goestools, receiver and decoder config files, and some automation to build a 24-hour video loop and do some image housekeeping.</p>
 <p>One of the handy tools this software ships with is a helper for getting the satellite dish pointed exactly in the right spot. It gives the user a &#8220;vit average&#8221; that corresponds to the error rate of the signal, with a lower number meaning the dish is more accurately aimed. Once an appropriate number is reached, the dish can be fixed in place since the satellites are geostationary.</p>
@@ -83,7 +149,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/29/software-upgrades-for-diy-goes-stations/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1461061</post-id>
@@ -117,7 +183,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/29/a-usb-wifi-driver-for-android-userspace/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
+			<slash:comments>6</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1459584</post-id>
@@ -157,7 +223,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
+			<slash:comments>9</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460648</post-id>
@@ -198,79 +264,13 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/29/windows-on-arm-try-98-on-apple-silicon/feed/</wfw:commentRss>
-			<slash:comments>19</slash:comments>
+			<slash:comments>22</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1461089</post-id>
 		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/neo98-windows98-on-arm-feat.jpg" />
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/neo98-windows98-on-arm-feat.jpg" medium="image">
 			<media:title type="html">neo98-windows98-on-arm-feat</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>DIY Drone Blaster from Microwave Oven Parts</title>
-		<link>https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts/</link>
-					<comments>https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts/#comments</comments>
-		
-		<dc:creator><![CDATA[Jeremy Geppert]]></dc:creator>
-		<pubDate>Tue, 29 Dec 2026 06:00:42 +0000</pubDate>
-				<category><![CDATA[drone hacks]]></category>
-		<category><![CDATA[anti drone defenses]]></category>
-		<category><![CDATA[drone]]></category>
-		<category><![CDATA[microwave engineering]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1460896</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/DroneMicrowave-feature.png?w=800" class="attachment-large size-large wp-post-image" alt="person standing next to microwave dish" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/DroneMicrowave-feature.png 1168w, https://hackaday.com/wp-content/uploads/2026/12/DroneMicrowave-feature.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/DroneMicrowave-feature.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/DroneMicrowave-feature.png?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460915" data-permalink="https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts/dronemicrowave-feature/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/DroneMicrowave-feature.png" data-orig-size="1168,657" data-comments-opened="1" data-image-title="DroneMicrowave-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/DroneMicrowave-feature.png?w=800" /></div>This microwave drone weapon is firmly in the &#8220;Don&#8217;t Try This At Home&#8221; category, however it is very educational. It&#8217;s not [Tech Ingredients] first venture into directive energy devices. This <a href="https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/DroneMicrowave-feature.png?w=800" class="attachment-large size-large wp-post-image" alt="person standing next to microwave dish" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/DroneMicrowave-feature.png 1168w, https://hackaday.com/wp-content/uploads/2026/12/DroneMicrowave-feature.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/DroneMicrowave-feature.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/DroneMicrowave-feature.png?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460915" data-permalink="https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts/dronemicrowave-feature/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/DroneMicrowave-feature.png" data-orig-size="1168,657" data-comments-opened="1" data-image-title="DroneMicrowave-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/DroneMicrowave-feature.png?w=800" /></div><p>This microwave drone weapon is firmly in the &#8220;Don&#8217;t Try This At Home&#8221; category, however it is very educational. It&#8217;s not [Tech Ingredients] first venture into directive energy devices. This <a href="https://www.youtube.com/watch?v=zJhxwS2OgvA" target="_blank">master class</a> is a <em>focused</em> deep dive on how effective microwaves can be used to take out consumer level drones.</p>
-<p>Consumer microwave oven magnetrons were salvaged and used in this project. They take a small side quest that explains how the magnetron works and the importance of how they are mounted. Next, a corrective lens is 3D printed from PETG and attached with RTV silicone. The real fun starts when they get into the testing and frying drones. But not before they build different panels that visually shows where the microwaves are landing to prove it is focused.</p>
-<p>We appreciate how they are taking safety seriously with the proper personal protective equipment and contained lab environment. So go grab a beverage and your notebook, class is in session.</p>
-<p>Microwaving drones is not a new concept. A while back we covered the US Air Force Research Laboratory testing of <a href="https://hackaday.com/2023/05/20/thor-microwaves-drone-swarms/">THOR (<em>Tactical High-power Operational Responder).</em></a></p>
-<p><span id="more-1460896"></span></p>
-<p><iframe loading="lazy" title="We Built Something Drones Should Be Afraid Of..." width="800" height="450" src="https://www.youtube.com/embed/zJhxwS2OgvA?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts/feed/</wfw:commentRss>
-			<slash:comments>45</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1460896</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/DroneMicrowave-feature.png" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/DroneMicrowave-feature.png" medium="image">
-			<media:title type="html">DroneMicrowave-feature</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Measuring 20-Nanometer Displacements with an Opto-Interrupter</title>
-		<link>https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/</link>
-					<comments>https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/#comments</comments>
-		
-		<dc:creator><![CDATA[Aaron Beckendorf]]></dc:creator>
-		<pubDate>Tue, 29 Dec 2026 03:00:50 +0000</pubDate>
-				<category><![CDATA[Tool Hacks]]></category>
-		<category><![CDATA[calibration]]></category>
-		<category><![CDATA[displacement]]></category>
-		<category><![CDATA[Maxwell coupling]]></category>
-		<category><![CDATA[opto-interrupter]]></category>
-		<category><![CDATA[thermal expansion]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1458383</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png?w=800" class="attachment-large size-large wp-post-image" alt="A cylindrical device with a thin metal probe extending from the front face is set on a table in front of a display, which displays a noisily varying signal as a blue line." style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png 2232w, https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png?resize=1536,864 1536w, https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png?resize=2048,1152 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460769" data-permalink="https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/displacement_sensor-3/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png" data-orig-size="2232,1256" data-comments-opened="1" data-image-title="displacement_sensor" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png?w=800" /></div>The hardest part of making a highly precise displacement sensor isn’t getting the raw precision – a sensitive ADC makes that easy – but eliminating enough error to make that <a href="https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png?w=800" class="attachment-large size-large wp-post-image" alt="A cylindrical device with a thin metal probe extending from the front face is set on a table in front of a display, which displays a noisily varying signal as a blue line." style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png 2232w, https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png?resize=1536,864 1536w, https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png?resize=2048,1152 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460769" data-permalink="https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/displacement_sensor-3/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png" data-orig-size="2232,1256" data-comments-opened="1" data-image-title="displacement_sensor" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png?w=800" /></div>
-<p class="wp-block-paragraph">The hardest part of making a highly precise displacement sensor isn’t getting the raw precision – a sensitive ADC makes that easy – but eliminating enough error to make that precision useful. [Bubs] has been working on a series of homemade displacement sensors, and by compensating for thermal drift, plastic creep, and more, managed to reach a noise floor of <a href="https://www.youtube.com/watch?v=g3OFZ_Xgimc" target="_blank">just twenty nanometers</a>.</p>
-<p>This latest iteration reprises the <a href="https://hackaday.com/2024/05/18/flexures-keep-this-printed-displacement-sensor-in-line/">basic design</a> of <a href="https://hackaday.com/2026/06/30/building-a-micrometer-level-displacement-sensor-with-3d-printed-parts/">previous versions</a>: the sensor’s probe is mounted to a blade which slides between the two arms of an opto-interrupter, and the amount of light it blocks provides a measure of displacement. The sensor’s housing is 3D-printed, and uses a set of diaphragm flexures to keep the probe in line. The newest version, though, includes a built-in circuit board to hold the opto-interrupter, a few thermistors for temperature compensation, and a second opto-interrupter as an unobstructed reference.</p>
-<p>To test the sensor’s reliability, [Bubs] mounted it in a fixed position, where it shouldn’t have registered any movement, and recorded its readings over a long time. This revealed two major sources of error: thermal expansion, which could be compensated for using the thermistors, and plastic creep around the fasteners, which was much harder to deal with. Since the housing and the circuit board had different coefficients of thermal expansion, changing stresses developed in the mounting, which caused the joint to creep in different directions at different times. Changing the circuit board mounting to a Maxwell kinematic coupling (three spheres in three V-shaped grooves) didn’t eliminate the creep, but it did make it predictable enough to account for. In the end, the uncompensated drift over 24 hours was only a few hundred nanometers, and the short-term noise floor reached about twenty nanometers.</p>
-<p>For another approach to homebuilt displacement sensors, check out this <a href="https://hackaday.com/2026/04/18/using-capacitance-for-extremely-sensitive-proximity-sensing/">capacitive sensor</a>. Of course, measurement is only half of the equation: [Bubs] has also built this <a href="https://hackaday.com/2026/11/04/making-a-wax-motor-for-micrometer-level-control/">micron-level wax motor</a>.<span id="more-1458383"></span></p>
-<p><iframe loading="lazy" title="I Spent 500 Hours Trying to Measure Nothing" width="800" height="450" src="https://www.youtube.com/embed/g3OFZ_Xgimc?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1458383</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png" medium="image">
-			<media:title type="html">displacement_sensor</media:title>
 		</media:content>
 	</item>
 	</channel>
