@@ -13,7 +13,7 @@
 	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
 	<link>https://hackaday.com</link>
 	<description>Fresh hacks every day</description>
-	<lastBuildDate>Wed, 30 Dec 2026 19:47:09 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 31 Dec 2026 00:13:31 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,9 +21,103 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>Unboxing and Booting an Untouched, Nearly-Unknown PC From 1983</title>
+		<link>https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/</link>
+					<comments>https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/#respond</comments>
+		
+		<dc:creator><![CDATA[Donald Papp]]></dc:creator>
+		<pubDate>Thu, 31 Dec 2026 06:00:55 +0000</pubDate>
+				<category><![CDATA[Retrocomputing]]></category>
+		<category><![CDATA[Teardown]]></category>
+		<category><![CDATA[1980's]]></category>
+		<category><![CDATA[3.5" floppy disk]]></category>
+		<category><![CDATA[CDI]]></category>
+		<category><![CDATA[dot]]></category>
+		<category><![CDATA[vintage computer]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1461392</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-43-59-screenshot-banner.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-43-59-screenshot-banner.png 1280w, https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-43-59-screenshot-banner.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-43-59-screenshot-banner.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-43-59-screenshot-banner.png?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1461430" data-permalink="https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/widescreen-crt-pc-portable-computer-devices-dot-from-1983-43-59-screenshot-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-43-59-screenshot-banner.png" data-orig-size="1280,720" data-comments-opened="1" data-image-title="Widescreen CRT PC Portable &amp;#8211; Computer Devices Dot from 1983 43-59 screenshot-banner" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-43-59-screenshot-banner.png?w=800" /></div>[Tech Tangents] has a real treat: a close look at the DOT personal computer by Computer Devices, Inc (CDI), including unboxing and booting up a completely unused one from 1983, <a href="https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-43-59-screenshot-banner.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-43-59-screenshot-banner.png 1280w, https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-43-59-screenshot-banner.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-43-59-screenshot-banner.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-43-59-screenshot-banner.png?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461430" data-permalink="https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/widescreen-crt-pc-portable-computer-devices-dot-from-1983-43-59-screenshot-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-43-59-screenshot-banner.png" data-orig-size="1280,720" data-comments-opened="1" data-image-title="Widescreen CRT PC Portable &amp;#8211; Computer Devices Dot from 1983 43-59 screenshot-banner" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-43-59-screenshot-banner.png?w=800" /></div><p>[Tech Tangents] has a real treat: <a href="https://www.youtube.com/watch?v=AR5i9BnJqlA" target="_blank">a close look at the DOT personal computer by Computer Devices, Inc</a> (CDI), including unboxing and booting up a completely unused one from 1983, which is something we certainly don&#8217;t see every day. DOT was an IBM PC compatible machine with an 8088 processor on the inside, running MS-DOS. That might not sound weird at all, but read on.</p>
+<p>Never heard of the DOT? You are not alone. There were only 500 made, the company went bust shortly after release, and it happened during a veritable Cambrian explosion of the personal computing era. It did not find a footing during the intense competition of that era, and was quickly forgotten as CDI went bankrupt. These things happen. Nevertheless, it&#8217;s a remarkable machine in its own right.</p>
+<p>One notable thing about the DOT was that it was the very first PC to ship with 3.5 inch floppy drives. There was a catch, however. 3.5 inch drives had not yet been standardized, meaning DOT&#8217;s were essentially proprietary with their own format. Another complication was that they were of a slightly <em>lower</em> capacity than the 5.25 inch floppies the world ran on at the time. This made data transfer awkward when, say, data on a nearly-full 5.25 inch floppy could not fit on a single 3.5 inch disk.</p>
+<figure id="attachment_1461428" aria-describedby="caption-attachment-1461428" style="width: 400px" class="wp-caption alignright"><a href="https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-17-23-screenshot-banner.png" target="_blank"><img decoding="async" data-attachment-id="1461428" data-permalink="https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/widescreen-crt-pc-portable-computer-devices-dot-from-1983-17-23-screenshot-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-17-23-screenshot-banner.png" data-orig-size="1079,607" data-comments-opened="1" data-image-title="Widescreen CRT PC Portable &amp;#8211; Computer Devices Dot from 1983 17-23 screenshot-banner" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-17-23-screenshot-banner.png?w=800" class="wp-image-1461428 size-medium" src="https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-17-23-screenshot-banner.png?w=400" alt="" width="400" height="225" srcset="https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-17-23-screenshot-banner.png 1079w, https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-17-23-screenshot-banner.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-17-23-screenshot-banner.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-17-23-screenshot-banner.png?resize=800,450 800w" sizes="(max-width: 400px) 100vw, 400px" /></a><figcaption id="caption-attachment-1461428" class="wp-caption-text">It is not every day one gets to pull the shrink wrap off the (proprietary format) boot disks of an unused, in-box computer from the 1980s.</figcaption></figure>
+<p>Any advantage CDI might have had by being the first to market was evaporated by delays in DOT&#8217;s production, causing it to launch later than planned <em>and</em> just as the company was going broke. It was still the first PC to offer 3.5 inch floppy drives, but their proprietary nature combined with the fact that an emerging standard for 3.5 inch floppies was just around the corner were real problems. As they say, being too early can be just as bad as being wrong, and CDI unfortunately managed to be both.</p>
+<p>Still, it really is a fantastic piece of hardware. Just look at that gorgeous widescreen CRT and integrated thermal printer behind the screen. Word processing was a serious application for personal computers, and at a full 132 characters wide that screen could display text the same way it would print onto paper.</p>
+<p>The <a href="https://youtu.be/AR5i9BnJqlA?t=703" target="_blank">unboxing starts around 11:45</a> in the video (also embedded below) and we encourage you to take a moment to admire the thoughtful design, integrated carry case, and the stacks of coil-bound documentation &#8212; a valuable thing for such a forgotten piece of computing history. It boots up and works, but as [Tech Tangents] says, the proprietary drive format means he has the same problem customers in 1983 did: no real way to get data <em>onto</em> the machine because the disks don&#8217;t work in other drives or with other systems.</p>
+<p>It&#8217;s always a treat to see personal computer designs from before things got standardized, and be reminded of just how much computing history is still waiting to be discovered. We had certainly never heard of the DOT, just like <a href="https://hackaday.com/2026/11/10/have-you-ever-heard-of-the-lobo-max-80/">we never heard of the Lobo MAX-80</a>, with the tiny red LED eye in its wolf logo.</p>
+<p><span id="more-1461392"></span></p>
+<p><iframe title="Widescreen CRT PC Portable - Computer Devices Dot from 1983" width="800" height="450" src="https://www.youtube.com/embed/AR5i9BnJqlA?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1461392</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-43-59-screenshot-banner.png" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-43-59-screenshot-banner.png" medium="image">
+			<media:title type="html">Widescreen CRT PC Portable - Computer Devices Dot from 1983 43-59 screenshot-banner</media:title>
+		</media:content>
+
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-17-23-screenshot-banner.png?w=400" medium="image" />
+	</item>
+		<item>
+		<title>FLOSS Weekly Episode 887: The Fractured Whiteboard</title>
+		<link>https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/</link>
+					<comments>https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/#respond</comments>
+		
+		<dc:creator><![CDATA[Jonathan Bennett]]></dc:creator>
+		<pubDate>Thu, 31 Dec 2026 03:00:45 +0000</pubDate>
+				<category><![CDATA[Hackaday Columns]]></category>
+		<category><![CDATA[Podcasts]]></category>
+		<category><![CDATA[code security]]></category>
+		<category><![CDATA[FLOSS Weekly]]></category>
+		<category><![CDATA[unit testing]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1461555&#038;preview=true&#038;preview_id=1461555</guid>
+
+					<description><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg 3000w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=400,242 400w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=800,484 800w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=1536,929 1536w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=2048,1239 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="483960" data-permalink="https://hackaday.com/pipewire-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg" data-orig-size="3000,1815" data-comments-opened="1" data-image-title="Pipewire" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" /></div>This week Jonathan chats with Lukas Niessen about ArchUnitTS, ArchUnitPython, and what unit testing does for a codebase. And why is a security company developing a set of Unit Testing <a href="https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg 3000w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=400,242 400w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=800,484 800w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=1536,929 1536w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=2048,1239 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="483960" data-permalink="https://hackaday.com/pipewire-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg" data-orig-size="3000,1815" data-comments-opened="1" data-image-title="Pipewire" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" /></div><p>This week <a href="https://x.com/jp_bennett" target="_blank">Jonathan</a> chats with <a href="https://www.linkedin.com/in/lukasniessen/" target="_blank">Lukas Niessen</a> about ArchUnitTS, ArchUnitPython, and what unit testing does for a codebase. And why is a security company developing a set of Unit Testing tools? Watch to find out!<br />
+<span id="more-1461555"></span></p>
+<ul>
+<li><a href="https://github.com/LukasNiessen/ArchUnitTS" rel="nofollow" target="_blank">https://github.com/LukasNiessen/ArchUnitTS</a></li>
+<li><a href="https://github.com/LukasNiessen/ArchUnitPython" rel="nofollow" target="_blank">https://github.com/LukasNiessen/ArchUnitPython</a></li>
+<li><a href="https://www.archunit.net/" rel="nofollow" target="_blank">https://www.archunit.net/</a></li>
+<li><a href="https://lukasniessen.com/" rel="nofollow" target="_blank">https://lukasniessen.com/</a></li>
+</ul>
+<p><iframe loading="lazy" title="FLOSS 887 - The Fractured Whiteboard" width="800" height="450" src="https://www.youtube.com/embed/sq-oJR6wZ4E?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<p>Did you know you can watch the live recording of the show right on <a href="https://www.youtube.com/@FLOSSWeekly" target="_blank">our YouTube Channel</a>? Have someone you&#8217;d like us to interview? Let us know, or have the guest contact us! <a href="https://docs.google.com/spreadsheets/d/1znEmwiDRjujujRaL_AmJbZgahG2z9EQuLs8C3U64wcI/edit?gid=0#gid=0" target="_blank">Take a look at the schedule here</a>.</p>
+<p><iframe loading="lazy" style="border: medium none currentcolor;" title="Embed Player" src="https://play.libsyn.com/embed/episode/id/44268357/height/192/theme/modern/size/large/thumbnail/yes/custom-color/fcab1c/time-start/00:00:00/hide-playlist/yes/download/yes/font-color/271b04" width="100%" height="192" scrolling="no" allowfullscreen="allowfullscreen"></iframe></p>
+<p><a href="https://traffic.libsyn.com/forcedn/b27a1a7a-dbb9-4922-ac3e-601e2d6ca1e1/FLOSS-887.mp3" target="_blank">Direct Download</a> in DRM-free MP3.</p>
+<p>If you&#8217;d rather read along, <a href="https://flossweekly.libsyn.com/episode-887-transcript" target="_blank">here&#8217;s the transcript for this week&#8217;s episode</a>.</p>
+<div id="sidebar-mobile-1" class="widget_text widget widget_custom_html amr_widget"><div class="textwidget custom-html-widget"><h3>Places to follow the FLOSS Weekly Podcast:</h3>
+
+<ul>
+	<!--  <li><a href="">Google Podcasts</a></li>  -->
+	<!-- <li><a href="">iTunes</a></li>  -->
+	<li><a href="https://feeds.libsyn.com/499093/spotify" target="_blank">Spotify</a></li>
+	<!--  <li><a href="">Stitcher</a></li>  -->
+	<li><a href="https://feeds.libsyn.com/499093/rss" target="_blank">RSS</a></li>
+		<!-- <li><a href="">YouTube</a></li>  -->
+</ul></div></div>
+<hr />
+<p>Theme music: &#8220;Newer Wave&#8221; Kevin MacLeod (incompetech.com)</p>
+<p>Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">Creative Commons: By Attribution 4.0 License</a></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1461555</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg" medium="image">
+			<media:title type="html">Pipewire</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>FPGA Tetris Does It All Without a CPU</title>
 		<link>https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/</link>
-					<comments>https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/#respond</comments>
+					<comments>https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/#comments</comments>
 		
 		<dc:creator><![CDATA[Donald Papp]]></dc:creator>
 		<pubDate>Thu, 31 Dec 2026 00:00:21 +0000</pubDate>
@@ -34,18 +128,18 @@
 		<category><![CDATA[verilog]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1461264</guid>
 
-					<description><![CDATA[<div><img width="720" height="405" src="https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png?w=720" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png 720w, https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png?resize=400,225 400w" sizes="(max-width: 720px) 100vw, 720px" data-attachment-id="1461297" data-permalink="https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/fpgatetris-720p-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png" data-orig-size="720,405" data-comments-opened="1" data-image-title="fpgatetris-720p-banner" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png?w=720" /></div>Most video games exist as code running on some sort of processor, but the original Pong was implemented entirely in hardwired digital logic. [Dilshan]&#8217;s Tetris on a field-programmable gate array <a href="https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/" class="read-more">&#8230;read more</a>]]></description>
+					<description><![CDATA[<div><img width="720" height="405" src="https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png?w=720" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png 720w, https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png?resize=400,225 400w" sizes="auto, (max-width: 720px) 100vw, 720px" data-attachment-id="1461297" data-permalink="https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/fpgatetris-720p-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png" data-orig-size="720,405" data-comments-opened="1" data-image-title="fpgatetris-720p-banner" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png?w=720" /></div>Most video games exist as code running on some sort of processor, but the original Pong was implemented entirely in hardwired digital logic. [Dilshan]&#8217;s Tetris on a field-programmable gate array <a href="https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/" class="read-more">&#8230;read more</a>]]></description>
 										<content:encoded><![CDATA[<div><img width="720" height="405" src="https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png?w=720" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png 720w, https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png?resize=400,225 400w" sizes="auto, (max-width: 720px) 100vw, 720px" data-attachment-id="1461297" data-permalink="https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/fpgatetris-720p-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png" data-orig-size="720,405" data-comments-opened="1" data-image-title="fpgatetris-720p-banner" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png?w=720" /></div><p>Most video games exist as code running on some sort of processor, but the original Pong was implemented entirely in hardwired digital logic. [Dilshan]&#8217;s <a href="https://jayakody2000lk.blogspot.com/2026/12/tetris-on-sipeed-tang-primer-20k.html" target="_blank">Tetris on a field-programmable gate array (FPGA)</a> is along those lines, because the entire game state along with every pixel and sound is generated entirely in Verilog. It&#8217;s a great example of the sort of thing an FPGA is capable of.</p>
-<figure id="attachment_1461296" aria-describedby="caption-attachment-1461296" style="width: 250px" class="wp-caption alignright"><a href="https://hackaday.com/wp-content/uploads/2026/12/fpga-tetris-720p-thumb.png" target="_blank"><img decoding="async" data-attachment-id="1461296" data-permalink="https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/fpga-tetris-720p-thumb/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/fpga-tetris-720p-thumb.png" data-orig-size="701,701" data-comments-opened="1" data-image-title="fpga-tetris-720p-thumb" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/fpga-tetris-720p-thumb.png?w=625" class="wp-image-1461296 size-thumbnail" src="https://hackaday.com/wp-content/uploads/2026/12/fpga-tetris-720p-thumb.png?w=250" alt="" width="250" height="250" srcset="https://hackaday.com/wp-content/uploads/2026/12/fpga-tetris-720p-thumb.png 701w, https://hackaday.com/wp-content/uploads/2026/12/fpga-tetris-720p-thumb.png?resize=250,250 250w, https://hackaday.com/wp-content/uploads/2026/12/fpga-tetris-720p-thumb.png?resize=400,400 400w, https://hackaday.com/wp-content/uploads/2026/12/fpga-tetris-720p-thumb.png?resize=625,625 625w" sizes="(max-width: 250px) 100vw, 250px" /></a><figcaption id="caption-attachment-1461296" class="wp-caption-text">The development board lacks only a joystick attachment.</figcaption></figure>
+<figure id="attachment_1461296" aria-describedby="caption-attachment-1461296" style="width: 250px" class="wp-caption alignright"><a href="https://hackaday.com/wp-content/uploads/2026/12/fpga-tetris-720p-thumb.png" target="_blank"><img loading="lazy" decoding="async" data-attachment-id="1461296" data-permalink="https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/fpga-tetris-720p-thumb/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/fpga-tetris-720p-thumb.png" data-orig-size="701,701" data-comments-opened="1" data-image-title="fpga-tetris-720p-thumb" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/fpga-tetris-720p-thumb.png?w=625" class="wp-image-1461296 size-thumbnail" src="https://hackaday.com/wp-content/uploads/2026/12/fpga-tetris-720p-thumb.png?w=250" alt="" width="250" height="250" srcset="https://hackaday.com/wp-content/uploads/2026/12/fpga-tetris-720p-thumb.png 701w, https://hackaday.com/wp-content/uploads/2026/12/fpga-tetris-720p-thumb.png?resize=250,250 250w, https://hackaday.com/wp-content/uploads/2026/12/fpga-tetris-720p-thumb.png?resize=400,400 400w, https://hackaday.com/wp-content/uploads/2026/12/fpga-tetris-720p-thumb.png?resize=625,625 625w" sizes="auto, (max-width: 250px) 100vw, 250px" /></a><figcaption id="caption-attachment-1461296" class="wp-caption-text">The development board lacks only a joystick attachment.</figcaption></figure>
 <p>Verilog is a hardware description language (HDL) which defines digital circuits, logic components, and their interconnections. While [Dilshan]&#8217;s implementation of Tetris isn&#8217;t literally made from a mass of digital logic chips, it&#8217;s implementation on an FPGA chip is functionally identical. There is no processor, no software, no program memory and no frame buffer.</p>
 <p>The FPGA development board [Dilshan] uses is the Sipeed Tang Primer 20K, which is easily available and quite economical. Should you wish to try it out for yourself, <a href="https://github.com/dilshan/fpga-tetris" target="_blank">the project&#8217;s GitHub repository</a> has everything you need.</p>
 <p>If you&#8217;re curious about FPGAs in general, <a href="https://hackaday.com/2026/09/28/the-fpga-chronicles-exploring-the-tang-nano-20k/">we have primers you might find helpful</a>. FPGAs can be put to all sorts of uses, and getting started doesn&#8217;t need to break the bank. You might be making your own <a href="https://hackaday.com/2019/03/23/game-boy-recreated-in-verilog/">Nintendo game boy in Verilog</a> before you know it.</p>
 <p><span id="more-1461264"></span></p>
-<p><iframe title="Tetris on Sipeed Tang Primer 20K" width="800" height="450" src="https://www.youtube.com/embed/5S_9VKbXn-c?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<p><iframe loading="lazy" title="Tetris on Sipeed Tang Primer 20K" width="800" height="450" src="https://www.youtube.com/embed/5S_9VKbXn-c?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>4</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1461264</post-id>
@@ -82,7 +176,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
+			<slash:comments>8</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1461405</post-id>
@@ -117,7 +211,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/30/three-years-of-looking-up-visualized/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
+			<slash:comments>2</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1461156</post-id>
@@ -195,7 +289,7 @@ Thank you. I will remember a cow.
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/30/even-a-pile-of-matchboxes-can-learn/feed/</wfw:commentRss>
-			<slash:comments>11</slash:comments>
+			<slash:comments>12</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460935</post-id>
@@ -247,85 +341,6 @@ Thank you. I will remember a cow.
 
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/leg_bone_connected.png?w=400" medium="image">
 			<media:title type="html">Ball and socket armature assembly instructions</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>NES/SNES Controllers Can Work on Apple II, No Hardware Mods Needed</title>
-		<link>https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/</link>
-					<comments>https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/#comments</comments>
-		
-		<dc:creator><![CDATA[Donald Papp]]></dc:creator>
-		<pubDate>Wed, 30 Dec 2026 09:00:48 +0000</pubDate>
-				<category><![CDATA[Nintendo Hacks]]></category>
-		<category><![CDATA[Retrocomputing]]></category>
-		<category><![CDATA[apple II]]></category>
-		<category><![CDATA[game port]]></category>
-		<category><![CDATA[nes]]></category>
-		<category><![CDATA[nintendo controller]]></category>
-		<category><![CDATA[snes]]></category>
-		<category><![CDATA[vintage hardware]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1461193</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-28-42-screenshot-banner.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-28-42-screenshot-banner.png 962w, https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-28-42-screenshot-banner.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-28-42-screenshot-banner.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-28-42-screenshot-banner.png?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461226" data-permalink="https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/interfacing-nes_snes-controllers-directly-to-the-apple-ii-28-42-screenshot-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-28-42-screenshot-banner.png" data-orig-size="962,541" data-comments-opened="1" data-image-title="Interfacing NES_SNES controllers directly to the Apple II 28-42 screenshot-banner" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-28-42-screenshot-banner.png?w=800" /></div>The Apple II design was very flexible, and people with a deeper knowledge of what happens under the hood can pull off some surprising tricks. For example, making unmodified Nintendo <a href="https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-28-42-screenshot-banner.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-28-42-screenshot-banner.png 962w, https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-28-42-screenshot-banner.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-28-42-screenshot-banner.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-28-42-screenshot-banner.png?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461226" data-permalink="https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/interfacing-nes_snes-controllers-directly-to-the-apple-ii-28-42-screenshot-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-28-42-screenshot-banner.png" data-orig-size="962,541" data-comments-opened="1" data-image-title="Interfacing NES_SNES controllers directly to the Apple II 28-42 screenshot-banner" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-28-42-screenshot-banner.png?w=800" /></div><p>The Apple II design was very flexible, and people with a deeper knowledge of what happens under the hood can pull off some surprising tricks. For example, making <a href="https://github.com/misterblack1/a2nespad" target="_blank">unmodified Nintendo Entertainment System (NES) and Super Nintendo (SNES) controllers work</a> on the iconic computer. It&#8217;s not entirely plug-and-play because games must be patched to support the new controllers, but no modification other than a custom adapter cable is needed.</p>
-<figure id="attachment_1461225" aria-describedby="caption-attachment-1461225" style="width: 400px" class="wp-caption alignright"><a href="https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-19-11-screenshot-thumb.png"><img loading="lazy" decoding="async" data-attachment-id="1461225" data-permalink="https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/interfacing-nes_snes-controllers-directly-to-the-apple-ii-19-11-screenshot-thumb/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-19-11-screenshot-thumb.png" data-orig-size="697,697" data-comments-opened="1" data-image-title="Interfacing NES_SNES controllers directly to the Apple II 19-11 screenshot-thumb" data-image-description="" data-image-caption="&lt;p&gt;Despite being profoundly different systems, the only hardware needed is a custom adapter.&lt;/p&gt;
-" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-19-11-screenshot-thumb.png?w=625" class="size-medium wp-image-1461225" src="https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-19-11-screenshot-thumb.png?w=400" alt="" width="400" height="400" srcset="https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-19-11-screenshot-thumb.png 697w, https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-19-11-screenshot-thumb.png?resize=250,250 250w, https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-19-11-screenshot-thumb.png?resize=400,400 400w, https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-19-11-screenshot-thumb.png?resize=625,625 625w" sizes="auto, (max-width: 400px) 100vw, 400px" /></a><figcaption id="caption-attachment-1461225" class="wp-caption-text">Despite being profoundly different systems, the only hardware needed for NES/SNES controllers to work on an Apple II is a custom-wired adapter. A bit of software does the rest.</figcaption></figure>
-<p>What makes this so interesting is that the Apple II game port and Nintendo controllers are <em>entirely</em> different beasts. They aren&#8217;t even remotely on the same wavelength, so to speak.</p>
-<p>The Apple II expected to read analog joysticks plugged into the 16-pin game ports, whereas Nintendo controllers output serial data and expect the host to play an active role in latching and clocking out each bit.</p>
-<p>To make NES and SNES controllers work on the Apple II without a microcontroller in between, [Adrian] takes advantage of some general-purpose IO capabilities of the game port to create a software-driven interface.</p>
-<p>A bit of assembly language efficiently handles everything, with the &#8220;Annunciator&#8221; output pins providing the latch and clock signals the Nintendo controllers expect, while a digital switch input reads the serial data line. That bit of assembly language is why programs need to be patched in order to work with the new controllers.</p>
-<p>While analog joysticks have their place, most games simply handle and play much better with the Nintendo controllers. [Adrian] demonstrates several (including the classic <em>Karateka</em>) running wonderfully in the video embedded below.</p>
-<p>The flexibility of the Apple II design is something that is continually leveraged in interesting ways, like <a href="https://hackaday.com/2023/07/20/an-easy-z80-and-vga-upgrade-for-the-apple-ii/">a slot-in VGA card</a> and even a <a href="https://hackaday.com/2022/05/07/apple2idiot-expansion-card-lets-your-apple-ii-sort-of-access-the-internet/">weird sort of WiFi adapter</a>. There&#8217;s even a <a href="https://hackaday.com/2024/08/27/using-the-pi-pico-as-programmable-hardware-for-the-apple-ii/">software-defined hardware expansion system for the Apple II</a> built around the Raspberry Pi Pico. Check it out!</p>
-<p><span id="more-1461193"></span></p>
-<p><iframe loading="lazy" title="Interfacing NES/SNES controllers directly to the Apple II" width="800" height="450" src="https://www.youtube.com/embed/XHz16WhVy3s?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/feed/</wfw:commentRss>
-			<slash:comments>10</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1461193</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-28-42-screenshot-banner.png" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-28-42-screenshot-banner.png" medium="image">
-			<media:title type="html">Interfacing NES_SNES controllers directly to the Apple II 28-42 screenshot-banner</media:title>
-		</media:content>
-
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-19-11-screenshot-thumb.png?w=400" medium="image" />
-	</item>
-		<item>
-		<title>Read Hackaday on RetroCampus BBS</title>
-		<link>https://hackaday.com/2026/12/29/read-hackaday-on-retrocampus-bbs/</link>
-					<comments>https://hackaday.com/2026/12/29/read-hackaday-on-retrocampus-bbs/#comments</comments>
-		
-		<dc:creator><![CDATA[Jeremy Geppert]]></dc:creator>
-		<pubDate>Wed, 30 Dec 2026 06:00:27 +0000</pubDate>
-				<category><![CDATA[internet hacks]]></category>
-		<category><![CDATA[Retrocomputing]]></category>
-		<category><![CDATA[bbs]]></category>
-		<category><![CDATA[commodore 64 ultimate]]></category>
-		<category><![CDATA[hackaday retro]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1461093</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature_932bf9.png?w=800" class="attachment-large size-large wp-post-image" alt="hackaday site menu page on retrocampus bbs" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature_932bf9.png 1184w, https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature_932bf9.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature_932bf9.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature_932bf9.png?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461104" data-permalink="https://hackaday.com/2026/12/29/read-hackaday-on-retrocampus-bbs/retrocampus-feature_932bf9/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature_932bf9.png" data-orig-size="1184,666" data-comments-opened="1" data-image-title="RetroCampus-feature_932bf9" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature_932bf9.png?w=800" /></div>This isn&#8217;t new but possibly overlooked and just plain retro fun &#8212; Hackaday appears as one of the options under the &#8220;International News&#8221; section of the RetroCampus BBS. You can <a href="https://hackaday.com/2026/12/29/read-hackaday-on-retrocampus-bbs/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature_932bf9.png?w=800" class="attachment-large size-large wp-post-image" alt="hackaday site menu page on retrocampus bbs" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature_932bf9.png 1184w, https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature_932bf9.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature_932bf9.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature_932bf9.png?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461104" data-permalink="https://hackaday.com/2026/12/29/read-hackaday-on-retrocampus-bbs/retrocampus-feature_932bf9/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature_932bf9.png" data-orig-size="1184,666" data-comments-opened="1" data-image-title="RetroCampus-feature_932bf9" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature_932bf9.png?w=800" /></div><p>This isn&#8217;t new but possibly overlooked and just plain retro fun &#8212; <a href="https://bbs.retrocampus.com/" target="_blank">Hackaday appears as one of the options under the &#8220;International News&#8221; section of the RetroCampus BBS</a>. You can access it via your web browser, but if you&#8217;re looking for something a bit more authentic, you could dial in from your vintage equipment with the listed number on the home screen.</p>
-<p><a href="https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature.png" target="_blank"><img loading="lazy" decoding="async" data-attachment-id="1461101" data-permalink="https://hackaday.com/2026/12/29/read-hackaday-on-retrocampus-bbs/retrocampus-feature/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature.png" data-orig-size="1312,738" data-comments-opened="1" data-image-title="RetroCampusbbs" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature.png?w=800" class="size-medium wp-image-1461101 alignright" src="https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature.png?w=400" alt="retro campus bbs home screen" width="400" height="225" srcset="https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature.png 1312w, https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature.png?resize=800,450 800w" sizes="auto, (max-width: 400px) 100vw, 400px" /></a></p>
-<p>We choose to access this retro experience via the UltimateTerm v2.6 program running on our C64 Ultimate over the modern Internet. You won&#8217;t find any images or clickable links via this channel but you will still be able to read the basic content. It is a passive experience with no commenting options.</p>
-<p>If you can read Italian you are in luck &#8212; there is an extensive Italian news section. Of course there is plenty more to explore on RetroCampus BBS other than news feeds.</p>
-<p>You&#8217;ll find games (including text adventures), files, BASIC programs, Chat, a &#8220;web browser&#8221;, Enigma machine emulator, and a previously covered <a href="https://hackaday.com/2023/06/02/c64-gets-chatgpt-access-via-bbs/">ChatGPT Classic Client</a>! For those who experienced BBSs back in their day this will be a fun trip back in time.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/29/read-hackaday-on-retrocampus-bbs/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1461093</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature_932bf9.png" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature_932bf9.png" medium="image">
-			<media:title type="html">RetroCampus-feature_932bf9</media:title>
-		</media:content>
-
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature.png?w=400" medium="image">
-			<media:title type="html">retro campus bbs home screen</media:title>
 		</media:content>
 	</item>
 	</channel>
