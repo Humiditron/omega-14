@@ -13,7 +13,7 @@
 	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
 	<link>https://hackaday.com</link>
 	<description>Fresh hacks every day</description>
-	<lastBuildDate>Wed, 30 Dec 2026 11:10:01 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 30 Dec 2026 19:47:09 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,79 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>FPGA Tetris Does It All Without a CPU</title>
+		<link>https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/</link>
+					<comments>https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/#respond</comments>
+		
+		<dc:creator><![CDATA[Donald Papp]]></dc:creator>
+		<pubDate>Thu, 31 Dec 2026 00:00:21 +0000</pubDate>
+				<category><![CDATA[FPGA]]></category>
+		<category><![CDATA[Games]]></category>
+		<category><![CDATA[retro gaming]]></category>
+		<category><![CDATA[tetris]]></category>
+		<category><![CDATA[verilog]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1461264</guid>
+
+					<description><![CDATA[<div><img width="720" height="405" src="https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png?w=720" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png 720w, https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png?resize=400,225 400w" sizes="(max-width: 720px) 100vw, 720px" data-attachment-id="1461297" data-permalink="https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/fpgatetris-720p-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png" data-orig-size="720,405" data-comments-opened="1" data-image-title="fpgatetris-720p-banner" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png?w=720" /></div>Most video games exist as code running on some sort of processor, but the original Pong was implemented entirely in hardwired digital logic. [Dilshan]&#8217;s Tetris on a field-programmable gate array <a href="https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="720" height="405" src="https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png?w=720" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png 720w, https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png?resize=400,225 400w" sizes="auto, (max-width: 720px) 100vw, 720px" data-attachment-id="1461297" data-permalink="https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/fpgatetris-720p-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png" data-orig-size="720,405" data-comments-opened="1" data-image-title="fpgatetris-720p-banner" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png?w=720" /></div><p>Most video games exist as code running on some sort of processor, but the original Pong was implemented entirely in hardwired digital logic. [Dilshan]&#8217;s <a href="https://jayakody2000lk.blogspot.com/2026/12/tetris-on-sipeed-tang-primer-20k.html" target="_blank">Tetris on a field-programmable gate array (FPGA)</a> is along those lines, because the entire game state along with every pixel and sound is generated entirely in Verilog. It&#8217;s a great example of the sort of thing an FPGA is capable of.</p>
+<figure id="attachment_1461296" aria-describedby="caption-attachment-1461296" style="width: 250px" class="wp-caption alignright"><a href="https://hackaday.com/wp-content/uploads/2026/12/fpga-tetris-720p-thumb.png" target="_blank"><img decoding="async" data-attachment-id="1461296" data-permalink="https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/fpga-tetris-720p-thumb/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/fpga-tetris-720p-thumb.png" data-orig-size="701,701" data-comments-opened="1" data-image-title="fpga-tetris-720p-thumb" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/fpga-tetris-720p-thumb.png?w=625" class="wp-image-1461296 size-thumbnail" src="https://hackaday.com/wp-content/uploads/2026/12/fpga-tetris-720p-thumb.png?w=250" alt="" width="250" height="250" srcset="https://hackaday.com/wp-content/uploads/2026/12/fpga-tetris-720p-thumb.png 701w, https://hackaday.com/wp-content/uploads/2026/12/fpga-tetris-720p-thumb.png?resize=250,250 250w, https://hackaday.com/wp-content/uploads/2026/12/fpga-tetris-720p-thumb.png?resize=400,400 400w, https://hackaday.com/wp-content/uploads/2026/12/fpga-tetris-720p-thumb.png?resize=625,625 625w" sizes="(max-width: 250px) 100vw, 250px" /></a><figcaption id="caption-attachment-1461296" class="wp-caption-text">The development board lacks only a joystick attachment.</figcaption></figure>
+<p>Verilog is a hardware description language (HDL) which defines digital circuits, logic components, and their interconnections. While [Dilshan]&#8217;s implementation of Tetris isn&#8217;t literally made from a mass of digital logic chips, it&#8217;s implementation on an FPGA chip is functionally identical. There is no processor, no software, no program memory and no frame buffer.</p>
+<p>The FPGA development board [Dilshan] uses is the Sipeed Tang Primer 20K, which is easily available and quite economical. Should you wish to try it out for yourself, <a href="https://github.com/dilshan/fpga-tetris" target="_blank">the project&#8217;s GitHub repository</a> has everything you need.</p>
+<p>If you&#8217;re curious about FPGAs in general, <a href="https://hackaday.com/2026/09/28/the-fpga-chronicles-exploring-the-tang-nano-20k/">we have primers you might find helpful</a>. FPGAs can be put to all sorts of uses, and getting started doesn&#8217;t need to break the bank. You might be making your own <a href="https://hackaday.com/2019/03/23/game-boy-recreated-in-verilog/">Nintendo game boy in Verilog</a> before you know it.</p>
+<p><span id="more-1461264"></span></p>
+<p><iframe title="Tetris on Sipeed Tang Primer 20K" width="800" height="450" src="https://www.youtube.com/embed/5S_9VKbXn-c?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1461264</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png" medium="image">
+			<media:title type="html">fpgatetris-720p-banner</media:title>
+		</media:content>
+
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/fpga-tetris-720p-thumb.png?w=250" medium="image" />
+	</item>
+		<item>
+		<title>Can You Imagine a More Exciting PS2 Game Than Windows NT?</title>
+		<link>https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt/</link>
+					<comments>https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt/#comments</comments>
+		
+		<dc:creator><![CDATA[Tyler August]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 21:00:37 +0000</pubDate>
+				<category><![CDATA[Playstation Hacks]]></category>
+		<category><![CDATA[Software Hacks]]></category>
+		<category><![CDATA[llm-assisted project]]></category>
+		<category><![CDATA[playstation 2]]></category>
+		<category><![CDATA[Windows NT]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1461405</guid>
+
+					<description><![CDATA[<div><img width="800" height="459" src="https://hackaday.com/wp-content/uploads/2026/12/ps2-NT-feat.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/ps2-NT-feat.jpg 1877w, https://hackaday.com/wp-content/uploads/2026/12/ps2-NT-feat.jpg?resize=250,143 250w, https://hackaday.com/wp-content/uploads/2026/12/ps2-NT-feat.jpg?resize=400,230 400w, https://hackaday.com/wp-content/uploads/2026/12/ps2-NT-feat.jpg?resize=800,459 800w, https://hackaday.com/wp-content/uploads/2026/12/ps2-NT-feat.jpg?resize=1536,881 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461411" data-permalink="https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt/ps2-nt-feat/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/ps2-NT-feat.jpg" data-orig-size="1877,1077" data-comments-opened="1" data-image-title="ps2-NT-feat" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/ps2-NT-feat.jpg?w=800" /></div>Despite decades-long grumbling about the &#8220;win-tel monopoly&#8221;, Windows isn&#8217;t wedded entirely to the x86 architecture &#8212; or if it is, they&#8217;re in something of an open marriage. Long before Windows-on-ARM <a href="https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="459" src="https://hackaday.com/wp-content/uploads/2026/12/ps2-NT-feat.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/ps2-NT-feat.jpg 1877w, https://hackaday.com/wp-content/uploads/2026/12/ps2-NT-feat.jpg?resize=250,143 250w, https://hackaday.com/wp-content/uploads/2026/12/ps2-NT-feat.jpg?resize=400,230 400w, https://hackaday.com/wp-content/uploads/2026/12/ps2-NT-feat.jpg?resize=800,459 800w, https://hackaday.com/wp-content/uploads/2026/12/ps2-NT-feat.jpg?resize=1536,881 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461411" data-permalink="https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt/ps2-nt-feat/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/ps2-NT-feat.jpg" data-orig-size="1877,1077" data-comments-opened="1" data-image-title="ps2-NT-feat" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/ps2-NT-feat.jpg?w=800" /></div><p>Despite decades-long grumbling about the &#8220;win-tel monopoly&#8221;, Windows isn&#8217;t wedded entirely to the x86 architecture &#8212; or if it is, they&#8217;re in something of an open marriage. Long before Windows-on-ARM became a debacle, Windows NT was built for all manner of RISC workstations&#8230;but not the PlayStation 2, a <a href="https://rgsilva.com/blog/ps2-nt/" target="_blank">historical injustice [Ricardo] has finally set right</a>.</p>
+<p>The PlayStation 2, as you may be aware, has a CPU based on the MIPS architecture. Windows NT 4.0 Workstation has a version for the MIPS architecture, so you&#8217;d think it would be an easy port, right? Well, no, because the PlayStation 2&#8217;s EmotionEngine is only technically MIPS and is missing a number of rather important instructions that NT calls on the regular, as well as having a totally different set of registers and interrupts than the MIPS chip that NT was compiled for. There&#8217;s also the rest of the system architecture, which is nothing like the workstations Microsoft envisioned the OS running on.</p>
+<p><span id="more-1461405"></span></p>
+<p><a href="https://hackaday.com/wp-content/uploads/2026/12/ps2nt_detail.png" target="_blank"><img loading="lazy" decoding="async" data-attachment-id="1461473" data-permalink="https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt/ps2nt_detail/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/ps2nt_detail.png" data-orig-size="800,714" data-comments-opened="1" data-image-title="ps2nt_detail" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/ps2nt_detail.png?w=700" class="alignright wp-image-1461473" src="https://hackaday.com/wp-content/uploads/2026/12/ps2nt_detail.png?w=700" alt="" width="381" height="340" srcset="https://hackaday.com/wp-content/uploads/2026/12/ps2nt_detail.png 800w, https://hackaday.com/wp-content/uploads/2026/12/ps2nt_detail.png?resize=250,223 250w, https://hackaday.com/wp-content/uploads/2026/12/ps2nt_detail.png?resize=400,357 400w, https://hackaday.com/wp-content/uploads/2026/12/ps2nt_detail.png?resize=700,625 700w" sizes="auto, (max-width: 381px) 100vw, 381px" /></a>[Ricardo]&#8217;s solution was to oversee the creation of a custom firmware that serves as something like a BIOS &#8212; called ARC in MIPS land&#8211; some low-level routines to catch all those annoyingly-absent opcodes and incorrect-for-the-hardware register calls and effectively emulate a MIPS4000 chip as a workaround. This way stock NT 4.0 can boot without any patching.</p>
+<p>One interesting thing about the PS2&#8217;s odd architecture is that the hardware is all controlled through a second MIPS core, the Input/Output Processor, which means [Ricardo] had to get Windows talking to it in order to produce the hardware drivers. It&#8217;s quite involved for a project taken up on Christmas break, and we&#8217;re grateful for [Ricardo]&#8217;s excellent write-up &#8212; he may have had help with the code, but the blog post looks human to us, and worth reading if you&#8217;re into this sort of thing.</p>
+<p>We doubt the venerable PS2 is going to get a more exciting game this year. Well, except for maybe the recompiled versions of <em>DOOM</em> and <em>Wolfenstein 3D</em> you can play on this port of Windows. If you want to try it yourself, the whole thing <a href="https://github.com/rgsilva/ps2nt" target="_blank">is on GitHub</a>, but you&#8217;ll need both the console and a valid copy of NT 4.0 Workstation.</p>
+<p>[Ricardo] evidently has a soft spot for the bestselling console, as he was the one who ported <a href="https://hackaday.com/2025/03/31/golang-on-the-ps2/">GoLang to the PS2</a> in 2025. We can&#8217;t wait to see what he does with the console in 2027! When it comes to operating systems on the PlayStation 2, though, never forget that <a href="https://hackaday.com/2025/12/29/playing-a-game-of-linux-on-your-sony-playstation-2/">Linux got there first</a>.</p>
+<p><iframe loading="lazy" title="Installing Windows NT 4.0 on a PlayStation 2" width="800" height="450" src="https://www.youtube.com/embed/hkyXhITYosA?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1461405</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/ps2-NT-feat.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/ps2-NT-feat.jpg" medium="image">
+			<media:title type="html">ps2-NT-feat</media:title>
+		</media:content>
+
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/ps2nt_detail.png?w=700" medium="image" />
+	</item>
+		<item>
 		<title>Three Years of Looking Up, Visualized</title>
 		<link>https://hackaday.com/2026/12/30/three-years-of-looking-up-visualized/</link>
 					<comments>https://hackaday.com/2026/12/30/three-years-of-looking-up-visualized/#comments</comments>
@@ -34,13 +107,13 @@
 		<category><![CDATA[long exposure]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1461156</guid>
 
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="A Keogram from [Norman]&#039;s all-sky photos" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg 1836w, https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg?resize=1536,864 1536w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1461196" data-permalink="https://hackaday.com/2026/12/30/three-years-of-looking-up-visualized/allsky2-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg" data-orig-size="1836,1033" data-comments-opened="1" data-image-title="allsky2-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg?w=800" /></div>Telescopes bring the night sky it closer, and cameras capture it. But to get a really good look takes time. We usually think of that in terms of longer exposures, <a href="https://hackaday.com/2026/12/30/three-years-of-looking-up-visualized/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="A Keogram from [Norman]&#039;s all-sky photos" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg 1836w, https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg?resize=1536,864 1536w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1461196" data-permalink="https://hackaday.com/2026/12/30/three-years-of-looking-up-visualized/allsky2-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg" data-orig-size="1836,1033" data-comments-opened="1" data-image-title="allsky2-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg?w=800" /></div><p>Telescopes bring the night sky it closer, and cameras capture it. But to get a <em>really</em> good look takes time. We usually think of that in terms of longer exposures, but what if those long exposures were replaced by tens of thousands of shorter ones? <a href="https://www.youtube.com/watch?v=0I7C8mhPLvQ" target="_blank">Thanks to [Norman Revere]&#8217;s recent video</a>, we find the beautiful answer to that question.</p>
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="A Keogram from [Norman]&#039;s all-sky photos" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg 1836w, https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461196" data-permalink="https://hackaday.com/2026/12/30/three-years-of-looking-up-visualized/allsky2-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg" data-orig-size="1836,1033" data-comments-opened="1" data-image-title="allsky2-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg?w=800" /></div>Telescopes bring the night sky it closer, and cameras capture it. But to get a really good look takes time. We usually think of that in terms of longer exposures, <a href="https://hackaday.com/2026/12/30/three-years-of-looking-up-visualized/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="A Keogram from [Norman]&#039;s all-sky photos" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg 1836w, https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg?resize=1536,864 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461196" data-permalink="https://hackaday.com/2026/12/30/three-years-of-looking-up-visualized/allsky2-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg" data-orig-size="1836,1033" data-comments-opened="1" data-image-title="allsky2-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg?w=800" /></div><p>Telescopes bring the night sky it closer, and cameras capture it. But to get a <em>really</em> good look takes time. We usually think of that in terms of longer exposures, but what if those long exposures were replaced by tens of thousands of shorter ones? <a href="https://www.youtube.com/watch?v=0I7C8mhPLvQ" target="_blank">Thanks to [Norman Revere]&#8217;s recent video</a>, we find the beautiful answer to that question.</p>
 <p>The photography was done with a homebuilt all-sky camera, and [Norman] used it to automatically take photos for the better part of three years. But how do you process <em>that much data? </em>Here&#8217;s where the great hacks come in! For starters, a sidereal day isn&#8217;t 24 hours &#8212; it&#8217;s 23 hours, 56 minutes and four seconds. By aligning frames that far apart, he was able to effectively freeze the background stars in place, revealing the movement of the Moon and planets in all their glory.</p>
 <p>[Norman] knocked it further out of the park with keograms, where just a single line of pixels from each photo was extracted and stacked chronologically to produce various plots. Some of these are absolutely stunning, seemingly pulled out of a sci-fi movie. The video is worth watching for these visualizations alone.</p>
 <p>Has this inspired you to build your own all-sky camera? <a href="https://hackaday.com/2024/02/16/all-sky-camera-checks-for-aurora/">Check out this DIY all-sky camera</a>, and get your own photo collection started!</p>
 <p><span id="more-1461156"></span></p>
-<p><iframe title="I filmed the Sky for 3 Years to watch the Solar System move" width="800" height="450" src="https://www.youtube.com/embed/0I7C8mhPLvQ?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<p><iframe loading="lazy" title="I filmed the Sky for 3 Years to watch the Solar System move" width="800" height="450" src="https://www.youtube.com/embed/0I7C8mhPLvQ?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/30/three-years-of-looking-up-visualized/feed/</wfw:commentRss>
@@ -122,7 +195,7 @@ Thank you. I will remember a cow.
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/30/even-a-pile-of-matchboxes-can-learn/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
+			<slash:comments>11</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460935</post-id>
@@ -140,7 +213,7 @@ Thank you. I will remember a cow.
 		<item>
 		<title>Make a Mini-Mechanic Manikin</title>
 		<link>https://hackaday.com/2026/12/30/make-a-mini-mechanic-manikin/</link>
-					<comments>https://hackaday.com/2026/12/30/make-a-mini-mechanic-manikin/#respond</comments>
+					<comments>https://hackaday.com/2026/12/30/make-a-mini-mechanic-manikin/#comments</comments>
 		
 		<dc:creator><![CDATA[Vik Olliver]]></dc:creator>
 		<pubDate>Wed, 30 Dec 2026 12:00:47 +0000</pubDate>
@@ -163,7 +236,7 @@ Thank you. I will remember a cow.
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/30/make-a-mini-mechanic-manikin/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>3</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1460719</post-id>
@@ -208,7 +281,7 @@ Thank you. I will remember a cow.
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
+			<slash:comments>10</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1461193</post-id>
@@ -242,7 +315,7 @@ Thank you. I will remember a cow.
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/29/read-hackaday-on-retrocampus-bbs/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
+			<slash:comments>5</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1461093</post-id>
@@ -253,72 +326,6 @@ Thank you. I will remember a cow.
 
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature.png?w=400" medium="image">
 			<media:title type="html">retro campus bbs home screen</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Analog Robot Tracks, Gathers Light</title>
-		<link>https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light/</link>
-					<comments>https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light/#comments</comments>
-		
-		<dc:creator><![CDATA[Bryan Cockfield]]></dc:creator>
-		<pubDate>Wed, 30 Dec 2026 03:00:12 +0000</pubDate>
-				<category><![CDATA[Robots Hacks]]></category>
-		<category><![CDATA[74AC240]]></category>
-		<category><![CDATA[analog]]></category>
-		<category><![CDATA[art]]></category>
-		<category><![CDATA[beam robot]]></category>
-		<category><![CDATA[motor]]></category>
-		<category><![CDATA[robot]]></category>
-		<category><![CDATA[solar tracker]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1461075</guid>
-
-					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg 1422w, https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461084" data-permalink="https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light/beam-robot-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg" data-orig-size="1422,800" data-comments-opened="1" data-image-title="beam-robot-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg?w=800" /></div>Microcontrollers have gotten extremely easy to program in use over the past few decades. What once took specialized equipment and knowledge in the past is now generally just a few <a href="https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg 1422w, https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461084" data-permalink="https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light/beam-robot-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg" data-orig-size="1422,800" data-comments-opened="1" data-image-title="beam-robot-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg?w=800" /></div><p>Microcontrollers have gotten extremely easy to program in use over the past few decades. What once took specialized equipment and knowledge in the past is now generally just a few clicks away from blinking lights or doing any other task a computer can work on. But their digital nature often abstracts away some of the artistry and creativity of building an analog circuit that can do similar tasks. BEAM robots exist to help fill that void, <a href="https://www.squareorbits.com/robots/bare-bones-head/" target="_blank">and this one does light tracking and LED flashing, all automatically</a>.</p>
-<p>To track the brightest light source, the tiny robot uses a 74AC240 chip which is a package with a set of inverters. In this machine they are configured as a bicore, with some of the inverter outputs driving the motor that rotates the head and another set of inverters driving the &#8220;pummer&#8221; circuit. This is an LED driver circuit somewhat unique to BEAM projects that runs when the lights are out, with harvested energy stored in a capacitor in this case. Most of the rest of the robot is built with various pieces of scrap, adding to its steam- or solarpunk aesthetic.</p>
-<p>With the robot online, its circuitry acts as an oscillator that automatically points it to the closest source of light. Unlike other light-tracking robots this one is always tracking, so designs like this can have a bit of wobble or oscillation once they home in on the light source. But with a project like this that isn&#8217;t focused on efficiency as its main goal, this can largely be ignored in favor of a simpler circuit. In fact, <a href="https://hackaday.com/2021/07/25/a-simple-sun-tracker-with-very-few-parts/">some of the simplest circuits make for the best solar trackers</a> that can be used for things like larger photovoltaic arrays.</p>
-<p><span id="more-1461075"></span></p>
-<p><iframe loading="lazy" title="BEAM Bot - Light-Seeking Head &amp; Pummer" width="800" height="450" src="https://www.youtube.com/embed/PGgIogqiA00?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1461075</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg" medium="image">
-			<media:title type="html">beam-robot-main</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>40c3: Key Knowledge in Lockpicking</title>
-		<link>https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/</link>
-					<comments>https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/#comments</comments>
-		
-		<dc:creator><![CDATA[Elliot Williams]]></dc:creator>
-		<pubDate>Wed, 30 Dec 2026 00:00:03 +0000</pubDate>
-				<category><![CDATA[classic hacks]]></category>
-		<category><![CDATA[cons]]></category>
-		<category><![CDATA[lockpicking hacks]]></category>
-		<category><![CDATA[40c3]]></category>
-		<category><![CDATA[lockpicking]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1461321</guid>
-
-					<description><![CDATA[<div><img width="800" height="533" src="https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png 1200w, https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png?resize=250,167 250w, https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png?resize=400,267 400w, https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png?resize=800,533 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461322" data-permalink="https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png" data-orig-size="1200,800" data-comments-opened="1" data-image-title="40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png?w=800" /></div>[Cameron], [mh], and [Ray] took us on a three-stop tour of the current state of the art in lockpicking, and if you&#8217;re pick-curious, you should absolutely give this talk a <a href="https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="533" src="https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png 1200w, https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png?resize=250,167 250w, https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png?resize=400,267 400w, https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png?resize=800,533 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461322" data-permalink="https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png" data-orig-size="1200,800" data-comments-opened="1" data-image-title="40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png?w=800" /></div><p>[Cameron], [mh], and [Ray] took us on a <a href="https://media.ccc.de/v/40c3-3381-key-knowledge-for-model-citizens-lockpicking" target="_blank">three-stop tour of the current state of the art in lockpicking</a>, and if you&#8217;re pick-curious, you should absolutely give this talk a watch. From padlocks to high-security locks, all the way up to ultrawideband remote car keys, it&#8217;s all here.</p>
-<p>[Ray] starts off with &#8220;traditional&#8221; lockpicking, but moves pretty quickly beyond picks and tension wrenches to bump keys and electronic vibrating pick tools. [Cameron] takes over with some interesting lock forensics, demonstrating how you can see the traces of everything [Ray] just did literally scratched into the metal that the lock is made of. But then he also shows some interesting examples of how 3D printing can be used in lockpicking, including demonstrating how the combo of 3D printing and lock imprinting can defeat a four-axis super-secure ball lock, and make an &#8220;unduplicatable&#8221; spare key to boot.</p>
-<p>Finally [mh] demonstrates a couple attacks against electronic locks, and funnily enough, the first is almost comically physical. Because a motor needs to turn the cylinder from the inside, and because physical tolerances are a thing, there are springs between a turning plate and the fingers that grip to open the lock. He presses down on the doorknob with a hammer drill, and it pops open in a second. But of course, electronic locks also add computers into the mix, and he demonstrates an instance where bad cryptography opens sesame. The talk ends with ultrawideband remote car locks, and how all of the modern network hacking tooling comes into play.</p>
-<p>Locksport is basically applied curiosity, and if you&#8217;re looking for a bird&#8217;s-eye overview of what all the possibilities are, this talk has you covered.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/feed/</wfw:commentRss>
-			<slash:comments>9</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1461321</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png" medium="image">
-			<media:title type="html">40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured</media:title>
 		</media:content>
 	</item>
 	</channel>
