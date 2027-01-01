@@ -13,7 +13,7 @@
 	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
 	<link>https://hackaday.com</link>
 	<description>Fresh hacks every day</description>
-	<lastBuildDate>Thu, 31 Dec 2026 19:10:34 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 31 Dec 2026 19:13:04 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,46 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>A Look Inside the ESP32-S3&#8217;s Multi-Die Package</title>
+		<link>https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/</link>
+					<comments>https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/#respond</comments>
+		
+		<dc:creator><![CDATA[Maya Posch]]></dc:creator>
+		<pubDate>Fri, 01 Jan 2027 00:00:51 +0000</pubDate>
+				<category><![CDATA[Microcontrollers]]></category>
+		<category><![CDATA[Reverse Engineering]]></category>
+		<category><![CDATA[die shot]]></category>
+		<category><![CDATA[ESP32-S3]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1461484</guid>
+
+					<description><![CDATA[<div><img width="800" height="362" src="https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_no_can_electronupdate_youtube.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_no_can_electronupdate_youtube.jpg 1405w, https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_no_can_electronupdate_youtube.jpg?resize=250,113 250w, https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_no_can_electronupdate_youtube.jpg?resize=400,181 400w, https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_no_can_electronupdate_youtube.jpg?resize=800,362 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1461491" data-permalink="https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/esp32-s3_no_can_electronupdate_youtube/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_no_can_electronupdate_youtube.jpg" data-orig-size="1405,635" data-comments-opened="1" data-image-title="esp32-s3_no_can_electronupdate_youtube" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_no_can_electronupdate_youtube.jpg?w=800" /></div>With Espressif&#8217;s ESP32-S3 MCU being one of the most cost-effective ways to add significant processing power as well as Wi-Fi and Bluetooth LE functionality to a project, it&#8217;s little wonder <a href="https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="362" src="https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_no_can_electronupdate_youtube.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_no_can_electronupdate_youtube.jpg 1405w, https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_no_can_electronupdate_youtube.jpg?resize=250,113 250w, https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_no_can_electronupdate_youtube.jpg?resize=400,181 400w, https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_no_can_electronupdate_youtube.jpg?resize=800,362 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461491" data-permalink="https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/esp32-s3_no_can_electronupdate_youtube/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_no_can_electronupdate_youtube.jpg" data-orig-size="1405,635" data-comments-opened="1" data-image-title="esp32-s3_no_can_electronupdate_youtube" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_no_can_electronupdate_youtube.jpg?w=800" /></div><figure id="attachment_1461492" aria-describedby="caption-attachment-1461492" style="width: 400px" class="wp-caption alignright"><img decoding="async" data-attachment-id="1461492" data-permalink="https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/esp32-s3_rf_die_electronupdate_youtube/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_rf_die_electronupdate_youtube.jpg" data-orig-size="834,834" data-comments-opened="1" data-image-title="esp32-s3_rf_die_electronupdate_youtube" data-image-description="" data-image-caption="&lt;p&gt;RF die of the ESP32-S3. (Credit: electronupdate, YouTube)&lt;/p&gt;
+" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_rf_die_electronupdate_youtube.jpg?w=625" class="size-medium wp-image-1461492" src="https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_rf_die_electronupdate_youtube.jpg?w=400" alt="RF die of the ESP32-S3. (Credit: electronupdate, YouTube)" width="400" height="400" srcset="https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_rf_die_electronupdate_youtube.jpg 834w, https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_rf_die_electronupdate_youtube.jpg?resize=250,250 250w, https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_rf_die_electronupdate_youtube.jpg?resize=400,400 400w, https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_rf_die_electronupdate_youtube.jpg?resize=625,625 625w" sizes="(max-width: 400px) 100vw, 400px" /><figcaption id="caption-attachment-1461492" class="wp-caption-text">RF die of the ESP32-S3. (Credit: electronupdate, YouTube)</figcaption></figure>
+<p>With Espressif&#8217;s ESP32-S3 MCU being one of the most cost-effective ways to add significant processing power as well as Wi-Fi and Bluetooth LE functionality to a project, it&#8217;s little wonder that this MCU is found everywhere these days. Naturally that also meant that [electronupdate] had to take one apart to ogle at <a href="https://www.youtube.com/watch?v=lZCYytWGt7M" target="_blank">its bare dies for an analysis</a>.</p>
+<p>Interestingly, he also did an investigation of the popularity of different ESP32 MCUs in GitHub projects, finding that about three times more projects target the ESP32-S3 than the also popular ESP32-C3 variant, while wildly outpacing all other variants.</p>
+<p>Inside the ESP32-S3&#8217;s IC package we find actually three dies, being the RF section, the digital logic and processor section, as well as the PSRAM which is integrated with this particular version of the ESP32-S3. There are of course also variants of the MCU that integrate Flash in addition to the PSRAM, but this of course doesn&#8217;t change the other dies.</p>
+<p>The RF die features the typical inductors that make such functionality easy to identify. In the video this inductors section is compared to a schematic diagram to explain its workings. This is the section that generates the 2.4 GHz frequency that enables the BLE and Wi-Fi functionality, also allowing data from the processor to be mixed in and data from the receiver side to be extracted.</p>
+<p>Using multiple dies like this makes a lot of sense, as the RF die can be reused across ESP32 variants, while amounts of in-package Flash and PSRAM can be easily changed during assembly and packaging.</p>
+<p>Since this module has external Flash, this die is analyzed separately, along with the voltage regulator and the USB-UART adapter ICs elsewhere on the development board. What the analysis of the main ESP32-S3 die sadly also shows is that the use of optical microscopy is hitting limits with resolving features even with non-cutting edge processes as used here.</p>
+<p><span id="more-1461484"></span></p>
+<p><iframe title="ESPRESSIF ESP32-S3 REVERSE ENGINEERING" width="800" height="450" src="https://www.youtube.com/embed/lZCYytWGt7M?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1461484</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_no_can_electronupdate_youtube.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_no_can_electronupdate_youtube.jpg" medium="image">
+			<media:title type="html">esp32-s3_no_can_electronupdate_youtube</media:title>
+		</media:content>
+
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_rf_die_electronupdate_youtube.jpg?w=400" medium="image">
+			<media:title type="html">RF die of the ESP32-S3. (Credit: electronupdate, YouTube)</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>Hey Claude, Make This Abandoned Hardware Useful Again</title>
 		<link>https://hackaday.com/2026/12/31/hey-claude-make-this-abandoned-hardware-useful-again/</link>
 					<comments>https://hackaday.com/2026/12/31/hey-claude-make-this-abandoned-hardware-useful-again/#comments</comments>
@@ -36,8 +76,8 @@
 		<category><![CDATA[smart home]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1461121</guid>
 
-					<description><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg 3000w, https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?resize=400,242 400w, https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?resize=800,484 800w, https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?resize=1536,929 1536w, https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?resize=2048,1239 2048w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="579819" data-permalink="https://hackaday.com/aicoding/" data-orig-file="https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg" data-orig-size="3000,1815" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="AIcoding" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?w=800" /></div>It&#8217;s nice to see tools actually being put to a productive use, like AIs helping make old, abandoned IoT hardware run again. [Joe Rice-Jones] rounds up a bunch of examples <a href="https://hackaday.com/2026/12/31/hey-claude-make-this-abandoned-hardware-useful-again/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg 3000w, https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?resize=400,242 400w, https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?resize=800,484 800w, https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?resize=1536,929 1536w, https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?resize=2048,1239 2048w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="579819" data-permalink="https://hackaday.com/aicoding/" data-orig-file="https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg" data-orig-size="3000,1815" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="AIcoding" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?w=800" /></div><p>It&#8217;s nice to see tools actually being put to a productive use, like AIs helping make old, abandoned IoT hardware run again. [Joe Rice-Jones] <a href="https://www.xda-developers.com/claude-code-brought-back-the-smart-home-gadgets-their-makers-abandoned/" target="_blank">rounds up a bunch of examples in an article</a> that shows how perfectly functional but tragically cloud-dependent (and tamper-resistant) hardware from defunct companies can be brought back to useful life. In some cases, more useful than the factory-made version ever was.</p>
+					<description><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg 3000w, https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?resize=400,242 400w, https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?resize=800,484 800w, https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?resize=1536,929 1536w, https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?resize=2048,1239 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="579819" data-permalink="https://hackaday.com/aicoding/" data-orig-file="https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg" data-orig-size="3000,1815" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="AIcoding" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?w=800" /></div>It&#8217;s nice to see tools actually being put to a productive use, like AIs helping make old, abandoned IoT hardware run again. [Joe Rice-Jones] rounds up a bunch of examples <a href="https://hackaday.com/2026/12/31/hey-claude-make-this-abandoned-hardware-useful-again/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg 3000w, https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?resize=400,242 400w, https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?resize=800,484 800w, https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?resize=1536,929 1536w, https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?resize=2048,1239 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="579819" data-permalink="https://hackaday.com/aicoding/" data-orig-file="https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg" data-orig-size="3000,1815" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="AIcoding" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg?w=800" /></div><p>It&#8217;s nice to see tools actually being put to a productive use, like AIs helping make old, abandoned IoT hardware run again. [Joe Rice-Jones] <a href="https://www.xda-developers.com/claude-code-brought-back-the-smart-home-gadgets-their-makers-abandoned/" target="_blank">rounds up a bunch of examples in an article</a> that shows how perfectly functional but tragically cloud-dependent (and tamper-resistant) hardware from defunct companies can be brought back to useful life. In some cases, more useful than the factory-made version ever was.</p>
 <p>One such success story is <a href="https://github.com/Gamer92000/echo-dot-assist" target="_blank">echo-dot-assist</a> which turns Amazon Echo devices into voice and speaker satellites for Home Assistant, the open source home automation system that puts users first. It keeps all the great features that made the Echoes reliable, like fantastic microphone performance and robust wake-word function, while stripping out everything else.</p>
 <p>Of course it&#8217;s not as simple as just telling an AI &#8220;make this device work with Home Assistant.&#8221; As any hacker knows, no tool truly does all the work for you. Coding agents, even clever and patient ones, will spin out uselessly if unwisely applied. Reverse engineering a device still requires a thoughtful approach and physical work and skill, and that has to come from the person sitting at the desk.</p>
 <p>[Kacper Grabowski] spells this out succinctly when he sums up <a href="https://medium.com/kingfisher-technology/when-the-cloud-dies-reverse-engineering-an-abandoned-iot-device-264ce7e5a24e" target="_blank">things he learned from bringing a wireless energy meter back to useful life</a>, ripping all cloud-dependency out of it in the process. Claude was helpful on the software side, but the hardware steps like opening the enclosure, identifying components, examining the PCB and figuring out which pads to solder to still needed a human touch. There is simply no substitute for the person holding the screwdriver and soldering iron, and that person had better know what they are doing for the process to go anywhere.</p>
@@ -46,7 +86,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/31/hey-claude-make-this-abandoned-hardware-useful-again/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
+			<slash:comments>6</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1461121</post-id>
@@ -75,7 +115,7 @@
 		<category><![CDATA[visual recognition]]></category>
 		<guid isPermaLink="false">https://hackaday.com/?p=1461521</guid>
 
-					<description><![CDATA[<div><img width="800" height="448" src="https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg?w=800" class="attachment-large size-large wp-post-image" alt="Left: Cat omniously observing Christmas tree. Right: Tree in mobile robot base." style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg 1764w, https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg?resize=400,224 400w, https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg?resize=800,448 800w, https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg?resize=1536,860 1536w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1461631" data-permalink="https://hackaday.com/2026/12/31/christmas-tree-evades-cat-uses-its-motors-to-travel-the-world/christmas_tree_robot_cat/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg" data-orig-size="1764,988" data-comments-opened="1" data-image-meta="{&quot;caption&quot;:&quot;Screenshot&quot;,&quot;title&quot;:&quot;christmas_tree_robot_cat&quot;}" data-image-title="christmas_tree_robot_cat" data-image-description="" data-image-caption="&lt;p&gt;Screenshot&lt;/p&gt;
+					<description><![CDATA[<div><img width="800" height="448" src="https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg?w=800" class="attachment-large size-large wp-post-image" alt="Left: Cat omniously observing Christmas tree. Right: Tree in mobile robot base." style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg 1764w, https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg?resize=400,224 400w, https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg?resize=800,448 800w, https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg?resize=1536,860 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461631" data-permalink="https://hackaday.com/2026/12/31/christmas-tree-evades-cat-uses-its-motors-to-travel-the-world/christmas_tree_robot_cat/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg" data-orig-size="1764,988" data-comments-opened="1" data-image-meta="{&quot;caption&quot;:&quot;Screenshot&quot;,&quot;title&quot;:&quot;christmas_tree_robot_cat&quot;}" data-image-title="christmas_tree_robot_cat" data-image-description="" data-image-caption="&lt;p&gt;Screenshot&lt;/p&gt;
 " data-large-file="https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg?w=800" /></div>With a cat that wreaks havoc on Christmas trees by climbing everywhere, [yesotech] set out to protect the tree by making it into a mobile robot. Complete with simultaneous location <a href="https://hackaday.com/2026/12/31/christmas-tree-evades-cat-uses-its-motors-to-travel-the-world/" class="read-more">&#8230;read more</a>]]></description>
 										<content:encoded><![CDATA[<div><img width="800" height="448" src="https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg?w=800" class="attachment-large size-large wp-post-image" alt="Left: Cat omniously observing Christmas tree. Right: Tree in mobile robot base." style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg 1764w, https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg?resize=400,224 400w, https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg?resize=800,448 800w, https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg?resize=1536,860 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461631" data-permalink="https://hackaday.com/2026/12/31/christmas-tree-evades-cat-uses-its-motors-to-travel-the-world/christmas_tree_robot_cat/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg" data-orig-size="1764,988" data-comments-opened="1" data-image-meta="{&quot;caption&quot;:&quot;Screenshot&quot;,&quot;title&quot;:&quot;christmas_tree_robot_cat&quot;}" data-image-title="christmas_tree_robot_cat" data-image-description="" data-image-caption="&lt;p&gt;Screenshot&lt;/p&gt;
 " data-large-file="https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg?w=800" /></div><p>With a cat that wreaks havoc on Christmas trees by climbing everywhere, [yesotech] set out to <a href="https://www.youtube.com/watch?v=nYnUcbK_zQU" target="_blank" rel="noopener" target="_blank">protect the tree by making it into a mobile robot</a>. Complete with simultaneous location and mapping (SLAM) and visual recognition, the tree was able to be summoned and escape the cat, baubles and all!</p>
@@ -92,7 +132,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/31/christmas-tree-evades-cat-uses-its-motors-to-travel-the-world/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
+			<slash:comments>3</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1461521</post-id>
@@ -167,7 +207,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/31/found-on-a-cd-the-source-for-microsoft-windows-3-1/feed/</wfw:commentRss>
-			<slash:comments>10</slash:comments>
+			<slash:comments>16</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1461367</post-id>
@@ -201,7 +241,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces/feed/</wfw:commentRss>
-			<slash:comments>6</slash:comments>
+			<slash:comments>7</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1461564</post-id>
@@ -240,7 +280,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/feed/</wfw:commentRss>
-			<slash:comments>14</slash:comments>
+			<slash:comments>15</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1461392</post-id>
@@ -250,59 +290,6 @@
 		</media:content>
 
 		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-17-23-screenshot-banner.png?w=400" medium="image" />
-	</item>
-		<item>
-		<title>FLOSS Weekly Episode 887: The Fractured Whiteboard</title>
-		<link>https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/</link>
-					<comments>https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/#respond</comments>
-		
-		<dc:creator><![CDATA[Jonathan Bennett]]></dc:creator>
-		<pubDate>Thu, 31 Dec 2026 03:00:45 +0000</pubDate>
-				<category><![CDATA[Hackaday Columns]]></category>
-		<category><![CDATA[Podcasts]]></category>
-		<category><![CDATA[code security]]></category>
-		<category><![CDATA[FLOSS Weekly]]></category>
-		<category><![CDATA[unit testing]]></category>
-		<guid isPermaLink="false">https://hackaday.com/?p=1461555&#038;preview=true&#038;preview_id=1461555</guid>
-
-					<description><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg 3000w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=400,242 400w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=800,484 800w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=1536,929 1536w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=2048,1239 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="483960" data-permalink="https://hackaday.com/pipewire-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg" data-orig-size="3000,1815" data-comments-opened="1" data-image-title="Pipewire" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" /></div>This week Jonathan chats with Lukas Niessen about ArchUnitTS, ArchUnitPython, and what unit testing does for a codebase. And why is a security company developing a set of Unit Testing <a href="https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/" class="read-more">&#8230;read more</a>]]></description>
-										<content:encoded><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg 3000w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=400,242 400w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=800,484 800w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=1536,929 1536w, https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?resize=2048,1239 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="483960" data-permalink="https://hackaday.com/pipewire-2/" data-orig-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg" data-orig-size="3000,1815" data-comments-opened="1" data-image-title="Pipewire" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800" /></div><p>This week <a href="https://x.com/jp_bennett" target="_blank">Jonathan</a> chats with <a href="https://www.linkedin.com/in/lukasniessen/" target="_blank">Lukas Niessen</a> about ArchUnitTS, ArchUnitPython, and what unit testing does for a codebase. And why is a security company developing a set of Unit Testing tools? Watch to find out!<br />
-<span id="more-1461555"></span></p>
-<ul>
-<li><a href="https://github.com/LukasNiessen/ArchUnitTS" rel="nofollow" target="_blank">https://github.com/LukasNiessen/ArchUnitTS</a></li>
-<li><a href="https://github.com/LukasNiessen/ArchUnitPython" rel="nofollow" target="_blank">https://github.com/LukasNiessen/ArchUnitPython</a></li>
-<li><a href="https://www.archunit.net/" rel="nofollow" target="_blank">https://www.archunit.net/</a></li>
-<li><a href="https://lukasniessen.com/" rel="nofollow" target="_blank">https://lukasniessen.com/</a></li>
-</ul>
-<p><iframe loading="lazy" title="FLOSS 887 - The Fractured Whiteboard" width="800" height="450" src="https://www.youtube.com/embed/sq-oJR6wZ4E?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
-<p>Did you know you can watch the live recording of the show right on <a href="https://www.youtube.com/@FLOSSWeekly" target="_blank">our YouTube Channel</a>? Have someone you&#8217;d like us to interview? Let us know, or have the guest contact us! <a href="https://docs.google.com/spreadsheets/d/1znEmwiDRjujujRaL_AmJbZgahG2z9EQuLs8C3U64wcI/edit?gid=0#gid=0" target="_blank">Take a look at the schedule here</a>.</p>
-<p><iframe loading="lazy" style="border: medium none currentcolor;" title="Embed Player" src="https://play.libsyn.com/embed/episode/id/44268357/height/192/theme/modern/size/large/thumbnail/yes/custom-color/fcab1c/time-start/00:00:00/hide-playlist/yes/download/yes/font-color/271b04" width="100%" height="192" scrolling="no" allowfullscreen="allowfullscreen"></iframe></p>
-<p><a href="https://traffic.libsyn.com/forcedn/b27a1a7a-dbb9-4922-ac3e-601e2d6ca1e1/FLOSS-887.mp3" target="_blank">Direct Download</a> in DRM-free MP3.</p>
-<p>If you&#8217;d rather read along, <a href="https://flossweekly.libsyn.com/episode-887-transcript" target="_blank">here&#8217;s the transcript for this week&#8217;s episode</a>.</p>
-<div id="sidebar-mobile-1" class="widget_text widget widget_custom_html amr_widget"><div class="textwidget custom-html-widget"><h3>Places to follow the FLOSS Weekly Podcast:</h3>
-
-<ul>
-	<!--  <li><a href="">Google Podcasts</a></li>  -->
-	<!-- <li><a href="">iTunes</a></li>  -->
-	<li><a href="https://feeds.libsyn.com/499093/spotify" target="_blank">Spotify</a></li>
-	<!--  <li><a href="">Stitcher</a></li>  -->
-	<li><a href="https://feeds.libsyn.com/499093/rss" target="_blank">RSS</a></li>
-		<!-- <li><a href="">YouTube</a></li>  -->
-</ul></div></div>
-<hr />
-<p>Theme music: &#8220;Newer Wave&#8221; Kevin MacLeod (incompetech.com)</p>
-<p>Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">Creative Commons: By Attribution 4.0 License</a></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">1461555</post-id>
-		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg" />
-		<media:content url="https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg" medium="image">
-			<media:title type="html">Pipewire</media:title>
-		</media:content>
 	</item>
 	</channel>
 </rss>
